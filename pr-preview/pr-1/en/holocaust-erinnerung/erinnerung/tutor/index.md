@@ -47,11 +47,11 @@ Stolpersteine, a memorial, 27 January and the Basic Law - how and why we remembe
 
 In Skalitzer Straße 32 in Berlin-Kreuzberg a small stone lies in the pavement in front of the house. One of them reads: "Here lived Margot Bendheim / born 1921 / deported 1944 / Theresienstadt / survived". Next to it, stones remember her mother and her brother. These are **Stolpersteine**. The artist Gunter Demnig began them. The first stone was laid on 16 December 1992 in front of Cologne town hall. Today, according to stolpersteine.eu (checked in December 2026), there are about 116,000 stones in 31 countries. Margot Bendheim (real) was born in Berlin in 1921 and survived. You know her story from the earlier pages: she went to school in Berlin, her mother and her brother were murdered.
 
-Sources: Stolpersteine, Wikipedia, [de.wikipedia.org](https://de.wikipedia.org/wiki/Stolpersteine); numbers: [stolpersteine.eu](https://www.stolpersteine.eu/en/information/facts-and-figures); inscription: Wikidata Q44199714, [wikidata.org](https://www.wikidata.org/wiki/Q44199714).
+You can find a photo of the stone on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stolperstein_Skalitzer_Str_32_(Kreuzb)_Margot_Bendheim.jpg). Sources: Stolpersteine, Wikipedia, [de.wikipedia.org](https://de.wikipedia.org/wiki/Stolpersteine); numbers: [stolpersteine.eu](https://www.stolpersteine.eu/en/information/facts-and-figures); inscription: Wikidata Q44199714, [wikidata.org](https://www.wikidata.org/wiki/Q44199714).
 
 ### Examining a memorial
 
-The **Memorial to the Murdered Jews of Europe** in Berlin was designed by the architect Peter Eisenman. The Bundestag decided on it in 1999. It opened on 10 May 2005. The field has 2,711 concrete stelae (blocks of concrete). Source: Foundation Memorial to the Murdered Jews of Europe, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
+The **Memorial to the Murdered Jews of Europe** in Berlin was designed by the architect Peter Eisenman. The Bundestag decided on it in 1999. It opened on 10 May 2005. The field has 2,711 concrete stelae (blocks of concrete). Photos are shown by the [Foundation Memorial to the Murdered Jews of Europe](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); we show none here. Source: Foundation Memorial to the Murdered Jews of Europe, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
 
 Ask about any memorial: **What does it remember? For whom was it built? Who remembers, and what stays unseen?** A Stolperstein names a person and a fate at the place where the person lived. The memorial remembers all murdered Jews of Europe at a central place.
 
