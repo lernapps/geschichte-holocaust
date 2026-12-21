@@ -1,0 +1,234 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Was ist Antisemitismus?
+  en: What is antisemitism?
+description:
+  de: Was Antisemitismus ist und wie er 1933 zum Staatsprogramm wurde, an einem Gesetz gezeigt.
+  en: What antisemitism is and how it became state policy in 1933, shown through one law.
+competencies: [antisemitismus]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Zeit, um die es geht
+      en: The period we look at
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was ist Antisemitismus – und warum wurde er 1933 zur Politik des Staates?**
+
+            Dieser Explainer beginnt im Jahr 1933. Der Zeitstrahl zeigt, wo die Jahre liegen, von denen wir erzählen.
+          en: |
+            **Key question: What is antisemitism, and why did it become state policy in 1933?**
+
+            This explainer begins in the year 1933. The timeline shows where the years we tell about lie.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: leben
+          abschnitt: { von: 1933, bis: 1945, name: { de: NS-Zeit, en: Nazi era } }
+          ereignisse:
+            - { name: { de: Hitler wird Reichskanzler, en: Hitler becomes Chancellor }, jahr: 1933 }
+            - { name: { de: Novemberpogrom, en: November pogrom }, jahr: 1938 }
+            - { name: { de: Kriegsende, en: End of the war }, jahr: 1945 }
+          texte:
+            massstab: { de: "Maßstab: die Jahre der NS-Zeit", en: "Scale: the years of the Nazi era" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl der NS-Zeit, von 1933 bis 1945. Eingetragen sind 1933 die Ernennung Hitlers zum Reichskanzler, 1938 der Novemberpogrom und 1945 das Kriegsende."
+              en: "Timeline of the Nazi era from 1933 to 1945. Marked are Hitler's appointment as Chancellor in 1933, the November pogrom in 1938 and the end of the war in 1945."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der NS-Zeit mit 13 Kästchen, eines für jedes Jahr von 1933 bis 1945. Eingetragen sind: 1933 Hitler wird Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende."
+          en: "Timeline of the Nazi era with 13 boxes, one for each year from 1933 to 1945. Marked: 1933 Hitler becomes Chancellor, 1938 November pogrom, 1945 end of the war."
+  - type: section
+    id: begriff
+    title:
+      de: "Antisemitismus: Was heißt das?"
+      en: "Antisemitism: what does it mean?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Antisemitismus** ist Hass auf Jüdinnen und Juden und Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind. Der Hass hat nichts mit dem zu tun, was ein einzelner Mensch tut. Judenfeindschaft gab es lange vor den Nationalsozialisten. Im 19. Jahrhundert entstand ein neuer Antisemitismus, der Menschen angeblich nach ihrer „Rasse“ ordnete. Die Nationalsozialisten machten daraus ihre Politik.
+
+            In der NS-Ideologie stand der Hass auf Juden im Mittelpunkt. Die Nationalsozialisten behaupteten, Juden seien schuld an Not und Krieg. Das war erfunden. Das Wort „Rasse“ setzen wir in Anführungszeichen, weil es keine menschlichen „Rassen“ gibt.
+          en: |
+            **Antisemitism** is hatred of Jews and prejudice against them, simply because they are Jews. This hatred has nothing to do with what a single person does. Hostility to Jews existed long before the Nazis. In the 19th century a new antisemitism arose that claimed to sort people by "race". The Nazis made it their policy.
+
+            In Nazi ideology hatred of Jews was at the centre. The Nazis claimed that Jews were to blame for hardship and war. That was invented. We put the word "race" in quotation marks because there are no human "races".
+      - type: definition
+        term:
+          de: Antisemitismus
+          en: Antisemitism
+        explanation:
+          de: Hass auf Jüdinnen und Juden und Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind.
+          en: Hatred of Jews and prejudice against them, simply because they are Jews.
+  - type: section
+    id: quelle
+    title:
+      de: "Quelle: Das Berufsbeamtengesetz"
+      en: "Source: The Civil Service Law"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am 7. April 1933 erließ die neue Regierung ein Gesetz mit einem langen Namen: das „Gesetz zur Wiederherstellung des Berufsbeamtentums“. Es sah harmlos aus. Aber es richtete sich gegen Jüdinnen und Juden und gegen politische Gegner. Wer Beamter war, arbeitete für den Staat, zum Beispiel als Lehrer, Richter oder Beamter in einem Amt.
+          en: |
+            On 7 April 1933 the new government issued a law with a long name: the "Law for the Restoration of the Professional Civil Service". It looked harmless. But it was aimed at Jews and at political opponents. A civil servant worked for the state, for example as a teacher, a judge or an official in an office.
+      - type: quote
+        text:
+          de: "Beamte, die nicht arischer Abstammung sind, sind in den Ruhestand (§§ 8 ff.) zu versetzen; …"
+          en: "Civil servants who are not of Aryan descent are to be retired (§§ 8 ff.); …"
+        origin:
+          author: { de: "Die Reichsregierung", en: "The Reich government" }
+          work:
+            {
+              de: "Gesetz zur Wiederherstellung des Berufsbeamtentums, § 3 Absatz 1, Reichsgesetzblatt 1933, Teil I, S. 175",
+              en: "Law for the Restoration of the Professional Civil Service, § 3 (1), Reich Law Gazette 1933, part I, p. 175 (English - own translation)",
+            }
+          year: 1933
+        source: https://www.servat.unibe.ch/dns/RGBl_1933_I_175_G_Berufsbeamtentum.html
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Berufsbeamtengesetz
+          en: Source card for the Civil Service Law
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: "Ein Gesetz mit einer Regel für Beamte."
+              en: "A law with a rule for civil servants."
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: "Die Reichsregierung unter Reichskanzler Hitler."
+              en: "The Reich government under Chancellor Hitler."
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: "7. April 1933, wenige Wochen nach der Machtübernahme."
+              en: "7 April 1933, a few weeks after the Nazis took power."
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für die Beamten im Reich. Als Gesetz war es für alle öffentlich."
+              en: "For civil servants across the Reich. As a law it was public for everyone."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: "Die Regierung wollte Jüdinnen und Juden und politische Gegner aus dem Staatsdienst entfernen. Der Name „Wiederherstellung“ verschleiert das."
+              en: 'The government wanted to remove Jews and political opponents from state service. The name "Restoration" disguises this.'
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remnant or tradition?**"
+            - de: "Überrest: der Gesetzestext selbst."
+              en: "Remnant: the text of the law itself."
+      - type: text
+        text:
+          de: |
+            „Nicht arischer Abstammung“ ist eine Wendung der Täter. Gemeint waren Jüdinnen und Juden. Ob jemand „arisch“ war, hing nicht von ihm selbst ab, sondern von seinen Vorfahren. Es gab Ausnahmen, zum Beispiel für Frontkämpfer des Ersten Weltkriegs. Auch das zeigt: Es ging um Herkunft, nicht um Leistung im Beruf.
+          en: |
+            "Not of Aryan descent" is a phrase of the perpetrators. It meant Jews. Whether someone was "Aryan" did not depend on the person but on their ancestors. There were exceptions, for example for front-line soldiers of the First World War. That also shows: it was about origin, not about performance at work.
+      - type: definition
+        term:
+          de: „Arier“
+          en: '"Aryan"'
+        explanation:
+          de: Ein Wort der Nazi-Ideologie. Es sollte angeblich „reinrassige“ Deutsche bezeichnen. Wissenschaftlich ist es unsinnig.
+          en: A word of Nazi ideology. It was supposed to describe "racially pure" Germans. Scientifically it makes no sense.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: single-choice
+        id: gesetz-grund
+        text:
+          de: Der Gesetzestext nennt als Grund für die Entlassung nur die Abstammung, nicht die Arbeit der Beamten. Was zeigt das über den Antisemitismus der Nationalsozialisten?
+          en: The text of the law names only descent as the reason for dismissal, not the officials' work. What does this show about Nazi antisemitism?
+        material:
+          - type: quote
+            text:
+              de: "Beamte, die nicht arischer Abstammung sind, sind in den Ruhestand (§§ 8 ff.) zu versetzen; …"
+              en: "Civil servants who are not of Aryan descent are to be retired (§§ 8 ff.); …"
+            origin:
+              author: { de: "Die Reichsregierung", en: "The Reich government" }
+              work:
+                {
+                  de: "Berufsbeamtengesetz, § 3 Absatz 1, 1933",
+                  en: "Civil Service Law, § 3 (1), 1933 (English - own translation)",
+                }
+              year: 1933
+            source: https://www.servat.unibe.ch/dns/RGBl_1933_I_175_G_Berufsbeamtentum.html
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Er richtete sich gegen Menschen wegen ihrer angeblichen Herkunft, nicht wegen ihres Handelns.
+              en: It was aimed at people because of their supposed origin, not because of what they did.
+            correct: true
+            info:
+              de: Richtig. Wer entlassen wurde, hatte nichts falsch gemacht. Das Gesetz knüpft an die Vorfahren an.
+              en: Correct. Those who were dismissed had done nothing wrong. The law links to ancestors.
+          - text:
+              de: Er reagierte auf Fehler einzelner jüdischer Beamter bei ihrer Arbeit.
+              en: It reacted to mistakes made by individual Jewish officials in their work.
+            correct: false
+            info:
+              de: Von Arbeit oder Fehlern steht nichts im Text. Der Grund ist die angebliche Abstammung.
+              en: Nothing about work or mistakes is in the text. The reason is supposed descent.
+          - text:
+              de: Er entstand neu im Jahr 1933 und war vorher unbekannt.
+              en: It arose newly in 1933 and was unknown before.
+            correct: false
+            info:
+              de: Judenfeindschaft gab es schon lange. Im Jahr 1933 wurde sie zum Handeln des Staates.
+              en: Hostility to Jews had existed for a long time. In 1933 it became action by the state.
+          - text:
+              de: Er galt nur für Beamte, die sich politisch gegen die Regierung äußerten.
+              en: It applied only to officials who spoke out politically against the government.
+            correct: false
+            info:
+              de: Politische Gegner traf eine andere Regel des Gesetzes. Dieser Absatz betrifft die Abstammung.
+              en: Political opponents were hit by a different rule of the law. This paragraph concerns descent.
+        explanation:
+          de: Antisemitismus macht Menschen zu einer Gruppe und straft sie für das, was sie angeblich sind, nicht für das, was sie tun.
+          en: Antisemitism turns people into a group and punishes them for what they supposedly are, not for what they do.
+      - type: matching
+        id: taeterwoerter
+        text:
+          de: Ordne die Wörter der Täter der Erklärung zu.
+          en: Match the words of the perpetrators to their explanation.
+        pairs:
+          - left: { de: "„nicht arischer Abstammung“", en: '"not of Aryan descent"' }
+            right:
+              {
+                de: "Gemeint waren Jüdinnen und Juden und ihre Nachkommen.",
+                en: "It meant Jews and their descendants.",
+              }
+          - left:
+              { de: "„Wiederherstellung des Berufsbeamtentums“", en: '"Restoration of the Professional Civil Service"' }
+            right:
+              {
+                de: "Der Name verschleiert, dass Gegner und Juden entlassen wurden.",
+                en: "The name disguises that opponents and Jews were dismissed.",
+              }
+          - left: { de: "„Rasse“ als Ordnung der Menschen", en: '"race" as an order of people' }
+            right:
+              {
+                de: "Eine erfundene Einteilung ohne wissenschaftliche Grundlage.",
+                en: "An invented division without scientific basis.",
+              }
+        distractors:
+          - de: Ein Gesetz zum Schutz der Beamten.
+            en: A law to protect civil servants.
+        explanation:
+          de: Die Täter wählten Wörter, die Verfolgung harmlos oder wissenschaftlich klingen ließen. Darum prüfen wir Wörter und setzen sie in Anführungszeichen.
+          en: The perpetrators chose words that made persecution sound harmless or scientific. That is why we examine words and put them in quotation marks.

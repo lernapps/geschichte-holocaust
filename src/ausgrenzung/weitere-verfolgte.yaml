@@ -1,0 +1,233 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weitere verfolgte Gruppen
+  en: Other persecuted groups
+description:
+  de: Drei Lebenswege von Menschen, die als Sinti, als Kind mit Behinderung oder als Zeuge Jehovas verfolgt wurden, und ein Urteil zum Kapitel.
+  en: Three life stories of people persecuted as Sinti, as a child with a disability or as a Jehovah's Witness, and a judgement for the chapter.
+competencies: [weitere-verfolgte]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Nicht nur Juden wurden verfolgt
+      en: Not only Jews were persecuted
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie wurde aus Ausgrenzung Verfolgung, und wen traf sie?**
+
+            Die Nationalsozialisten verfolgten viele Gruppen. Sie ordneten Menschen in Gruppen und sagten, manche seien „minderwertig“. Das Wort ist ein Wort der Täter. Es ist falsch. Hier lernst du drei Menschen kennen, die in drei verschiedenen Gruppen verfolgt wurden. Alle drei sind echte Menschen. Wir erzählen nur, was Quellen belegen.
+          en: |
+            **Key question: How did exclusion become persecution, and whom did it hit?**
+
+            The Nazis persecuted many groups. They sorted people into groups and said some were "inferior". That word belongs to the perpetrators. It is false. Here you meet three people who were persecuted in three different groups. All three are real people. We tell only what sources document.
+  - type: section
+    id: ernst
+    title:
+      de: Ernst Lossa, ein Junge mit Behinderung
+      en: Ernst Lossa, a boy classed as disabled
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ernst Lossa** wurde am 1. November 1929 in Augsburg geboren. Er gehörte zur Minderheit der Jenischen. Seine Mutter starb 1933, sein Vater kam 1939 im Konzentrationslager um. Ernst wuchs in Kinderheimen auf. 1942 kam er in die Heil- und Pflegeanstalt Kaufbeuren, im Mai 1943 nach Irsee. Dort wurde er am 9. August 1944 ermordet. Er war 14 Jahre alt.
+
+            Die Nationalsozialisten nannten kranke und behinderte Menschen „lebensunwertes Leben“. Das ist ein Wort der Täter. Es ist falsch und menschenverachtend. Mit der „Aktion T4“ ermordeten sie in sechs Tötungsanstalten bis August 1941 über 70.000 Menschen.
+
+            Seit 2009 erinnert ein Stolperstein an Ernst Lossa. In Augsburg ist seit 2007 eine Straße nach ihm benannt. Quelle: Wikipedia, Ernst Lossa, https://de.wikipedia.org/wiki/Ernst_Lossa; Wikipedia, Aktion T4, https://de.wikipedia.org/wiki/Aktion_T4.
+          en: |
+            **Ernst Lossa** was born on 1 November 1929 in Augsburg. He belonged to the Jenisch minority. His mother died in 1933, his father died in a concentration camp in 1939. Ernst grew up in children's homes. In 1942 he was sent to the Kaufbeuren psychiatric institution and in May 1943 to Irsee. There he was murdered on 9 August 1944. He was 14 years old.
+
+            The Nazis called sick and disabled people "life unworthy of life". That is a word of the perpetrators. It is false and inhuman. With "Aktion T4" they murdered more than 70,000 people in six killing centres by August 1941.
+
+            Since 2009 a Stolperstein remembers Ernst Lossa. A street in Augsburg has been named after him since 2007. Source: Wikipedia, Ernst Lossa, https://de.wikipedia.org/wiki/Ernst_Lossa; Wikipedia, Aktion T4, https://de.wikipedia.org/wiki/Aktion_T4.
+  - type: section
+    id: zilli
+    title:
+      de: Zilli Schmidt, eine Sintezza
+      en: Zilli Schmidt, a Sinti woman
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Zilli Schmidt** wurde am 10. Juli 1924 geboren. Sie war eine Sintezza, eine Frau aus der Gruppe der Sinti. Im Juni 1942 wurde sie in Straßburg verhaftet. Im März 1943 kam sie nach Auschwitz-Birkenau. Ihre Eltern, ihre Schwester und ihre Tochter Gretel wurden im August 1944 ermordet. Im Februar 1945 gelang ihr die Flucht. Sie starb 2022 in Mannheim.
+
+            Sinti und Roma wurden von den Nationalsozialisten als Gruppe verfolgt. Das United States Holocaust Memorial Museum schätzt, dass mindestens 250.000 und möglicherweise bis zu 500.000 Sinti und Roma ermordet wurden. Entschädigung für Zilli Schmidt wurde zunächst abgelehnt. 1988 sagte sie als Zeugin in einem Prozess aus. Quelle: Wikipedia, Zilli Schmidt, https://de.wikipedia.org/wiki/Zilli_Schmidt; USHMM, https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945.
+          en: |
+            **Zilli Schmidt** was born on 10 July 1924. She was a Sinti woman, from the Sinti group. In June 1942 she was arrested in Strasbourg. In March 1943 she was taken to Auschwitz-Birkenau. Her parents, her sister and her daughter Gretel were murdered in August 1944. In February 1945 she managed to escape. She died in Mannheim in 2022.
+
+            The Nazis persecuted Sinti and Roma as a group. The United States Holocaust Memorial Museum estimates that at least 250,000 and possibly up to 500,000 Sinti and Roma were murdered. Compensation for Zilli Schmidt was at first refused. In 1988 she testified as a witness in a trial. Source: Wikipedia, Zilli Schmidt, https://de.wikipedia.org/wiki/Zilli_Schmidt; USHMM, https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945.
+  - type: section
+    id: august
+    title:
+      de: August Dickmann, ein Zeuge Jehovas
+      en: August Dickmann, a Jehovah's Witness
+    blocks:
+      - type: text
+        text:
+          de: |
+            **August Dickmann** wurde am 7. Januar 1910 in Dinslaken geboren. Er war ein Zeuge Jehovas. Aus Glaubensgründen verweigerte er den Kriegsdienst. Er kam in das Konzentrationslager Sachsenhausen. Dort wurde er am 15. September 1939 ermordet. Er war 29 Jahre alt. Eine Gedenktafel in Sachsenhausen erinnert an ihn. Quelle: Wikipedia, August Dickmann, https://de.wikipedia.org/wiki/August_Dickmann.
+
+            Auch Homosexuelle wurden verfolgt: Der Paragraf 175 bestrafte Männer, die Männer liebten. Viele kamen ins Gefängnis oder in Lager. Hier steht kein Einzelfall, weil die Quellenlage für einen Lebensweg, den wir Kindern zumuten wollen, nicht sicher genug war. Quelle: USHMM, https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime.
+          en: |
+            **August Dickmann** was born on 7 January 1910 in Dinslaken. He was a Jehovah's Witness. For reasons of faith he refused military service. He was sent to the Sachsenhausen concentration camp. There he was murdered on 15 September 1939. He was 29 years old. A memorial plaque in Sachsenhausen remembers him. Source: Wikipedia, August Dickmann, https://de.wikipedia.org/wiki/August_Dickmann.
+
+            Homosexuals were persecuted too: Paragraph 175 punished men who loved men. Many were sent to prison or to camps. No single person is told here, because the sources for a life story that we want to put before children were not secure enough. Source: USHMM, https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: matching
+        id: lebenswege
+        text:
+          de: Ordne jede Person dem zu, was von ihr belegt ist.
+          en: Match each person to what is documented about them.
+        pairs:
+          - left: { de: "Ernst Lossa", en: "Ernst Lossa" }
+            right:
+              {
+                de: "Wurde 14 Jahre alt und starb in der Anstalt Irsee.",
+                en: "Lived to the age of 14 and died in the Irsee institution.",
+              }
+          - left: { de: "Zilli Schmidt", en: "Zilli Schmidt" }
+            right:
+              {
+                de: "Wurde 1943 nach Auschwitz-Birkenau gebracht und überlebte.",
+                en: "Was taken to Auschwitz-Birkenau in 1943 and survived.",
+              }
+          - left: { de: "August Dickmann", en: "August Dickmann" }
+            right:
+              {
+                de: "Verweigerte den Kriegsdienst und wurde in Sachsenhausen ermordet.",
+                en: "Refused military service and was murdered in Sachsenhausen.",
+              }
+        distractors:
+          - de: Wurde 1938 aus dem Schuldienst entlassen und wanderte aus.
+            en: Was dismissed from teaching in 1938 and emigrated.
+        explanation:
+          de: "Die Nationalsozialisten verfolgten Menschen aus verschiedenen Gründen: wegen angeblicher Herkunft, wegen Krankheit oder Behinderung und wegen ihres Glaubens."
+          en: "The Nazis persecuted people for different reasons: because of supposed origin, because of illness or disability, and because of their faith."
+      - type: single-choice
+        id: gemeinsam
+        text:
+          de: Was verbindet die Verfolgung von Ernst Lossa, Zilli Schmidt und August Dickmann?
+          en: What links the persecution of Ernst Lossa, Zilli Schmidt and August Dickmann?
+        options:
+          - text:
+              de: Der Staat verfolgte sie nach Merkmalen einer Gruppe, nicht nach ihren Taten.
+              en: The state persecuted them by features of a group, not by their deeds.
+            correct: true
+            info:
+              de: Richtig. Bei Ernst Lossa zählte die Zuschreibung als „lebensunwert“, bei Zilli Schmidt die Zugehörigkeit zu den Sinti, bei August Dickmann seine Glaubensgemeinschaft und seine Weigerung.
+              en: Correct. For Ernst Lossa the label \"unworthy of life\" counted, for Zilli Schmidt belonging to the Sinti, for August Dickmann his faith community and his refusal.
+          - text:
+              de: Alle drei hatten Straftaten begangen, für die sie bestraft wurden.
+              en: All three had committed crimes for which they were punished.
+            correct: false
+            info:
+              de: Die Quellen nennen keine Verbrechen. Es war Verfolgung durch den Staat.
+              en: The sources name no crimes. It was persecution by the state.
+          - text:
+              de: Alle drei gehörten zur selben Gruppe.
+              en: All three belonged to the same group.
+            correct: false
+            info:
+              de: "Sie gehörten zu verschiedenen Gruppen: Jenische und Menschen mit Behinderung, Sinti, Zeugen Jehovas."
+              en: "They belonged to different groups: Jenisch people and people classed as disabled, Sinti, Jehovah's Witnesses."
+          - text:
+              de: Alle drei wurden erst nach Kriegsbeginn 1939 verfolgt.
+              en: All three were persecuted only after the war began in 1939.
+            correct: false
+            info:
+              de: Die Verfolgung hatte schon vor 1939 begonnen. Das zeigt dieses Kapitel an den Gesetzen von 1933 bis 1938.
+              en: Persecution had begun before 1939. This chapter shows it with the laws from 1933 to 1938.
+        explanation:
+          de: "Verfolgung nach Gruppenmerkmalen heißt: Es zählt nicht, was ein Mensch tut, sondern was ihm zugeschrieben wird."
+          en: "Persecution by group features means: what counts is not what a person does but what is ascribed to them."
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zum Kapitel
+      en: Judgement for the chapter
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Wie nahm der Staat Menschen Schritt für Schritt ihre Rechte, und wen traf das?**
+
+            Urteile selbst. Dazu brauchst du Belege aus dem Kapitel.
+          en: |
+            **Key question of the chapter: How did the state take away people's rights step by step, and whom did it hit?**
+
+            Form your own judgement. You need evidence from the chapter.
+      - type: multiple-choice
+        id: belege
+        text:
+          de: Welche Belege aus dem Kapitel zeigen, dass die Verfolgung vom Staat ausging? Wähle alle, die passen.
+          en: Which pieces of evidence from the chapter show that the persecution was carried out by the state? Choose all that fit.
+        options:
+          - text:
+              de: Die Nürnberger Gesetze wurden vom Reichstag beschlossen und im Reichsgesetzblatt veröffentlicht.
+              en: The Nuremberg Laws were passed by the Reichstag and published in the Reich Law Gazette.
+            correct: true
+            info:
+              de: Richtig. Gesetze sind Handeln des Staates.
+              en: Correct. Laws are action by the state.
+          - text:
+              de: Das Fernschreiben der Gestapo bereitete Festnahmen vor, bevor die Gewalt begann.
+              en: The Gestapo telex prepared arrests before the violence began.
+            correct: true
+            info:
+              de: Richtig. Eine Behörde plante.
+              en: Correct. An authority planned.
+          - text:
+              de: Die Polizeiverordnung machte den Judenstern für alle Juden ab sechs Jahren zur Pflicht.
+              en: The police decree made the Jewish star compulsory for all Jews from the age of six.
+            correct: true
+            info:
+              de: Richtig. Eine Verordnung ist ein staatlicher Befehl.
+              en: Correct. A decree is a state order.
+          - text:
+              de: Die Neue Synagoge in Berlin blieb stehen, weil ein Polizist eingriff.
+              en: The New Synagogue in Berlin remained standing because a police officer stepped in.
+            correct: false
+            info:
+              de: Das ist ein Beleg dafür, dass Menschen Handlungsspielraum hatten, nicht dafür, dass die Verfolgung vom Staat ausging.
+              en: That is evidence that people had room to act, not that the persecution came from the state.
+        explanation:
+          de: Gesetze, Verordnungen und Befehle von Behörden zeigen, dass der Staat selbst entrechtete und verfolgte.
+          en: Laws, decrees and orders from authorities show that the state itself deprived people of rights and persecuted them.
+      - type: single-choice
+        id: urteilsart
+        text:
+          de: Welche Aussage ist ein begründetes Urteil und keine bloße Beschreibung?
+          en: Which statement is a reasoned judgement and not merely a description?
+        options:
+          - text:
+              de: Die Entrechtung war ein Weg in vielen Schritten, weil jeder Schritt auf dem früheren aufbaute, vom Boykott bis zum Judenstern.
+              en: The loss of rights was a path in many steps, because each step built on the earlier one, from the boycott to the Jewish star.
+            correct: true
+            info:
+              de: Richtig. Das Urteil sagt etwas und gibt einen Grund mit Belegen.
+              en: Correct. The judgement says something and gives a reason with evidence.
+          - text:
+              de: Am 15. September 1935 beschloss der Reichstag die Nürnberger Gesetze.
+              en: On 15 September 1935 the Reichstag passed the Nuremberg Laws.
+            correct: false
+            info:
+              de: Das ist ein Datum und eine Beschreibung, aber kein Urteil.
+              en: That is a date and a description, but not a judgement.
+          - text:
+              de: Das war eine schlimme Zeit.
+              en: That was a bad time.
+            correct: false
+            info:
+              de: Das ist ein Eindruck ohne Begründung und ohne Beleg.
+              en: That is an impression without a reason and without evidence.
+        explanation:
+          de: Ein Urteil nennt eine Einschätzung, begründet sie und stützt sie mit Belegen.
+          en: A judgement states an assessment, gives a reason and supports it with evidence.

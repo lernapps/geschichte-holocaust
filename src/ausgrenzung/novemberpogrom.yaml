@@ -1,0 +1,233 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Novemberpogrom 1938
+  en: The November pogrom of 1938
+description:
+  de: Was in der Nacht vom 9. auf den 10. November 1938 geschah, wer es vorbereitete und was es für die Verfolgten hieß.
+  en: What happened in the night of 9 to 10 November 1938, who prepared it and what it meant for the persecuted.
+competencies: [novemberpogrom-1938]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Nacht im November
+      en: A night in November
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was geschah am 9. und 10. November 1938, und war es ein „Volkszorn“?**
+
+            In der Nacht vom 9. auf den 10. November 1938 brannten im ganzen Deutschen Reich Synagogen. Geschäfte von Jüdinnen und Juden wurden zerstört. Tausende Männer wurden verhaftet. Die Nationalsozialisten nannten das später „Reichskristallnacht“. Das Wort ist ein Wort der Täter und macht die Gewalt klein. Wir sagen **Novemberpogrom**.
+          en: |
+            **Key question: What happened on 9 and 10 November 1938, and was it "the people's anger"?**
+
+            In the night of 9 to 10 November 1938 synagogues burned throughout the German Reich. Shops of Jews were destroyed. Thousands of men were arrested. The Nazis later called it "Reichskristallnacht". That word belongs to the perpetrators and makes the violence small. We say **November pogrom**.
+      - type: definition
+        term:
+          de: Pogrom
+          en: Pogrom
+        explanation:
+          de: Ein gewaltsamer Überfall auf eine Minderheit, hier auf Jüdinnen und Juden.
+          en: A violent attack on a minority, here on Jews.
+      - type: text
+        text:
+          de: |
+            Anlass war ein Attentat: Am 7. November 1938 schoss in Paris ein junger Mann auf den deutschen Diplomaten Ernst vom Rath. Die Nationalsozialisten benutzten das als Vorwand. Sie sagten, das „Volk“ räche sich. Prüfen wir die Quelle.
+          en: |
+            The reason given was an assassination: on 7 November 1938 a young man shot the German diplomat Ernst vom Rath in Paris. The Nazis used this as a pretext. They said the "people" was taking revenge. Let us examine a source.
+  - type: section
+    id: quelle
+    title:
+      de: "Quelle: Ein Fernschreiben der Gestapo"
+      en: "Source: A telex of the Gestapo"
+    blocks:
+      - type: quote
+        text:
+          de: "Es ist vorzubereiten die Festnahme von etwa 20—30 000 Juden im Reiche. Es sind auszuwählen vor allem vermögende Juden."
+          en: "The arrest of about 20—30 000 Jews in the Reich is to be prepared. Above all, wealthy Jews are to be selected."
+        origin:
+          author:
+            {
+              de: "Geheime Staatspolizei (Gestapo), Amt II, Müller",
+              en: "Secret State Police (Gestapo), office II, Müller",
+            }
+          work:
+            {
+              de: "Fernschreiben vom 9. November 1938, 23.55 Uhr, Ziffer 3; Abdruck in Aus Politik und Zeitgeschichte 45/1954",
+              en: "Telex of 9 November 1938, 23.55 hrs, item 3; reprinted in Aus Politik und Zeitgeschichte 45/1954 (English - own translation)",
+            }
+          year: 1938
+        source: https://www.bpb.de/system/files/apuz_files/1954-45/APuZ_1954_45.pdf
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Fernschreiben
+          en: Source card for the telex
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: "Ein Befehl der Geheimen Staatspolizei, per Fernschreiber an ihre Dienststellen."
+              en: "An order of the Secret State Police, sent by telex to its offices."
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: "Die Gestapo, die Geheime Staatspolizei, Amt II unter Heinrich Müller."
+              en: "The Gestapo, the Secret State Police, office II under Heinrich Müller."
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: "Am Abend des 9. November 1938, vor Mitternacht."
+              en: "On the evening of 9 November 1938, before midnight."
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für die Dienststellen der Gestapo im ganzen Reich. Es war nicht für die Öffentlichkeit bestimmt."
+              en: "For Gestapo offices across the Reich. It was not meant for the public."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: "Die Verhaftungen sollten vorbereitet sein, bevor die Gewalt auf der Straße begann. Besonders „vermögende“ Juden sollten festgenommen werden."
+              en: 'The arrests were to be prepared before the violence began in the streets. Especially "wealthy" Jews were to be arrested.'
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remnant or tradition?**"
+            - de: "Überrest: ein Dokument der Täter aus dem Jahr 1938. Es ist als Abdruck von 1954 überliefert."
+              en: "Remnant: a document of the perpetrators from 1938. It survives as a reprint of 1954."
+      - type: text
+        text:
+          de: |
+            Die Quelle zeigt: Die Behörden bereiteten die Festnahmen vor, bevor die Gewalt begann. Die Gewalt ging von SA-Männern und anderen aus, oft in Zivil. Viele Menschen sahen zu. Das Wort „Volkszorn“ war eine Erfindung der Propaganda.
+          en: |
+            The source shows: the authorities prepared the arrests before the violence began. The violence came from SA men and others, often in plain clothes. Many people watched. The word "people's anger" was an invention of propaganda.
+  - type: section
+    id: zahlen
+    title:
+      de: Wie viele waren es?
+      en: How many were there?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Genaue Zahlen gibt es nicht. Verschiedene Quellen nennen verschiedene Zahlen. Das hat Gründe: Die Täter zählten selbst, und sie zählten nicht alles.
+
+            - **Synagogen:** Ein Bericht Reinhard Heydrichs an Hermann Göring vom 11. November 1938 nennt 191 in Brand gesteckte und 76 vollständig zerstörte Synagogen. Das United States Holocaust Memorial Museum (USHMM) schreibt von mehr als 1.400 zerstörten oder beschädigten Synagogen und Betsälen.
+            - **Verhaftete:** Heydrich nennt „rund 20 000“. Das USHMM spricht von etwa 26.000, die deutsche Wikipedia nennt mindestens 30.000. Sie kamen in die Lager Dachau, Buchenwald und Sachsenhausen.
+            - **Tote:** Heydrich meldet 36 Tote. Das Oberste Parteigericht der NSDAP nannte später 91. Schätzungen der Forschung liegen zwischen mehreren Hundert und etwa tausend und mehr, weil auch Menschen mitgezählt werden, die sich das Leben nahmen oder in den Lagern starben.
+          en: |
+            There are no exact numbers. Different sources give different numbers. There are reasons: the perpetrators did their own counting, and they did not count everything.
+
+            - **Synagogues:** A report by Reinhard Heydrich to Hermann Göring of 11 November 1938 names 191 synagogues set on fire and 76 completely destroyed. The United States Holocaust Memorial Museum (USHMM) writes of more than 1,400 synagogues and prayer rooms destroyed or damaged.
+            - **Arrested:** Heydrich says "about 20 000". The USHMM speaks of about 26,000, the German Wikipedia names at least 30,000. They were taken to the camps at Dachau, Buchenwald and Sachsenhausen.
+            - **Dead:** Heydrich reports 36 dead. The Supreme Party Court of the NSDAP later named 91. Research estimates range from several hundred to about a thousand and more, because people who took their own lives or died in the camps are also counted.
+      - type: text
+        text:
+          de: "Quellen: Aus Politik und Zeitgeschichte 45/1954 (bpb), https://www.bpb.de/system/files/apuz_files/1954-45/APuZ_1954_45.pdf; USHMM, Kristallnacht, https://encyclopedia.ushmm.org/content/en/article/kristallnacht; Wikipedia, Novemberpogrome 1938, https://de.wikipedia.org/wiki/Novemberpogrome_1938."
+          en: "Sources: Aus Politik und Zeitgeschichte 45/1954 (bpb), https://www.bpb.de/system/files/apuz_files/1954-45/APuZ_1954_45.pdf; USHMM, Kristallnacht, https://encyclopedia.ushmm.org/content/en/article/kristallnacht; Wikipedia, Novemberpogrome 1938, https://de.wikipedia.org/wiki/Novemberpogrome_1938."
+  - type: section
+    id: menschen
+    title:
+      de: Menschen in dieser Nacht
+      en: People in this night
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Margot Bendheim** (echt) verlor nach dem Pogrom ihre Lehre als Schneiderin. Danach nähte sie Kostüme für den Jüdischen Kulturbund. Quelle: Stolpersteine Berlin, https://www.stolpersteine-berlin.de/de/biografie/2122.
+
+            **Die Neue Synagoge in Berlin** brannte in dieser Nacht nicht ab. Der Polizeirevierleiter Wilhelm Krützfeld griff ein, die Feuerwehr löschte. Das Gebäude blieb stehen. Es zeigt: Menschen hatten Handlungsspielraum. Quelle: Wikipedia, Neue Synagoge (Berlin), https://de.wikipedia.org/wiki/Neue_Synagoge_(Berlin).
+          en: |
+            **Margot Bendheim** (real) lost her apprenticeship as a seamstress after the pogrom. After that she sewed costumes for the Jewish Cultural League (Jüdischer Kulturbund). Source: Stolpersteine Berlin, https://www.stolpersteine-berlin.de/de/biografie/2122.
+
+            **The New Synagogue in Berlin** did not burn down that night. The police station chief Wilhelm Krützfeld stepped in, and the fire brigade put the fire out. The building remained standing. It shows: people had room to act. Source: Wikipedia, Neue Synagoge (Berlin), https://de.wikipedia.org/wiki/Neue_Synagoge_(Berlin).
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: single-choice
+        id: geplant
+        text:
+          de: Was zeigt das Fernschreiben über den Novemberpogrom?
+          en: What does the telex show about the November pogrom?
+        material:
+          - type: quote
+            text:
+              de: "Es ist vorzubereiten die Festnahme von etwa 20—30 000 Juden im Reiche. Es sind auszuwählen vor allem vermögende Juden."
+              en: "The arrest of about 20—30 000 Jews in the Reich is to be prepared. Above all, wealthy Jews are to be selected."
+            origin:
+              author: { de: "Gestapo, Amt II, Müller", en: "Gestapo, office II, Müller" }
+              work:
+                {
+                  de: "Fernschreiben vom 9. November 1938, Ziffer 3",
+                  en: "Telex of 9 November 1938, item 3 (English - own translation)",
+                }
+              year: 1938
+            source: https://www.bpb.de/system/files/apuz_files/1954-45/APuZ_1954_45.pdf
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Die Behörden bereiteten Festnahmen vor, bevor die Gewalt auf der Straße begann.
+              en: The authorities prepared arrests before the violence in the streets began.
+            correct: true
+            info:
+              de: Richtig. „Vorzubereiten“ heißt, dass der Plan vor den Taten stand.
+              en: Correct. "To be prepared" means the plan existed before the acts.
+          - text:
+              de: Die Gestapo wurde von der Gewalt der Menge überrascht und reagierte.
+              en: The Gestapo was surprised by the violence of the crowd and reacted.
+            correct: false
+            info:
+              de: Das Fernschreiben ist vor Mitternacht abgeschickt worden und spricht von Vorbereitung, nicht von Überraschung.
+              en: The telex was sent before midnight and speaks of preparation, not surprise.
+          - text:
+              de: Die Verhaftungen sollten Straftäter treffen, die jüdische Geschäfte angezündet hatten.
+              en: The arrests were meant for criminals who had set Jewish shops on fire.
+            correct: false
+            info:
+              de: Es wird kein Verbrechen genannt. Ausgewählt werden sollten „vermögende Juden“, also Menschen wegen ihres Besitzes und ihrer angeblichen Zugehörigkeit.
+              en: No crime is named. "Wealthy Jews" were to be selected, that is, people because of their property and supposed membership.
+          - text:
+              de: Die Polizei sollte Jüdinnen und Juden vor der wütenden Menge schützen.
+              en: The police were to protect Jews from the angry crowd.
+            correct: false
+            info:
+              de: Von Schutz steht nichts im Text. Es geht um Festnahmen der Verfolgten selbst.
+              en: Nothing about protection is in the text. It is about arresting the persecuted themselves.
+        explanation:
+          de: Die Quelle widerspricht der Behauptung vom spontanen „Volkszorn“. Eine Quelle der Täter kann zeigen, was die Täter vorhatten.
+          en: The source contradicts the claim of spontaneous "people's anger". A source from the perpetrators can show what the perpetrators planned.
+      - type: multiple-choice
+        id: zahlen-spanne
+        text:
+          de: Für die Zahl der Toten des Pogroms nennen Quellen sehr verschiedene Zahlen, von 36 bis über tausend. Welche Gründe passen dazu?
+          en: Sources give very different numbers for the dead of the pogrom, from 36 to over a thousand. Which reasons fit?
+        options:
+          - text:
+              de: Der Täterbericht meldete nur einen Teil der Toten.
+              en: The perpetrators' report counted only part of the dead.
+            correct: true
+            info:
+              de: Richtig. Der Bericht Heydrichs nennt 36 Tote, die spätere Forschung zählt deutlich mehr.
+              en: Correct. Heydrich's report names 36 dead; later research counts many more.
+          - text:
+              de: Spätere Forschung zählt auch Menschen, die sich das Leben nahmen oder in den Lagern starben.
+              en: Later research also counts people who took their own lives or died in the camps.
+            correct: true
+            info:
+              de: Richtig. Dadurch wird die Zahl größer, und es bleibt eine Spanne.
+              en: Correct. That makes the number larger, and a range remains.
+          - text:
+              de: Niemand schrieb damals Zahlen auf, deshalb kann man nichts sagen.
+              en: Nobody wrote numbers down at the time, so nothing can be said.
+            correct: false
+            info:
+              de: Es gibt Berichte der Täter und Forschung. Sie widersprechen sich, aber man kann sie vergleichen.
+              en: There are reports by the perpetrators and there is research. They disagree, but they can be compared.
+          - text:
+              de: Die Forschung hat die Zahlen später frei erfunden.
+              en: Researchers invented the numbers freely later.
+            correct: false
+            info:
+              de: Forscherinnen und Forscher werten Akten und Berichte aus und nennen darum eine Spanne mit Quellen.
+              en: Researchers evaluate files and reports and therefore name a range with sources.
+        explanation:
+          de: Wo Quellen verschieden zählen, nennt man die Spanne und sagt, woher die Zahlen kommen.
+          en: Where sources count differently, one names the range and says where the numbers come from.

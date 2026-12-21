@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Wiederholung der Grundlagen, auf denen dieses Kapitel aufbaut.
+  en: A reminder of the basics this chapter builds on.
+recap:
+  - geschichte/ns-ideologie
+  - geschichte/ermaechtigungsgesetz
+  - geschichte/terror-und-verfolgung
+  - geschichte/juden-im-19-jahrhundert
+blocks:
+  - type: note
+    title:
+      de: Hinweis
+      en: Note
+    blocks:
+      - type: text
+        text:
+          de: Dieses Kapitel handelt von der Ausgrenzung, Entrechtung und Verfolgung von Menschen und von Mord; es zeigt keine Bilder von Toten oder von Gewalt.
+          en: This chapter is about the exclusion, loss of rights and persecution of people, and about murder; it shows no pictures of the dead or of violence.
+  - type: section
+    id: wiederholung
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            - **NS-Ideologie:** Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.
+            - **Ermächtigungsgesetz:** Ich kann erklären, wie die Nationalsozialisten 1933 mit dem Ermächtigungsgesetz die Demokratie und den Rechtsstaat abschafften.
+            - **Terror gegen politische Gegner:** Ich kann erklären, wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte.
+            - **Juden im 19. Jahrhundert:** Ich kann beschreiben, wie Juden im 19. Jahrhundert gleiche Rechte erhielten und zugleich ein neuer Antisemitismus entstand.
+
+            Wörter wie „Rassenlehre“ und „Volksgemeinschaft“ sind Wörter der Täter. Sie stehen in diesem Explainer immer in Anführungszeichen.
+          en: |
+            - **Nazi ideology:** I can explain the basic ideas of Nazi ideology, for example "racial doctrine", "leader principle" and "national community".
+            - **Enabling Act:** I can explain how the Nazis abolished democracy and the rule of law in 1933 with the Enabling Act.
+            - **Terror against political opponents:** I can explain how the Nazi state persecuted opponents with terror, secret police and concentration camps.
+            - **Jews in the 19th century:** I can describe how Jews gained equal rights in the 19th century and how, at the same time, a new antisemitism arose.
+
+            Words such as "racial doctrine" and "national community" are words of the perpetrators. They always appear in quotation marks in this explainer.
