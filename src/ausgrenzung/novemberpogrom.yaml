@@ -136,6 +136,19 @@ blocks:
             **Margot Bendheim** (real) lost her apprenticeship as a seamstress after the pogrom. After that she sewed costumes for the Jewish Cultural League (Jüdischer Kulturbund). Source: Stolpersteine Berlin, https://www.stolpersteine-berlin.de/de/biografie/2122.
 
             **The New Synagogue in Berlin** did not burn down that night. The police station chief Wilhelm Krützfeld stepped in, and the fire brigade put the fire out. The building remained standing. It shows: people had room to act. Source: Wikipedia, Neue Synagoge (Berlin), https://de.wikipedia.org/wiki/Neue_Synagoge_(Berlin).
+      - type: figure
+        image: images/neue-synagoge-berlin-foto-1878.jpg
+        alt:
+          de: "Sepiafarbene Fotografie der Neuen Synagoge in Berlin mit Kuppel und zwei Türmen, davor eine Straße."
+          en: "A sepia photograph of the New Synagogue in Berlin with a dome and two towers, a street in front."
+        caption:
+          de: "Die Neue Synagoge in der Oranienburger Straße in Berlin, fotografiert 1878. Das Gebäude stand lange vor dem Pogrom und überstand die Nacht vom 9. auf den 10. November 1938. Im November 1943 wurde es durch einen Luftangriff schwer beschädigt."
+          en: "The New Synagogue in Oranienburger Straße in Berlin, photographed in 1878. The building stood long before the pogrom and survived the night of 9 to 10 November 1938. In November 1943 it was badly damaged by an air raid."
+        source: https://hdl.handle.net/10934/RM0001.COLLECT.264541
+        author:
+          de: "Johann Friedrich Stiehm, Berlin (Rijksmuseum Amsterdam, RP-F-F24370)"
+          en: "Johann Friedrich Stiehm, Berlin (Rijksmuseum Amsterdam, RP-F-F24370)"
+        licence: gemeinfrei
   - type: section
     id: uebung
     title:

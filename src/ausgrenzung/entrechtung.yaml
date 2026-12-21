@@ -167,6 +167,19 @@ blocks:
           year: 1941
         source: https://www.servat.unibe.ch/dns/RGBl_1941_I_547_PVO_Kennzeichnung_Juden.html
         licence: gemeinfrei
+      - type: figure
+        image: images/judenstern-jood-1942.jpg
+        alt:
+          de: "Gelber, sechszackiger Stoffstern mit schwarzer Umrandung und der Aufschrift „Jood“."
+          en: 'A yellow six-pointed cloth star with a black outline and the inscription "Jood".'
+        caption:
+          de: "Ein Stern aus Stoff, wie er Verfolgten vorgeschrieben wurde. Dieser ist die niederländische Ausführung mit der Aufschrift „Jood“ (Mai 1942). Im Deutschen Reich stand „Jude“ darauf. Der Stern ist hier ein Gegenstand, kein Schmuck: Er zeigt, wie die Kennzeichnung aussah."
+          en: 'A cloth star of the kind prescribed for the persecuted. This one is the Dutch version with the inscription "Jood" (May 1942). In the German Reich it said "Jude". The star is shown here as an object, not as decoration: it shows what the marking looked like.'
+        source: https://hdl.handle.net/21.12139/d1a7968c-832c-4a6b-963e-5591634ae0d5
+        author:
+          de: "Hersteller De Nijverheid (Enschede); Foto: Anne Frank Stichting (Anne Frank Haus Amsterdam, AFS.01558)"
+          en: "Maker De Nijverheid (Enschede); photo: Anne Frank Stichting (Anne Frank House Amsterdam, AFS.01558)"
+        licence: gemeinfrei
       - type: text
         text:
           de: |

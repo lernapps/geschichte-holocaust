@@ -43,6 +43,19 @@ blocks:
             The **Memorial to the Murdered Jews of Europe** in Berlin was designed by the architect Peter Eisenman. The Bundestag decided on it in 1999. It opened on 10 May 2005. The field of stelae has 2,711 concrete stelae. Source: Foundation Memorial to the Murdered Jews of Europe, https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/.
 
             Ask about any memorial: **What does it remember? For whom was it built? Who remembers, and what stays unseen?** A Stolperstein names a person and a fate at the place where the person lived. The memorial remembers all murdered Jews of Europe at a central place.
+      - type: figure
+        image: images/sachsenhausen-mahnmal-1967.jpg
+        alt:
+          de: "Hoher, schmaler Steinobelisk mit Reihen roter Dreiecke auf einer Wiese, davor ein kahler Baum, am Fuß eine Figurengruppe."
+          en: "A tall, narrow stone obelisk with rows of red triangles on a meadow, a bare tree in front, a group of figures at its foot."
+        caption:
+          de: "Das Mahnmal der Gedenkstätte Sachsenhausen in Oranienburg, Aufnahme von 1967. Es wurde 1961 in der DDR errichtet. Im Konzentrationslager Sachsenhausen wurde auch August Dickmann ermordet. Vergleiche es mit dem Berliner Denkmal: Was hat es für eine Form? Woran erinnert es? Wer hat es gebaut?"
+          en: "The memorial at Sachsenhausen Memorial in Oranienburg, photographed in 1967. It was built in 1961 in the GDR. August Dickmann was also murdered in the Sachsenhausen concentration camp. Compare it with the Berlin memorial: What shape does it have? What does it remember? Who built it?"
+        source: https://rs.cms.hu-berlin.de/ikb_mediathek/pages/view.php?ref=9287
+        author:
+          de: "Fotograf unbekannt (Medienbibliothek des Instituts für Kunst- und Bildgeschichte, HU Berlin, Inv.-Nr. 104.14); Mahnmal von Ludwig Deiters, Horst Kutzat, Reinhold Lingner und Kurt Tausendschön"
+          en: "Photographer unknown (media library of the Institute for Art and Visual History, HU Berlin, no. 104.14); memorial by Ludwig Deiters, Horst Kutzat, Reinhold Lingner and Kurt Tausendschön"
+        licence: CC-BY-SA-4.0
   - type: section
     id: tage
     title:
