@@ -1,0 +1,350 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Schritt für Schritt entrechtet
+  en: Losing rights step by step
+description:
+  de: Wie Gesetze und Verordnungen ab 1933 Jüdinnen und Juden die Rechte nahmen, und was das für eine Berliner Familie bedeutete.
+  en: How laws and decrees took away the rights of Jews from 1933, and what this meant for one Berlin family.
+competencies: [entrechtung-der-juden]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Familie in Berlin
+      en: A family in Berlin
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie nahm der Staat Jüdinnen und Juden Schritt für Schritt ihre Rechte?**
+
+            Margot Bendheim wurde 1921 in Berlin geboren. Sie ging von 1931 bis 1936 auf die Jüdische Mittelschule in der Großen Hamburger Straße. Danach lernte sie Schneiderin. Ihre Eltern ließen sich 1937 scheiden. Margot, ihre Mutter Auguste und ihr Bruder Ralph wohnten zusammen in Berlin. Ihr Vater Arthur lebte getrennt von ihnen.
+
+            Margot ist eine echte Person. Später nannte sie sich Margot Friedländer. Auf dieser Seite siehst du, welche Gesetze und Verordnungen ihr Leben veränderten.
+          en: |
+            **Key question: How did the state take away the rights of Jews, step by step?**
+
+            Margot Bendheim was born in Berlin in 1921. From 1931 to 1936 she went to the Jewish Middle School in Große Hamburger Straße. After that she trained as a seamstress. Her parents divorced in 1937. Margot, her mother Auguste and her brother Ralph lived together in Berlin. Her father Arthur lived apart from them.
+
+            Margot was a real person. Later she called herself Margot Friedländer. On this page you see which laws and decrees changed her life.
+      - type: note
+        title:
+          de: Echt oder erfunden?
+          en: Real or invented?
+        blocks:
+          - type: text
+            text:
+              de: Alle Menschen auf dieser Seite sind **echt**. Was wir von ihnen erzählen, stützt sich auf Quellen, die am Ende der Seite stehen. Wo die Quellen sich widersprechen oder etwas nicht belegen, sagen wir es.
+              en: All the people on this page are **real**. What we tell about them rests on sources listed at the end of the page. Where sources disagree or do not record something, we say so.
+  - type: section
+    id: zeitleiste
+    title:
+      de: Die Stufen der Entrechtung
+      en: The steps of losing rights
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Entrechtung** heißt: Der Staat nimmt Menschen Rechte, die für andere gelten. Das geschah nicht an einem Tag, sondern in vielen Schritten. Die Zeitleiste zeigt einige. Sie wächst auf den nächsten Seiten weiter.
+          en: |
+            **Loss of rights** (Entrechtung) means: the state takes away rights from some people that others keep. This did not happen on one day but in many steps. The timeline shows some of them. It grows on the next pages.
+      - type: definition
+        term:
+          de: Entrechtung
+          en: Loss of rights (Entrechtung)
+        explanation:
+          de: Der Staat nimmt bestimmten Menschen Rechte, die andere weiter haben.
+          en: The state takes rights away from certain people that others keep.
+      - type: timeline
+        data: entrechtung
+  - type: section
+    id: quelle-gesetz
+    title:
+      de: "Quelle 1: Das Reichsbürgergesetz"
+      en: "Source 1: The Reich Citizenship Law"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am 15. September 1935 beschloss der Reichstag in Nürnberg zwei Gesetze, die **Nürnberger Gesetze**. Eines davon ist das „Reichsbürgergesetz“. Die Nationalsozialisten benutzten Wörter wie „artverwandtes Blut“. Sie behaupteten, es gebe „Rassen“ und „Blut“ bestimme einen Menschen. Das ist falsch: Es gibt keine „Menschenrassen“. Wir setzen diese Wörter in Anführungszeichen, weil es Wörter der Täter sind.
+          en: |
+            On 15 September 1935 the Reichstag met in Nuremberg and passed two laws, the **Nuremberg Laws**. One of them is the "Reich Citizenship Law". The Nazis used words such as "related blood". They claimed there were "races" and that "blood" determined a person. That is false: there are no human "races". We put these words in quotation marks because they are words of the perpetrators.
+      - type: definition
+        term:
+          de: Nürnberger Gesetze
+          en: Nuremberg Laws
+        explanation:
+          de: Zwei Gesetze von 1935, die Jüdinnen und Juden zu Menschen mit weniger Rechten machten, nach der Abstammung ihrer Großeltern.
+          en: Two laws of 1935 that made Jews people with fewer rights, based on the descent of their grandparents.
+      - type: quote
+        text:
+          de: |
+            (1) Reichsbürger ist nur der Staatsangehörige deutschen oder artverwandten Blutes, der durch sein Verhalten beweist, daß er gewillt und geeignet ist, in Treue dem Deutschen Volk und Reich zu dienen.
+
+            (3) Der Reichsbürger ist der alleinige Träger der vollen politischen Rechte nach Maßgabe der Gesetze.
+          en: |
+            (1) A Reich citizen is only a national of German or related blood who proves by his conduct that he is willing and fit to serve the German people and Reich faithfully.
+
+            (3) The Reich citizen is the sole bearer of full political rights according to the laws.
+        origin:
+          author:
+            de: Reichstag
+            en: Reichstag
+          work:
+            de: Reichsbürgergesetz, § 2, Reichsgesetzblatt 1935, Teil I, S. 1146
+            en: "Reich Citizenship Law, § 2, Reich Law Gazette 1935, part I, p. 1146 (English: own translation)"
+          year: 1935
+        source: https://www.servat.unibe.ch/dns/RGBl_1935_I_1146_G_Reichsbuerger.pdf
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Reichsbürgergesetz
+          en: Source card for the Reich Citizenship Law
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: "Ein Gesetz, gedruckt im Reichsgesetzblatt."
+              en: "A law, printed in the Reich Law Gazette."
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: "Der Reichstag, in dem nur noch die NSDAP-Abgeordneten und ihre Verbündeten saßen."
+              en: "The Reichstag, where only Nazi deputies and their allies still sat."
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: "15. September 1935."
+              en: "15 September 1935."
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für alle Menschen im Deutschen Reich. Es wurde veröffentlicht und galt öffentlich."
+              en: "For everyone in the German Reich. It was published and applied openly."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: "Der Staat wollte Jüdinnen und Juden von den vollen politischen Rechten ausschließen. Wer als „Jude“ galt, bestimmte erst eine Verordnung vom 14. November 1935, nach der Herkunft der Großeltern."
+              en: 'The state wanted to exclude Jews from full political rights. Who counted as a "Jew" was fixed only by a decree of 14 November 1935, by the origin of grandparents.'
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remnant or tradition?**"
+            - de: "Überrest: Es ist der Gesetzestext selbst, so wie er damals galt."
+              en: "Remnant: it is the text of the law itself, as it applied then."
+      - type: note
+        title:
+          de: Das steckt in dem Satz
+          en: What is in that sentence
+        blocks:
+          - type: text
+            text:
+              de: Wer zum „deutschen Blut“ gehörte, entschied nicht das Verhalten eines Menschen. Es entschied die Herkunft seiner Großeltern. Jemand konnte sich ändern wollen oder gläubig oder ungläubig sein, es half nichts.
+              en: Who belonged to "German blood" was not decided by a person's conduct. It was decided by where their grandparents came from. Someone could want to change, be religious or not, it did not help.
+  - type: section
+    id: quelle-stern
+    title:
+      de: "Quelle 2: Der Judenstern"
+      en: "Source 2: The Jewish star"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am 1. September 1941 erließ der Staat eine Polizeiverordnung. Sie machte den „Judenstern“ zur Pflicht. Der Stern machte Menschen in der Öffentlichkeit sofort als Jüdinnen und Juden erkennbar. So konnten sie leichter beschimpft, kontrolliert und später abgeholt werden.
+          en: |
+            On 1 September 1941 the state issued a police decree. It made the "Jewish star" compulsory. The star made people at once recognisable as Jews in public. That made it easier to insult them, check them and later take them away.
+      - type: quote
+        text:
+          de: |
+            (1) Juden (…), die das sechste Lebensjahr vollendet haben, ist es verboten, sich in der Öffentlichkeit ohne einen Judenstern zu zeigen.
+
+            (2) Der Judenstern besteht aus einem handtellergroßen, schwarz ausgezogenen Sechsstern aus gelbem Stoff mit der schwarzen Aufschrift „Jude“. Er ist sichtbar auf der linken Brustseite des Kleidungsstücks fest aufgenäht zu tragen.
+          en: |
+            (1) Jews (…) who have completed their sixth year of life are forbidden to appear in public without a Jewish star.
+
+            (2) The Jewish star consists of a palm-sized six-pointed star, outlined in black, made of yellow cloth with the black inscription "Jew". It must be worn visibly sewn firmly onto the left breast of the garment.
+        origin:
+          author:
+            de: Reichsminister des Innern, unterzeichnet von Reinhard Heydrich
+            en: Reich Minister of the Interior, signed by Reinhard Heydrich
+          work:
+            de: Polizeiverordnung über die Kennzeichnung der Juden, § 1, Reichsgesetzblatt 1941, Teil I, S. 547
+            en: Police Decree on the Marking of Jews, § 1, Reich Law Gazette 1941, part I, p. 547 (English - own translation)
+          year: 1941
+        source: https://www.servat.unibe.ch/dns/RGBl_1941_I_547_PVO_Kennzeichnung_Juden.html
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Die Verordnung galt für Kinder ab sechs Jahren. Das Wort „Jude“ stand auf dem Stern, als wäre es ein Makel. Es war ein Zeichen des Staates, das ausgrenzen sollte.
+          en: |
+            The decree applied to children from the age of six. The word "Jew" was printed on the star as if it were a stain. It was a sign by the state meant to exclude.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: ordering
+        id: stufen-ordnen
+        text:
+          de: Ordne diese Schritte der Entrechtung, vom frühesten zum spätesten.
+          en: Put these steps of losing rights in order, from earliest to latest.
+        items:
+          - de: Boykott jüdischer Geschäfte durch die SA
+            en: Boycott of Jewish shops by the SA
+          - de: Entlassung jüdischer Beamter nach dem Berufsbeamtengesetz
+            en: Dismissal of Jewish civil servants under the Civil Service Law
+          - de: Reichsbürgergesetz, nach dem nur Menschen „deutschen oder artverwandten Blutes“ Reichsbürger sind
+            en: Reich Citizenship Law, under which only people of "German or related blood" are Reich citizens
+          - de: Pflicht, in der Öffentlichkeit den Judenstern zu tragen
+            en: Duty to wear the Jewish star in public
+          - de: Beginn der Deportationen aus dem Reich
+            en: Start of deportations from the Reich
+        explanation:
+          de: "Die Reihenfolge: Boykott am 1. April 1933, Berufsbeamtengesetz am 7. April 1933, Reichsbürgergesetz am 15. September 1935, Judenstern am 1. September 1941, erste Deportationen ab 15. Oktober 1941. Jeder Schritt baute auf dem früheren auf: Erst wurde ausgegrenzt, dann entrechtet, dann gekennzeichnet, dann abgeholt."
+          en: "The order: boycott on 1 April 1933, Civil Service Law on 7 April 1933, Citizenship Law on 15 September 1935, Jewish star on 1 September 1941, first deportations from 15 October 1941. Each step built on the earlier one: first people were excluded, then deprived of rights, then marked, then taken away."
+      - type: single-choice
+        id: gesetz-abstammung
+        text:
+          de: Woran knüpft das Reichsbürgergesetz an, wenn es bestimmt, wer Reichsbürger ist?
+          en: What does the Reich Citizenship Law link to when it decides who is a Reich citizen?
+        material:
+          - type: quote
+            text:
+              de: "Reichsbürger ist nur der Staatsangehörige deutschen oder artverwandten Blutes, der durch sein Verhalten beweist, daß er gewillt und geeignet ist, in Treue dem Deutschen Volk und Reich zu dienen."
+              en: "A Reich citizen is only a national of German or related blood who proves by his conduct that he is willing and fit to serve the German people and Reich faithfully."
+            origin:
+              author: { de: Reichstag, en: Reichstag }
+              work: { de: "Reichsbürgergesetz, § 2", en: "Reich Citizenship Law, § 2 (English - own translation)" }
+              year: 1935
+            source: https://www.servat.unibe.ch/dns/RGBl_1935_I_1146_G_Reichsbuerger.pdf
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Nur an die angebliche Abstammung. Das Verhalten allein reicht nicht.
+              en: Only to supposed descent. Conduct alone is not enough.
+            correct: true
+            info:
+              de: Richtig. Das Gesetz nennt zwei Bedingungen, aber die erste, das „Blut“, ist für Jüdinnen und Juden nicht erfüllbar. Wer als „Jude“ galt, bestimmte eine Verordnung nach den Großeltern.
+              en: Correct. The law names two conditions, but the first, the "blood", could never be met by Jews. Who counted as a "Jew" was fixed by a decree according to grandparents.
+          - text:
+              de: Nur an das Verhalten, zum Beispiel ob jemand Steuern zahlt.
+              en: Only to conduct, for example whether someone pays taxes.
+            correct: false
+            info:
+              de: Das Verhalten steht zwar im Gesetz, aber als zweite Bedingung. Wer nicht „deutschen oder artverwandten Blutes“ war, wurde ausgeschlossen, egal wie er sich verhielt.
+              en: Conduct is in the law, but as a second condition. Anyone not of "German or related blood" was excluded, however they behaved.
+          - text:
+              de: Nur an den Glauben, den ein Mensch selbst ausübt.
+              en: Only to the faith a person practises.
+            correct: false
+            info:
+              de: Der eigene Glaube entschied nicht. Auch Menschen, die nicht mehr religiös waren oder konvertiert waren, galten wegen ihrer Großeltern als „Juden“.
+              en: A person's own faith did not decide. Even people who were no longer religious or had converted counted as "Jews" because of their grandparents.
+          - text:
+              de: Nur an den Wohnort im Deutschen Reich.
+              en: Only to the place of residence in the German Reich.
+            correct: false
+            info:
+              de: Margot lebte seit ihrer Geburt in Berlin. Der Wohnort half ihr nicht, weil das Gesetz an etwas anderes anknüpfte.
+              en: Margot had lived in Berlin since birth. Where she lived did not help her, because the law linked to something else.
+        explanation:
+          de: Das Gesetz erklärte einen Teil der Bevölkerung nach der Herkunft zu Menschen mit weniger Rechten. Das ist der Kern der Entrechtung.
+          en: The law turned part of the population into people with fewer rights because of descent. That is the core of loss of rights.
+        links:
+          - title:
+              {
+                de: Reichsbürgergesetz im Wortlaut (servat.unibe.ch),
+                en: "Reich Citizenship Law, original text (servat.unibe.ch)",
+              }
+            url: https://www.servat.unibe.ch/dns/RGBl_1935_I_1146_G_Reichsbuerger.pdf
+      - type: multiple-choice
+        id: stern-folgen
+        text:
+          de: Was änderte die Pflicht zum Judenstern für die Verfolgten? Wähle alle Antworten, die zur Quelle passen.
+          en: What did the duty to wear the Jewish star change for the persecuted? Choose all answers that fit the source.
+        material:
+          - type: quote
+            text:
+              de: "Juden (…), die das sechste Lebensjahr vollendet haben, ist es verboten, sich in der Öffentlichkeit ohne einen Judenstern zu zeigen."
+              en: "Jews (…) who have completed their sixth year of life are forbidden to appear in public without a Jewish star."
+            origin:
+              author: { de: Reichsminister des Innern, en: Reich Minister of the Interior }
+              work:
+                {
+                  de: "Polizeiverordnung über die Kennzeichnung der Juden, § 1",
+                  en: "Police Decree on the Marking of Jews, § 1 (English - own translation)",
+                }
+              year: 1941
+            source: https://www.servat.unibe.ch/dns/RGBl_1941_I_547_PVO_Kennzeichnung_Juden.html
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Sie waren in der Öffentlichkeit sofort als Verfolgte erkennbar.
+              en: In public they were at once recognisable as persecuted people.
+            correct: true
+            info:
+              de: Richtig. Der Stern war sichtbar auf der Brust zu tragen, ohne ihn durfte sich niemand zeigen.
+              en: Correct. The star had to be worn visibly on the chest; nobody was allowed to appear without it.
+          - text:
+              de: Die Pflicht galt schon für Kinder ab dem sechsten Lebensjahr.
+              en: The duty already applied to children from the age of six.
+            correct: true
+            info:
+              de: "Richtig. Das steht im Wortlaut: wer „das sechste Lebensjahr vollendet“ hat."
+              en: 'Correct. The text says so: whoever "has completed the sixth year of life".'
+          - text:
+              de: Sie wurden dadurch vor Übergriffen geschützt, weil der Staat sie erfasste.
+              en: It protected them from attacks, because the state recorded them.
+            correct: false
+            info:
+              de: Das Gegenteil stimmt. Das Zeichen machte es leichter, sie zu beschimpfen, zu kontrollieren und später abzuholen.
+              en: The opposite is true. The mark made it easier to insult, check and later collect them.
+          - text:
+              de: Die Verordnung galt nur für Menschen, die in Berlin wohnten.
+              en: The decree only applied to people living in Berlin.
+            correct: false
+            info:
+              de: Es war eine Verordnung für das ganze Deutsche Reich, nicht nur für eine Stadt.
+              en: It was a decree for the whole German Reich, not only for one city.
+        explanation:
+          de: "Die Verordnung nennt kein Ziel. Aber sie zeigt eine Absicht: Verfolgte sollten überall sichtbar sein."
+          en: "The decree names no aim. But it shows an intention: the persecuted were to be visible everywhere."
+  - type: section
+    id: margot
+    title:
+      de: Was wurde aus der Familie?
+      en: What became of the family?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Margot, Auguste und Ralph versuchten auszuwandern. Das scheiterte. Nach dem Novemberpogrom 1938 verlor Margot ihre Lehre. Von 1941 an musste sie Zwangsarbeit leisten. Die Familie wurde in eine „Judenwohnung“ in der Skalitzer Straße 32 in Berlin-Kreuzberg gewiesen. Ihr Vater Arthur hatte Deutschland 1939 verlassen. Er wurde am 10. August 1942 aus dem Sammellager Drancy in Frankreich nach Auschwitz gebracht und dort ermordet.
+
+            Margots Mutter Auguste und ihr Bruder Ralph wurden Ende Januar 1943 nach Auschwitz deportiert und ermordet. Margot überlebte im Versteck und in Theresienstadt. Davon erzählt eine spätere Seite.
+
+            Vor dem Haus Skalitzer Straße 32 erinnern heute Stolpersteine an die Familie.
+          en: |
+            Margot, Auguste and Ralph tried to emigrate. It failed. After the November pogrom of 1938 Margot lost her apprenticeship. From 1941 she had to do forced labour. The family was assigned to a "Jew house" at Skalitzer Straße 32 in Berlin-Kreuzberg. Her father Arthur had left Germany in 1939. On 10 August 1942 he was taken from the Drancy assembly camp in France to Auschwitz and murdered there.
+
+            Margot's mother Auguste and her brother Ralph were deported to Auschwitz at the end of January 1943 and murdered. Margot survived in hiding and in Theresienstadt. A later page tells that story.
+
+            Stolpersteine (stumbling stones) in front of the house at Skalitzer Straße 32 remember the family today.
+      - type: definition
+        term:
+          de: Stolperstein
+          en: Stolperstein (stumbling stone)
+        explanation:
+          de: Ein kleiner Gedenkstein im Gehweg vor dem letzten frei gewählten Wohnort eines Verfolgten, mit Name und Schicksal.
+          en: A small memorial stone set in the pavement in front of the last freely chosen home of a persecuted person, with name and fate.
+  - type: section
+    id: quellen
+    title:
+      de: Quellen dieser Seite
+      en: Sources of this page
+    blocks:
+      - type: text
+        text:
+          de: |
+            - Stolpersteine Berlin: Biografie Margot Friedländer (Bendheim), https://www.stolpersteine-berlin.de/de/biografie/2122
+            - Bezirksverein Luisenstadt: Margot Friedländers Geschichte, https://www.luise-nord.de/margot-friedlaenders-geschichte-in-der-luisenstadt/
+            - Reichsgesetzblatt 1935 und 1941, Digitalisate der Universität Bern, https://www.servat.unibe.ch/dns/
+          en: |
+            - Stolpersteine Berlin: biography of Margot Friedländer (Bendheim), https://www.stolpersteine-berlin.de/de/biografie/2122
+            - Luisenstadt district association: Margot Friedländer's story, https://www.luise-nord.de/margot-friedlaenders-geschichte-in-der-luisenstadt/
+            - Reich Law Gazette 1935 and 1941, digitised by the University of Bern, https://www.servat.unibe.ch/dns/

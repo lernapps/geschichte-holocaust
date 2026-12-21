@@ -1,8 +1,8 @@
 ---
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
-archetype: null
-phase: explore
+archetype: explainer
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -20,15 +20,24 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende lesen und prüfen Quellen zur Ausgrenzung, Entrechtung und Ermordung der Verfolgten (Opfer zuerst, mit Namen und belegten Lebensgeschichten) und urteilen, warum und wie wir heute erinnern. Explainer de+en, ohne Klassenstufe, Branch work.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp explainer (Auftrag des Orchestrators, Issue lernapps/apps#523; Regeln: konzepte/epic/regeln.md, Nachträge 3-5 im Branch vorgaben).
+- Strand geschichte/nationalsozialismus; Sprachen [de, en].
+- Hauptfamilie: Margot Friedländer (geb. Bendheim), Mutter Auguste, Bruder Ralph, Vater Arthur, Berlin; belegt in .vibe/research-holocaust.md.
+- Weitere Lebenswege: Ernst Lossa, Zilli Schmidt, August Dickmann. Kein Karl Gorath (Quellenkritik); Homosexuelle als Gruppe ohne Einzelbiografie.
+- Komponenten: nur G-01 ZeitstrahlAnzeige (Kopie aus Branch vorgaben, mit Fix zs-name-rechts). Keine Karte (Issue verlangt keine).
+- Keine Zahl in ordering-Optionen; keine Rollenspiele; Rückmeldungen sachlich.
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+Kapitel 1 ausgrenzung (Seiten: wiederholung[recap], antisemitismus, entrechtung, novemberpogrom, weitere-verfolgte); Kapitel 2 holocaust (Seiten: holocaust, erinnerung).
+Kompetenzen: antisemitismus, entrechtung-der-juden, novemberpogrom-1938, weitere-verfolgte, holocaust, erinnerung-an-den-ns. Recap: ns-ideologie, ermaechtigungsgesetz, terror-und-verfolgung, juden-im-19-jahrhundert (revolutionen), vernichtungskrieg.
+Quellen: .vibe/research-holocaust.md. Bilder: Bilder-Session (Nachtrag 4). Offen: Rechteinhaber Zitat Z1 (Kleinzitat), Z2 CC BY-NC-ND unverändert.
+Pro Kompetenz: Lernende leiten aus einer Quelle ab (Quellenkärtchen, Einordnung, Urteil); Rückmeldungen fangen die Fehlvorstellung 'alles wurde 1933 sofort verboten' / 'Pogrom war spontaner Volkszorn' / 'nur Juden wurden verfolgt' ab.
+Umfang: Auswahl, keine Vollständigkeit; Zahlen nur mit Quelle und Spanne.
 
 ## Explore
 
@@ -39,32 +48,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] (skipped: Orchestrator-Auftrag liefert Antworten, Recherche in .vibe/research-holocaust.md) Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator-Auftrag (nicht Mensch): Arbeite autonom bis zum Vorschau-PR; Checkpoints per send_message melden, nicht warten.
 
 ### Answers
 
@@ -91,25 +103,36 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [x] (skipped: Orchestrator-Auftrag: autonom) Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] (skipped: Orchestrator-Auftrag: autonom) Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] (skipped: Orchestrator-Auftrag: autonom) Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
+- [x] (skipped: Orchestrator-Auftrag: autonom) Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] (skipped: Orchestrator-Auftrag: autonom) Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] (skipped: Orchestrator-Auftrag: autonom) Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator-Auftrag: autonom bis PR, melden statt warten.
 
 ### Content method
 
+Seiten: siehe Notes. Jede Seite: Leitfrage/Einstieg mit Lebensweg, Quelle mit Kärtchen (table), Einordnung, Übung (Quellen einordnen, Stufen ordnen ohne Zahlen, Perspektiven vergleichen), Gegenwartsbezug am Ende des Explainers.
+Muster: Quellenkärtchen (Was? Wer? Wann? Für wen? Warum?), Leitfrage und Urteil (Kapitel 1 Ende, Kapitel 2 Ende).
+Komponenten: nur ZeitstrahlAnzeige (G-01, Kopie): Lernhandlung = Einordnen des Abschnitts 1933-1945 im langen Strahl; Test in der Komponente; Text ohne JS als nojs. Kein Block ersetzt ihn (prefer-built-in-block: Epochenstrahl).
+Daten: src/data/entrechtung.yaml (Zeitleiste-Ereignisse, timeline-Block wächst von Kapitel 1 zu Kapitel 2).
+Bilder: Bilder-Session, Einbau mit source/author/licence; Text als Beschreibung wenn kein freies Bild.
+Hinweis am Kapitelanfang: ein sachlicher Satz als note-Block. Sprache der Täter in Anführungszeichen mit Erklärung.
+
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 
 ## Code
 
@@ -121,17 +144,25 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
+- [ ] Muster: Seite entrechtung (Zeitstrahl, Quellen, Übungen) komplett bauen, prüfen, pushen, Orchestrator melden
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Gerüst: create, G-01 kopieren, app.yaml, Kapitelstruktur, Glossar
+- [ ] Seiten antisemitismus, novemberpogrom, weitere-verfolgte, wiederholung
+- [ ] Kapitel 2: holocaust, erinnerung; Gegenwartsbezug
+- [ ] Bilder einbauen; Prüfer Lernende und Fach; PR
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
@@ -149,7 +180,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
