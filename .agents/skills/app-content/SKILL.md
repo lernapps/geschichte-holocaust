@@ -20,44 +20,36 @@ Skeleton. Delete this comment when you fill the guide.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Fach Geschichte, Strang geschichte/nationalsozialismus der Lernlandkarte (https://lernapps.net/apps/map/geschichte.json). Orientierung: Kerncurriculum Hessen, LehrplanPLUS Bayern, Kernlehrplan NRW laut Karte. Keine Klassenstufe in Texten.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel ausgrenzung: antisemitismus (antisemitismus.yaml), entrechtung-der-juden (entrechtung.yaml), novemberpogrom-1938 (novemberpogrom.yaml), weitere-verfolgte (weitere-verfolgte.yaml); Wiederholung wiederholung.yaml (ns-ideologie, ermaechtigungsgesetz, terror-und-verfolgung, juden-im-19-jahrhundert). Kapitel holocaust-erinnerung: holocaust, erinnerung-an-den-ns; Wiederholung vernichtungskrieg.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Einstieg mit Leitfrage und Lebensweg (id einstieg), Quelle mit Quellenkärtchen (table, rowHeaders, Zeilen Was/Wer/Wann/Für wen/Warum/Überrest oder Tradition), Übung (id uebung). Kapitelenden mit Urteil (weitere-verfolgte, erinnerung). Zeitstrahl (G-01) auf antisemitismus und holocaust. Hinweis (note) auf den Wiederholungsseiten am Kapitelanfang.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Sprache der Täter immer in Anführungszeichen und erklärt („Rasse“, „arisch“, „Endlösung“, „Judenstern“). Neutral: Novemberpogrom statt „Reichskristallnacht“. Anrede du/you. Jede Seite erklärt ihre Fachwörter selbst (Notiz „Wörter auf dieser Seite“), Glossarbegriffe nur einmal als definition.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Quellen einordnen (single-choice mit quote als material), Stufen ordnen (ordering ohne Zahlen), Täterwörter zuordnen (matching), Belege wählen (multiple-choice), Urteil (single-choice). Falsche Optionen sind gleich lang und typische Fehlvorstellungen. Kein Rollenspiel, keine Spielelemente.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Fotos nur von Gegenständen und Orten (Judenstern „Jood“, Neue Synagoge 1878, Mahnmal Sachsenhausen), mit Quelle, Urheber, Lizenz im figure-Block. Keine Fotos von Toten, Gewalt oder Erniedrigten. Zeitstrahl: Komponente ZeitstrahlAnzeige (src/components, Kopie aus Branch vorgaben).
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Siehe .vibe/research-holocaust.md: Stolpersteine Berlin, USHMM, Reichsgesetzblatt (servat.unibe.ch), Avalon, bpb. Zitate im Wortlaut gegengelesen vom Fachprüfer; unbelegt oder ungeprüft: Rechte am Bild der Anne Frank Stichting und der HU-Mediathek, Verlag/Ausgabe des Friedländer-Buchs.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Seite als YAML in src/<kapitel>/, 2. in chapter.yaml unter pages eintragen, 3. Quellenkärtchen und Übung nach Muster entrechtung.yaml, 4. Zahlen mit Quelle und Spanne, 5. npx vp build, npx --no -- lernapps check.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+Texte mit „: “ in YAML in Anführungszeichen setzen. Bilder und dist/ nicht committen (dist ist ignoriert). Zum Pogrom nur belegen, dass die Gestapo vorab Festnahmen anordnete; nicht behaupten, die Gewalt sei vorab verabredet gewesen.
