@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Dieses Kapitel handelt vom Massenmord an den europäischen Juden und an anderen; es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
-          en: This chapter is about the mass murder of European Jews and of others; it describes it factually and shows no pictures of the dead or of violence.
+          de: Dieses Kapitel handelt vom Massenmord an den europäischen Juden und an anderen Verfolgten; es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
+          en: This chapter is about the mass murder of European Jews and of other persecuted people; it describes it factually and shows no pictures of the dead or of violence.
   - type: section
     id: wiederholung
     title:
@@ -25,7 +25,7 @@ blocks:
       - type: text
         text:
           de: |
-            - **Vernichtungskrieg im Osten:** Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Zivilbevölkerung bedeutete.
+            - **Vernichtungskrieg im Osten** (ein Krieg, der von Anfang an auf Mord an der Zivilbevölkerung zielte): Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Zivilbevölkerung bedeutete.
 
             Im Juni 1941 überfiel das Deutsche Reich die Sowjetunion. Hinter der Front begann der Massenmord an Jüdinnen und Juden. Davon handelt dieses Kapitel.
           en: |

@@ -18,11 +18,11 @@ blocks:
           de: |
             **Leitfrage: Was ist Antisemitismus – und warum wurde er 1933 zur Politik des Staates?**
 
-            Dieser Explainer beginnt im Jahr 1933. Der Zeitstrahl zeigt, wo die Jahre liegen, von denen wir erzählen.
+            Margot Bendheim war 1933 elf Jahre alt. Sie ging in Berlin auf die Jüdische Mittelschule, und sie ist eine echte Person. Ihr Leben änderte sich ab 1933, weil Politik gegen Jüdinnen und Juden zum Handeln des Staates wurde. Der Zeitstrahl zeigt, wo die Jahre liegen, von denen wir erzählen.
           en: |
             **Key question: What is antisemitism, and why did it become state policy in 1933?**
 
-            This explainer begins in the year 1933. The timeline shows where the years we tell about lie.
+            Margot Bendheim was eleven years old in 1933. She went to the Jewish Middle School in Berlin, and she is a real person. Her life changed from 1933 because politics against Jews became action by the state. The timeline shows where the years we tell about lie.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -51,6 +51,21 @@ blocks:
         nojs:
           de: "Zeitstrahl der NS-Zeit mit 13 Kästchen, eines für jedes Jahr von 1933 bis 1945. Eingetragen sind: 1933 Hitler wird Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende."
           en: "Timeline of the Nazi era with 13 boxes, one for each year from 1933 to 1945. Marked: 1933 Hitler becomes Chancellor, 1938 November pogrom, 1945 end of the war."
+      - type: note
+        title:
+          de: Wörter auf dieser Seite
+          en: Words on this page
+        blocks:
+          - type: text
+            text:
+              de: |
+                - **Reichskanzler**: Der Chef der Regierung im Deutschen Reich.
+                - **Machtübernahme**: So nennt man, dass die Nationalsozialisten 1933 an die Regierung kamen und bald alle Macht hatten.
+                - **Propaganda**: Absichtliche Beeinflussung der Menschen mit einseitigen oder falschen Aussagen.
+              en: |
+                - **Chancellor**: The head of the government of the German Reich.
+                - **seizure of power**: What it is called that the Nazis came to government in 1933 and soon held all power.
+                - **propaganda**: Deliberate influencing of people with one-sided or false statements.
   - type: section
     id: begriff
     title:
@@ -133,9 +148,9 @@ blocks:
       - type: text
         text:
           de: |
-            „Nicht arischer Abstammung“ ist eine Wendung der Täter. Gemeint waren Jüdinnen und Juden. Ob jemand „arisch“ war, hing nicht von ihm selbst ab, sondern von seinen Vorfahren. Es gab Ausnahmen, zum Beispiel für Frontkämpfer des Ersten Weltkriegs. Auch das zeigt: Es ging um Herkunft, nicht um Leistung im Beruf.
+            „Nicht arischer Abstammung“ ist eine Wendung der Täter. Gemeint waren Jüdinnen und Juden. Ob jemand „arisch“ war, hing nicht von ihm selbst ab, sondern von seinen Vorfahren. Es gab Ausnahmen, zum Beispiel für Frontkämpfer (Männer, die im Ersten Weltkrieg an der Front gekämpft hatten). Auch das zeigt: Es ging um Herkunft, nicht um Leistung im Beruf.
           en: |
-            "Not of Aryan descent" is a phrase of the perpetrators. It meant Jews. Whether someone was "Aryan" did not depend on the person but on their ancestors. There were exceptions, for example for front-line soldiers of the First World War. That also shows: it was about origin, not about performance at work.
+            "Not of Aryan descent" is a phrase of the perpetrators. It meant Jews. Whether someone was "Aryan" did not depend on the person but on their ancestors. There were exceptions, for example for front-line soldiers (men who had fought at the front in the First World War). That also shows: it was about origin, not about performance at work.
       - type: definition
         term:
           de: „Arier“
@@ -152,8 +167,8 @@ blocks:
       - type: single-choice
         id: gesetz-grund
         text:
-          de: Der Gesetzestext nennt als Grund für die Entlassung nur die Abstammung, nicht die Arbeit der Beamten. Was zeigt das über den Antisemitismus der Nationalsozialisten?
-          en: The text of the law names only descent as the reason for dismissal, not the officials' work. What does this show about Nazi antisemitism?
+          de: "Was zeigt der Gesetzestext über die Gründe für die Entlassung der Beamten?"
+          en: "What does the text of the law show about the reasons for dismissing the officials?"
         material:
           - type: quote
             text:
@@ -171,36 +186,36 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Er richtete sich gegen Menschen wegen ihrer angeblichen Herkunft, nicht wegen ihres Handelns.
-              en: It was aimed at people because of their supposed origin, not because of what they did.
+              de: "Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf."
+              en: "The descent of the officials decided, not their performance at work."
             correct: true
             info:
-              de: Richtig. Wer entlassen wurde, hatte nichts falsch gemacht. Das Gesetz knüpft an die Vorfahren an.
-              en: Correct. Those who were dismissed had done nothing wrong. The law links to ancestors.
+              de: "Richtig. Der Text nennt nur die Abstammung. Wer entlassen wurde, hatte nichts falsch gemacht."
+              en: "Correct. The text names only descent. Those dismissed had done nothing wrong."
           - text:
-              de: Er reagierte auf Fehler einzelner jüdischer Beamter bei ihrer Arbeit.
-              en: It reacted to mistakes made by individual Jewish officials in their work.
+              de: "Die Regierung wollte Platz für besser ausgebildete Beamte schaffen."
+              en: "The government wanted to make room for better-trained officials."
             correct: false
             info:
-              de: Von Arbeit oder Fehlern steht nichts im Text. Der Grund ist die angebliche Abstammung.
-              en: Nothing about work or mistakes is in the text. The reason is supposed descent.
+              de: "Von Ausbildung steht nichts im Text. Der Grund ist die angebliche Abstammung."
+              en: "Nothing about training is in the text. The reason is supposed descent."
           - text:
-              de: Er entstand neu im Jahr 1933 und war vorher unbekannt.
-              en: It arose newly in 1933 and was unknown before.
+              de: "Beamte, die Fehler bei der Arbeit gemacht hatten, sollten ihre Stelle verlieren."
+              en: "Officials who had made mistakes at work were to lose their jobs."
             correct: false
             info:
-              de: Judenfeindschaft gab es schon lange. Im Jahr 1933 wurde sie zum Handeln des Staates.
-              en: Hostility to Jews had existed for a long time. In 1933 it became action by the state.
+              de: "Von Fehlern steht nichts im Text. Es geht um die Herkunft, nicht um die Arbeit."
+              en: "Nothing about mistakes is in the text. It is about origin, not about work."
           - text:
-              de: Er galt nur für Beamte, die sich politisch gegen die Regierung äußerten.
-              en: It applied only to officials who spoke out politically against the government.
+              de: "Beamte, die sich gegen die Regierung äußerten, sollten in den Ruhestand gehen."
+              en: "Officials who spoke out against the government were to retire."
             correct: false
             info:
-              de: Politische Gegner traf eine andere Regel des Gesetzes. Dieser Absatz betrifft die Abstammung.
-              en: Political opponents were hit by a different rule of the law. This paragraph concerns descent.
+              de: "Politische Gegner traf ein anderer Paragraf des Gesetzes. Dieser Absatz betrifft die Abstammung."
+              en: "Political opponents were hit by a different section of the law. This paragraph concerns descent."
         explanation:
-          de: Antisemitismus macht Menschen zu einer Gruppe und straft sie für das, was sie angeblich sind, nicht für das, was sie tun.
-          en: Antisemitism turns people into a group and punishes them for what they supposedly are, not for what they do.
+          de: "Antisemitismus macht Menschen zu einer Gruppe und straft sie für das, was sie angeblich sind, nicht für das, was sie tun."
+          en: "Antisemitism turns people into a group and punishes them for what they supposedly are, not for what they do."
       - type: matching
         id: taeterwoerter
         text:
@@ -208,27 +223,21 @@ blocks:
           en: Match the words of the perpetrators to their explanation.
         pairs:
           - left: { de: "„nicht arischer Abstammung“", en: '"not of Aryan descent"' }
-            right:
-              {
-                de: "Gemeint waren Jüdinnen und Juden und ihre Nachkommen.",
-                en: "It meant Jews and their descendants.",
-              }
+            right: { de: "Ein Wort der Täter für Jüdinnen und Juden.", en: "A word of the perpetrators for Jews." }
           - left:
               { de: "„Wiederherstellung des Berufsbeamtentums“", en: '"Restoration of the Professional Civil Service"' }
             right:
               {
-                de: "Der Name verschleiert, dass Gegner und Juden entlassen wurden.",
-                en: "The name disguises that opponents and Jews were dismissed.",
+                de: "Ein Name, der die Entlassungen harmlos klingen lässt.",
+                en: "A name that makes the dismissals sound harmless.",
               }
           - left: { de: "„Rasse“ als Ordnung der Menschen", en: '"race" as an order of people' }
-            right:
-              {
-                de: "Eine erfundene Einteilung ohne wissenschaftliche Grundlage.",
-                en: "An invented division without scientific basis.",
-              }
+            right: { de: "Eine erfundene Einteilung der Menschen.", en: "An invented division of people." }
         distractors:
-          - de: Ein Gesetz zum Schutz der Beamten.
-            en: A law to protect civil servants.
+          - de: "Ein Fachwort der Verwaltung für Beamtengehälter."
+            en: "An administrative term for civil servants' salaries."
+          - de: "Eine Regel zum Schutz der Beamten vor Kündigung."
+            en: "A rule protecting civil servants from dismissal."
         explanation:
           de: Die Täter wählten Wörter, die Verfolgung harmlos oder wissenschaftlich klingen ließen. Darum prüfen wir Wörter und setzen sie in Anführungszeichen.
           en: The perpetrators chose words that made persecution sound harmless or scientific. That is why we examine words and put them in quotation marks.

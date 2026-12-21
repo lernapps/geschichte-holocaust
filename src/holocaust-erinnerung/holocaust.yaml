@@ -58,6 +58,23 @@ blocks:
         nojs:
           de: "Zeitstrahl mit sieben Kästchen, eines für jedes Jahr von 1939 bis 1945. Eingetragen sind: 1941 Beginn der Deportationen, 1942 Wannsee-Konferenz, 1945 Befreiung von Auschwitz."
           en: "Timeline with seven boxes, one for each year from 1939 to 1945. Marked: 1941 start of deportations, 1942 Wannsee Conference, 1945 liberation of Auschwitz."
+      - type: note
+        title:
+          de: Wörter auf dieser Seite
+          en: Words on this page
+        blocks:
+          - type: text
+            text:
+              de: |
+                - **Ghetto**: Ein abgesperrter Stadtteil, in den die Deutschen Jüdinnen und Juden einsperrten.
+                - **Vernichtungslager**: Ein Lager, das gebaut wurde, um Menschen zu ermorden.
+                - **Todesmarsch**: Häftlinge wurden zu Fuß weggetrieben. Viele starben unterwegs.
+                - **USHMM**: Das Holocaust-Museum der USA in Washington. Es sammelt Quellen und Zahlen.
+              en: |
+                - **ghetto**: A closed-off part of a city into which the Germans shut Jews.
+                - **killing centre**: A camp built to murder people.
+                - **death march**: Prisoners were driven away on foot. Many died on the way.
+                - **USHMM**: The Holocaust museum of the USA in Washington. It collects sources and numbers.
   - type: section
     id: ablauf
     title:
@@ -70,24 +87,24 @@ blocks:
             Der Weg zum Massenmord hatte mehrere Stufen:
 
             - **Ghettos:** Ab Oktober 1939 sperrten die Deutschen Jüdinnen und Juden in Polen in Ghettos ein, zuerst in Piotrków Trybunalski. Das USHMM zählt mehr als 1.300 Ghettos.
-            - **Massenerschießungen:** Nach dem Überfall auf die Sowjetunion im Juni 1941 töteten Einsatzgruppen hinter der Front Menschen. Das USHMM schreibt von mindestens 1,5 Millionen Toten, nicht nur Juden.
+            - **Massenerschießungen:** Nach dem Überfall auf die Sowjetunion im Juni 1941 töteten **Einsatzgruppen** (Mordkommandos der SS und der Polizei) hinter der Front Menschen. Das USHMM schreibt von weit über einer Million getöteter Zivilistinnen und Zivilisten.
             - **Deportationen:** Ab dem 15. Oktober 1941 fuhren Züge mit Jüdinnen und Juden aus dem Deutschen Reich in den Osten, zuerst nach Łódź.
             - **Wannsee-Konferenz:** Am 20. Januar 1942 besprachen hohe Beamte in Berlin die Organisation der „Endlösung“.
             - **Vernichtungslager:** In fünf Lagern ermordeten die Täter Menschen mit System.
-            - **Befreiung:** Am 27. Januar 1945 befreite die Rote Armee Auschwitz. Davor trieben die Täter viele Häftlinge auf Todesmärsche.
+            - **Befreiung:** Am 27. Januar 1945 befreite die Rote Armee (die Armee der Sowjetunion) Auschwitz. Davor trieben die Täter viele Häftlinge auf Todesmärsche.
           en: |
             The path to mass murder had several stages:
 
             - **Ghettos:** From October 1939 the Germans shut Jews in Poland into ghettos, first in Piotrków Trybunalski. The USHMM counts more than 1,300 ghettos.
-            - **Mass shootings:** After the attack on the Soviet Union in June 1941, Einsatzgruppen killed people behind the front. The USHMM writes of at least 1.5 million dead, not only Jews.
+            - **Mass shootings:** After the attack on the Soviet Union in June 1941, **Einsatzgruppen** (killing squads of the SS and the police) killed people behind the front. The USHMM writes of well over a million civilians killed.
             - **Deportations:** From 15 October 1941 trains carried Jews from the German Reich to the East, first to Łódź.
             - **Wannsee Conference:** On 20 January 1942 senior officials met in Berlin to discuss organising the "final solution".
             - **Killing centres:** In five camps the perpetrators murdered people systematically.
-            - **Liberation:** On 27 January 1945 the Red Army liberated Auschwitz. Before that, the perpetrators drove many prisoners on death marches.
+            - **Liberation:** On 27 January 1945 the Red Army (the army of the Soviet Union) liberated Auschwitz. Before that, the perpetrators drove many prisoners on death marches.
       - type: text
         text:
-          de: "Quellen: USHMM, Ghettos, https://encyclopedia.ushmm.org/content/en/article/ghettos; USHMM, Einsatzgruppen, https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen; USHMM, Deportations, https://encyclopedia.ushmm.org/content/en/article/deportations-to-killing-centers."
-          en: "Sources: USHMM, Ghettos, https://encyclopedia.ushmm.org/content/en/article/ghettos; USHMM, Einsatzgruppen, https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen; USHMM, Deportations, https://encyclopedia.ushmm.org/content/en/article/deportations-to-killing-centers."
+          de: "Quellen: USHMM, Ghettos, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/ghettos); USHMM, Einsatzgruppen, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen); USHMM, Deportations, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/deportations-to-killing-centers)."
+          en: "Sources: USHMM, Ghettos, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/ghettos); USHMM, Einsatzgruppen, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen); USHMM, Deportations, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/deportations-to-killing-centers)."
   - type: section
     id: quelle
     title:
@@ -142,9 +159,9 @@ blocks:
       - type: text
         text:
           de: |
-            „Evakuierung“ klingt wie Rettung. Gemeint war die Deportation in den Tod. Solche Tarnwörter („Umsiedlung“, „Arbeitseinsatz“) sollten die Opfer täuschen und die Täter von Schuld entlasten. Wir lesen sie darum immer gegen den Strich.
+            „Evakuierung“ klingt wie Rettung. Gemeint war die Deportation in den Tod. Solche Tarnwörter („Umsiedlung“, „Arbeitseinsatz“) sollten die Opfer täuschen und die Täter von Schuld entlasten. Wir prüfen sie darum immer genau.
           en: |
-            "Evacuation" sounds like rescue. What was meant was deportation to death. Such cover words ("resettlement", "labour deployment") were meant to deceive the victims and relieve the perpetrators of guilt. So we always read them against the grain.
+            "Evacuation" sounds like rescue. What was meant was deportation to death. Such cover words ("resettlement", "labour deployment") were meant to deceive the victims and relieve the perpetrators of guilt. So we always examine them carefully.
   - type: section
     id: lager
     title:
@@ -153,8 +170,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Das USHMM nennt fünf Vernichtungslager. Sie hatten nur ein Ziel: den Mord. Majdanek zählt nach neuerer Forschung nicht mehr dazu. Die Zahlen sind Schätzungen des USHMM."
-          en: "The USHMM names five killing centres. They had only one purpose: murder. According to newer research Majdanek no longer counts as one of them. The numbers are estimates by the USHMM."
+          de: "Das USHMM nennt fünf Vernichtungslager. Sie dienten dem Mord; Auschwitz war außerdem ein Lager für Zwangsarbeit. Die Zahlen sind Schätzungen des USHMM."
+          en: "The USHMM names five killing centres. They served murder; Auschwitz was also a forced-labour camp. The numbers are estimates by the USHMM."
       - type: table
         caption:
           de: Vernichtungslager und ermordete Juden (Schätzung des USHMM)
@@ -199,11 +216,11 @@ blocks:
           de: |
             Zusammen sind es etwa 2,7 Millionen Jüdinnen und Juden, fast die Hälfte aller Ermordeten. Insgesamt wurden nach dem USHMM etwa **sechs Millionen** jüdische Männer, Frauen und Kinder ermordet. Nach Auschwitz wurden mindestens 1,3 Millionen Menschen gebracht. Die Gedenkstätte Auschwitz nennt etwa 1,1 Millionen Tote, davon rund eine Million Juden, außerdem rund 70.000 Polen, rund 21.000 Sinti und Roma und rund 15.000 sowjetische Kriegsgefangene.
 
-            Quellen: USHMM, Killing Centers, https://encyclopedia.ushmm.org/content/en/article/killing-centers-an-overview; USHMM, Auschwitz, https://encyclopedia.ushmm.org/content/en/article/auschwitz; Gedenkstätte Auschwitz, https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-number-of-victims/; USHMM, Documenting Numbers of Victims, https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution.
+            Quellen: USHMM, Killing Centers, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/killing-centers-an-overview); USHMM, Auschwitz, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/auschwitz); Gedenkstätte Auschwitz, [auschwitz.org](https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-number-of-victims/); USHMM, Documenting Numbers of Victims, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution).
           en: |
             Together that is about 2.7 million Jews, almost half of all those murdered. In total the USHMM says about **six million** Jewish men, women and children were murdered. At least 1.3 million people were taken to Auschwitz. The Auschwitz Memorial names about 1.1 million dead, of them about one million Jews, and also about 70,000 Poles, about 21,000 Sinti and Roma and about 15,000 Soviet prisoners of war.
 
-            Sources: USHMM, Killing Centers, https://encyclopedia.ushmm.org/content/en/article/killing-centers-an-overview; USHMM, Auschwitz, https://encyclopedia.ushmm.org/content/en/article/auschwitz; Auschwitz Memorial, https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-number-of-victims/; USHMM, Documenting Numbers of Victims, https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution.
+            Sources: USHMM, Killing Centers, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/killing-centers-an-overview); USHMM, Auschwitz, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/auschwitz); Auschwitz Memorial, [auschwitz.org](https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-number-of-victims/); USHMM, Documenting Numbers of Victims, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution).
   - type: section
     id: zeugnisse
     title:
@@ -213,9 +230,9 @@ blocks:
       - type: text
         text:
           de: |
-            Das Ghetto Wilna (heute Vilnius) hatten die Deutschen 1941 eingerichtet. Der Dichter **Abraham Sutzkever** (echt) lebte dort. Am 27. Februar 1946 sagte er vor dem Internationalen Militärgerichtshof in Nürnberg als Zeuge aus. Das Gericht verhandelte die Verbrechen der Hauptkriegsverbrecher. Das Zitat ist auf Englisch im Protokoll überliefert. Die deutsche Fassung ist eine eigene Übersetzung.
+            Das Ghetto Wilna (heute Vilnius) hatten die Deutschen 1941 eingerichtet. Der Dichter **Abraham Sutzkever** (echt) lebte dort. Am 27. Februar 1946 sagte er vor dem Internationalen Militärgerichtshof in Nürnberg als Zeuge aus. Das Gericht verhandelte die Verbrechen der Hauptkriegsverbrecher. Davor schilderte er den Tod seines Kindes im Ghetto. Das Zitat ist auf Englisch im Protokoll überliefert. Die deutsche Fassung ist eine eigene Übersetzung.
           en: |
-            The Germans set up the Vilna ghetto (today Vilnius) in 1941. The poet **Abraham Sutzkever** (real) lived there. On 27 February 1946 he gave testimony as a witness before the International Military Tribunal in Nuremberg. The court tried the crimes of the major war criminals. The quotation survives in English in the transcript. The German version is our own translation.
+            The Germans set up the Vilna ghetto (today Vilnius) in 1941. The poet **Abraham Sutzkever** (real) lived there. On 27 February 1946 he gave testimony as a witness before the International Military Tribunal in Nuremberg. The court tried the crimes of the major war criminals. Before that he described the death of his child in the ghetto. The quotation survives in English in the transcript. The German version is our own translation.
       - type: quote
         text:
           de: "Am nächsten Tag ging ich zu meiner Mutter ins Ghetto und fand ihr Zimmer leer. Ein Gebetbuch lag noch aufgeschlagen auf dem Tisch und ein Glas Tee, noch nicht angerührt."
@@ -229,7 +246,37 @@ blocks:
             }
           year: 1946
         source: https://avalon.law.yale.edu/imt/02-27-46.asp
-        licence: gemeinfrei
+        licence: Kleinzitat
+      - type: table
+        caption:
+          de: "Quellenkärtchen zur Aussage von Sutzkever"
+          en: "Source card for Sutzkever's testimony"
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: "Eine Zeugenaussage vor Gericht, im Protokoll auf Englisch überliefert."
+              en: "Testimony in court, preserved in English in the transcript."
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: "Abraham Sutzkever, Dichter und Überlebender des Ghettos Wilna."
+              en: "Abraham Sutzkever, poet and survivor of the Vilna ghetto."
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: "27. Februar 1946, nach dem Krieg."
+              en: "27 February 1946, after the war."
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für das Gericht und die Öffentlichkeit; das Protokoll wurde veröffentlicht."
+              en: "For the court and the public; the transcript was published."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: "Das Gericht sollte die Verbrechen mit Zeugen belegen."
+              en: "The court was to prove the crimes with witnesses."
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remnant or tradition?**"
+            - de: "Überrest: Gerichtsprotokoll aus dem Jahr 1946. Die Übersetzung ins Englische stammt aus dem Protokoll."
+              en: "Remnant: a court transcript from 1946. The English translation comes from the transcript."
       - type: text
         text:
           de: |
@@ -248,8 +295,8 @@ blocks:
             }
           work:
             {
-              de: "Margot Friedländer mit Malin Schwerdtfeger: Versuche, dein Leben zu machen, Leseprobe (bpb), Kapitel Untergetaucht (englisch eigene Übersetzung)",
-              en: "Margot Friedländer with Malin Schwerdtfeger: Versuche, dein Leben zu machen, excerpt (bpb), chapter Untergetaucht (English - own translation)",
+              de: "Margot Friedländer mit Malin Schwerdtfeger: Versuche, dein Leben zu machen, Prolog, S. 13 der Leseprobe (bpb); Erstausgabe Rowohlt 2008 (Verlag und Ausgabe vor Veröffentlichung prüfen); englisch eigene Übersetzung",
+              en: "Margot Friedländer with Malin Schwerdtfeger: Versuche, dein Leben zu machen, prologue, p. 13 of the excerpt (bpb); first edition Rowohlt 2008 (publisher and edition to be checked before publication); English - own translation",
             }
           year: 2008
         source: https://www.bpb.de/system/files/dokument_pdf/Friedlander_Leseprobe.pdf
@@ -278,8 +325,8 @@ blocks:
               en: "For Margot, later for readers."
           - - de: "**Warum?**"
               en: "**Why?**"
-            - de: "Margot wollte erzählen, was geschah, damit die Menschen nicht vergessen werden."
-              en: "Margot wanted to tell what happened so that the people are not forgotten."
+            - de: "Margot erzählte später in Schulen von ihrer Familie, damit die Erinnerung bleibt."
+              en: "Margot later told schools about her family so that the memory remains."
           - - de: "**Überrest oder Tradition?**"
               en: "**Remnant or tradition?**"
             - de: "Tradition: Es ist eine Erinnerung, die Jahrzehnte später aufgeschrieben wurde."
@@ -293,8 +340,8 @@ blocks:
       - type: single-choice
         id: evakuierung
         text:
-          de: Das Protokoll spricht von der „Evakuierung der Juden nach dem Osten“. Was verbirgt dieses Wort?
-          en: The minutes speak of the "evacuation of the Jews to the East". What does this word hide?
+          de: "Das Protokoll spricht von der „Evakuierung der Juden nach dem Osten“. Was verbirgt dieses Wort?"
+          en: 'The minutes speak of the "evacuation of the Jews to the East". What does this word hide?'
         material:
           - type: quote
             text:
@@ -312,36 +359,36 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Die Deportation in Lager im Osten, in denen die Menschen ermordet werden sollten.
-              en: Deportation to camps in the East in which the people were to be murdered.
+              de: "Die Deportation in Lager im Osten, in denen Menschen ermordet wurden."
+              en: "Deportation to camps in the East in which people were murdered."
             correct: true
             info:
-              de: Richtig. Das Protokoll sagt, dass die Evakuierung an die Stelle der Auswanderung trat, als ein Schritt zur „Endlösung“.
-              en: Correct. The minutes say that evacuation replaced emigration, as a step in the "final solution".
+              de: "Richtig. Die Evakuierung trat laut Protokoll an die Stelle der Auswanderung, als Schritt zur „Endlösung“."
+              en: 'Correct. According to the minutes evacuation took the place of emigration, as a step in the "final solution".'
           - text:
-              de: Eine freiwillige Umsiedlung in sichere Gebiete.
-              en: A voluntary resettlement to safe areas.
+              de: "Eine Umsiedlung in Dörfer im Osten, wo Jüdinnen und Juden neu anfangen sollten."
+              en: "A resettlement to villages in the East where Jews were to make a new start."
             correct: false
             info:
-              de: Niemand entschied freiwillig. Die Menschen wurden verschleppt, und die Entscheidung lag bei den Tätern.
-              en: Nobody decided freely. People were taken away, and the decision lay with the perpetrators.
+              de: "Das war das Versprechen der Täter. Gemeint war der Tod, nicht ein Neuanfang."
+              en: "That was the perpetrators' promise. What was meant was death, not a new start."
           - text:
-              de: Eine Rettung der Juden vor den Bomben der Alliierten.
-              en: A rescue of Jews from the bombs of the Allies.
+              de: "Eine freiwillige Auswanderung in Länder, die Jüdinnen und Juden aufnahmen."
+              en: "A voluntary emigration to countries that took in Jews."
             correct: false
             info:
-              de: Das Protokoll nennt kein solches Ziel. Es spricht vom Ersatz der Auswanderung.
-              en: The minutes name no such aim. They speak of a replacement for emigration.
+              de: "Das Protokoll sagt gerade, dass die Evakuierung an die Stelle der Auswanderung tritt."
+              en: "The minutes say precisely that evacuation takes the place of emigration."
           - text:
-              de: Eine Verlegung in Arbeitslager mit Lohn und Rückkehrrecht.
-              en: A transfer to labour camps with wages and a right to return.
+              de: "Eine Rettung aus Städten, die von den Bomben der Alliierten getroffen wurden."
+              en: "A rescue from cities hit by the bombs of the Allies."
             correct: false
             info:
-              de: Es gab weder Lohn noch Rückkehrrecht. Fast die Hälfte der ermordeten Juden starb in nur fünf Lagern, die dem Mord dienten.
-              en: There was neither wages nor a right to return. Almost half of the murdered Jews died in just five camps made for murder.
+              de: "Das Protokoll nennt kein solches Ziel. Es geht um den Plan der „Endlösung“."
+              en: 'The minutes name no such aim. They are about the plan of the "final solution".'
         explanation:
-          de: Tarnwörter der Täter verschleiern den Mord. Man erkennt sie, wenn man die Quelle mit dem vergleicht, was später geschah.
-          en: Cover words of the perpetrators hide the murder. You see through them when you compare the source with what happened later.
+          de: "Tarnwörter der Täter verschleiern den Mord. Man erkennt sie, wenn man die Quelle mit dem vergleicht, was später geschah."
+          en: "Cover words of the perpetrators hide the murder. You see through them when you compare the source with what happened later."
       - type: ordering
         id: ablauf-ordnen
         text:
@@ -352,49 +399,49 @@ blocks:
             en: The first ghetto in Poland is set up.
           - de: Einsatzgruppen beginnen Massenerschießungen hinter der Front im Osten.
             en: Einsatzgruppen begin mass shootings behind the front in the East.
-          - de: Die ersten Deportationszüge fahren aus dem Reich in den Osten.
-            en: The first deportation trains leave the Reich for the East.
+          - de: Die systematischen Deportationen aus dem Reich in den Osten beginnen.
+            en: The systematic deportations from the Reich to the East begin.
           - de: Hohe Beamte besprechen in Berlin die Organisation der „Endlösung“.
             en: Senior officials discuss the organisation of the "final solution" in Berlin.
-          - de: Sowjetische Truppen befreien Auschwitz.
-            en: Soviet troops liberate Auschwitz.
+          - de: Die Rote Armee (die Armee der Sowjetunion) befreit Auschwitz.
+            en: The Red Army (the army of the Soviet Union) liberates Auschwitz.
         explanation:
-          de: "Die Reihenfolge: erstes Ghetto im Oktober 1939, Einsatzgruppen ab Juni 1941, erste Deportationen ab 15. Oktober 1941, Wannsee-Konferenz am 20. Januar 1942, Befreiung von Auschwitz am 27. Januar 1945."
-          en: "The order: first ghetto in October 1939, Einsatzgruppen from June 1941, first deportations from 15 October 1941, Wannsee Conference on 20 January 1942, liberation of Auschwitz on 27 January 1945."
+          de: "Die Reihenfolge: erstes Ghetto im Oktober 1939, Einsatzgruppen ab Juni 1941, systematische Deportationen ab 15. Oktober 1941, Wannsee-Konferenz am 20. Januar 1942, Befreiung von Auschwitz am 27. Januar 1945."
+          en: "The order: first ghetto in October 1939, Einsatzgruppen from June 1941, systematic deportations from 15 October 1941, Wannsee Conference on 20 January 1942, liberation of Auschwitz on 27 January 1945."
       - type: multiple-choice
         id: zeugnis-lesen
         text:
-          de: Zwei Zeugnisse stehen auf dieser Seite, das von Abraham Sutzkever und die Botschaft von Auguste Bendheim. Was gilt für beide?
-          en: Two testimonies stand on this page, Abraham Sutzkever's and Auguste Bendheim's message. What applies to both?
+          de: "Zwei Zeugnisse stehen auf dieser Seite: die Aussage von Abraham Sutzkever und die Botschaft von Auguste Bendheim. Was gilt für beide?"
+          en: "Two testimonies stand on this page: Abraham Sutzkever's statement and Auguste Bendheim's message. What applies to both?"
         options:
           - text:
-              de: Sie sind Berichte von Verfolgten und keine Texte der Täter.
-              en: They are reports by the persecuted and not texts by the perpetrators.
+              de: "Sie zeigen die Sicht von Menschen, die verfolgt wurden."
+              en: "They show the view of people who were persecuted."
             correct: true
             info:
-              de: Richtig. Sie zeigen die Sicht der Betroffenen, die das Protokoll der Täter nicht zeigt.
-              en: Correct. They show the view of those affected, which the perpetrators' minutes do not show.
+              de: "Richtig. Diese Sicht fehlt im Protokoll der Täter."
+              en: "Correct. This view is missing from the perpetrators' minutes."
           - text:
-              de: Sie wurden später aufgeschrieben oder gesagt und sind Erinnerung, kein Dokument von damals.
-              en: They were written down or said later and are memory, not a document from the time.
+              de: "Sie wurden erst später gesagt oder aufgeschrieben als die Ereignisse selbst."
+              en: "They were said or written down only later than the events themselves."
             correct: true
             info:
-              de: Richtig. Sutzkever sagte 1946 aus, Margots Buch erschien 2008. Das ist bei Zeugnissen wichtig.
-              en: Correct. Sutzkever testified in 1946, Margot's book appeared in 2008. This matters for testimony.
+              de: "Richtig. Sutzkever sagte 1946 aus, Margots Buch erschien 2008. Bei Zeugnissen fragt man darum: Wann entstand es?"
+              en: "Correct. Sutzkever testified in 1946, Margot's book appeared in 2008. With testimony you therefore ask: when did it arise?"
           - text:
-              de: Sie sind unwahr, weil sie aus der Erinnerung stammen.
-              en: They are untrue, because they come from memory.
+              de: "Sie wurden von den Tätern verfasst, um die Opfer zu beruhigen."
+              en: "They were written by the perpetrators to calm the victims."
             correct: false
             info:
-              de: Erinnerung kann Fehler haben, ist aber eine wichtige Quelle, gerade weil es wenige Zeugnisse der Opfer gibt.
-              en: Memory can contain errors, but it is an important source, precisely because there are few testimonies by victims.
+              de: "Sutzkever und Margot waren Verfolgte. Beruhigen wollte sie niemand."
+              en: "Sutzkever and Margot were persecuted people. Nobody wanted to calm them."
           - text:
-              de: Sie wurden von den Tätern geschrieben.
-              en: They were written by the perpetrators.
+              de: "Sie wurden heimlich während der Morde aufgeschrieben."
+              en: "They were secretly written down during the murders."
             correct: false
             info:
-              de: Sutzkever und Margot waren Verfolgte, keine Täter.
-              en: Sutzkever and Margot were persecuted people, not perpetrators.
+              de: "Die Aussage entstand 1946 vor Gericht, die Botschaft wurde später im Buch festgehalten."
+              en: "The statement was made in court in 1946, the message was later recorded in a book."
         explanation:
-          de: Eine Quelle gewinnt, wenn man fragt, wer sie schrieb, wann und warum. Das gilt für Täterquellen und für Zeugnisse der Opfer.
-          en: A source gains when you ask who wrote it, when and why. This holds for perpetrators' sources and for victims' testimonies.
+          de: "Eine Quelle gewinnt, wenn man fragt, wer sie schrieb, wann und warum. Das gilt für Täterquellen und für Zeugnisse der Opfer."
+          en: "A source gains when you ask who wrote it, when and why. This holds for perpetrators' sources and for victims' testimonies."
