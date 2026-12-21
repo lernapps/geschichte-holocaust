@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Wiederholung des Vernichtungskriegs im Osten, auf dem dieses Kapitel aufbaut.
+  en: A reminder of the war of annihilation in the East, which this chapter builds on.
+recap: geschichte/vernichtungskrieg
+blocks:
+  - type: note
+    title:
+      de: Hinweis
+      en: Note
+    blocks:
+      - type: text
+        text:
+          de: Dieses Kapitel handelt vom Massenmord an den europäischen Juden und an anderen; es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
+          en: This chapter is about the mass murder of European Jews and of others; it describes it factually and shows no pictures of the dead or of violence.
+  - type: section
+    id: wiederholung
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            - **Vernichtungskrieg im Osten:** Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Zivilbevölkerung bedeutete.
+
+            Im Juni 1941 überfiel das Deutsche Reich die Sowjetunion. Hinter der Front begann der Massenmord an Jüdinnen und Juden. Davon handelt dieses Kapitel.
+          en: |
+            - **War of annihilation in the East:** I can explain why the war against the Soviet Union was a war of annihilation and what it meant for the civilian population.
+
+            In June 1941 the German Reich attacked the Soviet Union. Behind the front the mass murder of Jews began. This chapter is about that.

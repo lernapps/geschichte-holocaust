@@ -1,0 +1,256 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Erinnern heute
+  en: Remembering today
+description:
+  de: "Stolpersteine, ein Denkmal, der 27. Januar und das Grundgesetz: wie und warum wir an die NS-Verbrechen erinnern."
+  en: Stolpersteine, a memorial, 27 January and the Basic Law - how and why we remember Nazi crimes.
+competencies: [erinnerung-an-den-ns]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Stein im Gehweg
+      en: A stone in the pavement
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie und warum erinnern wir heute an die Verbrechen des Nationalsozialismus?**
+
+            In der Skalitzer Straße 32 in Berlin-Kreuzberg liegt vor dem Haus ein kleiner Stein im Gehweg. Auf einem steht nach der Wikidata-Angabe: „Hier wohnte Margot Bendheim, Jg. 1921, deportiert 1944 Theresienstadt, überlebt“. Daneben erinnern Steine an ihre Mutter und ihren Bruder. Das sind **Stolpersteine**. Der Künstler Gunter Demnig begann damit. Der erste Stein wurde am 16. Dezember 1992 vor dem Kölner Rathaus verlegt. Heute gibt es nach stolpersteine.eu etwa 116.000 Steine in 31 Ländern.
+          en: |
+            **Key question: How and why do we remember the crimes of National Socialism today?**
+
+            In Skalitzer Straße 32 in Berlin-Kreuzberg a small stone lies in the pavement in front of the house. According to Wikidata one reads: "Here lived Margot Bendheim, born 1921, deported 1944 Theresienstadt, survived". Next to it, stones remember her mother and her brother. These are **Stolpersteine**. The artist Gunter Demnig began them. The first stone was laid on 16 December 1992 in front of Cologne town hall. Today, according to stolpersteine.eu, there are about 116,000 stones in 31 countries.
+      - type: text
+        text:
+          de: "Quellen: Stolpersteine, Wikipedia, https://de.wikipedia.org/wiki/Stolpersteine; Zahlen: https://www.stolpersteine.eu/en/information/facts-and-figures; Inschrift: Wikidata Q44199714, https://www.wikidata.org/wiki/Q44199714."
+          en: "Sources: Stolpersteine, Wikipedia, https://de.wikipedia.org/wiki/Stolpersteine; numbers: https://www.stolpersteine.eu/en/information/facts-and-figures; inscription: Wikidata Q44199714, https://www.wikidata.org/wiki/Q44199714."
+  - type: section
+    id: denkmal
+    title:
+      de: Ein Denkmal untersuchen
+      en: Examining a memorial
+    blocks:
+      - type: text
+        text:
+          de: |
+            Das **Denkmal für die ermordeten Juden Europas** in Berlin hat der Architekt Peter Eisenman entworfen. Der Bundestag beschloss es 1999. Es wurde am 10. Mai 2005 eröffnet. Das Stelenfeld hat 2.711 Betonstelen. Quelle: Stiftung Denkmal für die ermordeten Juden Europas, https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/.
+
+            Frage dich bei einem Denkmal: **Woran erinnert es? Für wen wurde es gebaut? Wer erinnert, und was bleibt dabei unsichtbar?** Ein Stolperstein nennt einen Namen und ein Schicksal an dem Ort, wo ein Mensch lebte. Das Denkmal erinnert an alle ermordeten Juden Europas an einem zentralen Ort.
+          en: |
+            The **Memorial to the Murdered Jews of Europe** in Berlin was designed by the architect Peter Eisenman. The Bundestag decided on it in 1999. It opened on 10 May 2005. The field of stelae has 2,711 concrete stelae. Source: Foundation Memorial to the Murdered Jews of Europe, https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/.
+
+            Ask about any memorial: **What does it remember? For whom was it built? Who remembers, and what stays unseen?** A Stolperstein names a person and a fate at the place where the person lived. The memorial remembers all murdered Jews of Europe at a central place.
+  - type: section
+    id: tage
+    title:
+      de: Gedenktag und Grundgesetz
+      en: Day of remembrance and the Basic Law
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der **27. Januar** ist der Tag, an dem 1945 Auschwitz befreit wurde. Der Bundespräsident Roman Herzog erklärte ihn 1996 zum Gedenktag für die Opfer des Nationalsozialismus. Die Vereinten Nationen beschlossen am 1. November 2005 einen internationalen Gedenktag.
+
+            Das Grundgesetz der Bundesrepublik zieht Lehren aus dieser Zeit. Dort steht:
+          en: |
+            **27 January** is the day on which Auschwitz was liberated in 1945. Federal President Roman Herzog declared it in 1996 a day of remembrance for the victims of National Socialism. The United Nations decided on an international day of remembrance on 1 November 2005.
+
+            The Basic Law of the Federal Republic draws lessons from that time. It says:
+      - type: quote
+        text:
+          de: |
+            Art. 1 Abs. 1: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+
+            Art. 3 Abs. 1: Alle Menschen sind vor dem Gesetz gleich.
+
+            Art. 3 Abs. 3: Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Rasse, seiner Sprache, seiner Heimat und Herkunft, seines Glaubens, seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden. Niemand darf wegen seiner Behinderung benachteiligt werden.
+          en: |
+            Art. 1 (1): Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority.
+
+            Art. 3 (1): All persons shall be equal before the law.
+
+            Art. 3 (3): No person shall be favoured or disfavoured because of sex, parentage, race, language, homeland and origin, faith, or religious or political opinions. No person shall be disfavoured because of disability.
+        origin:
+          author: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
+          work:
+            {
+              de: "Grundgesetz für die Bundesrepublik Deutschland, Art. 1 und 3 (englisch eigene Übersetzung)",
+              en: "Basic Law for the Federal Republic of Germany, Art. 1 and 3 (English - own translation)",
+            }
+          year: 1949
+        source: https://www.gesetze-im-internet.de/gg/art_1.html
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: Das Wort „Rasse“ steht noch im Grundgesetz. Es meint nicht, dass es Menschenrassen gibt. Es soll Benachteiligung wegen solcher Vorstellungen verbieten.
+          en: The word "race" is still in the Basic Law. It does not mean that human races exist. It is meant to forbid disadvantage because of such ideas.
+  - type: section
+    id: zeitzeugin
+    title:
+      de: Eine Zeitzeugin spricht
+      en: A witness speaks
+    blocks:
+      - type: text
+        text:
+          de: |
+            Margot Friedländer kam 2010 nach Berlin zurück und sprach in Schulen. Sie starb am 9. Mai 2025 im Alter von 103 Jahren. Ihr Wortlaut aus einem Interview von 2022 steht hier unverändert.
+          en: |
+            Margot Friedländer returned to Berlin in 2010 and spoke in schools. She died on 9 May 2025 at the age of 103. Her words from an interview in 2022 stand here unchanged.
+      - type: quote
+        text:
+          de: "Es gibt kein christliches Blut, kein jüdisches Blut, kein muslimisches Blut – es gibt nur menschliches Blut, und wir müssen die Menschen respektieren."
+          en: "Es gibt kein christliches Blut, kein jüdisches Blut, kein muslimisches Blut – es gibt nur menschliches Blut, und wir müssen die Menschen respektieren."
+        origin:
+          author:
+            {
+              de: "Margot Friedländer, im Interview mit Barbara Witting und Sharon Adler",
+              en: "Margot Friedländer, in an interview with Barbara Witting and Sharon Adler",
+            }
+          work:
+            {
+              de: "Deutschland Archiv der Bundeszentrale für politische Bildung, 1. April 2022",
+              en: "Deutschland Archiv of the Federal Agency for Civic Education, 1 April 2022 (original German)",
+            }
+          year: 2022
+        source: https://www.bpb.de/themen/deutschlandarchiv/506886/margot-friedlaender-ich-spreche-fuer-die-die-nicht-mehr-sprechen-koennen/
+        licence: CC-BY-NC-ND-3.0-DE
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: matching
+        id: gedenkformen
+        text:
+          de: Ordne jede Form der Erinnerung dem zu, was sie leisten kann.
+          en: Match each form of remembrance to what it can do.
+        pairs:
+          - left: { de: "Stolperstein", en: "Stolperstein" }
+            right:
+              {
+                de: "Er erinnert an eine einzelne Person an ihrem letzten frei gewählten Wohnort.",
+                en: "It remembers one individual at their last freely chosen home.",
+              }
+          - left: { de: "Denkmal für die ermordeten Juden Europas", en: "Memorial to the Murdered Jews of Europe" }
+            right:
+              {
+                de: "Es erinnert an alle ermordeten Juden Europas an einem zentralen Ort.",
+                en: "It remembers all the murdered Jews of Europe at a central place.",
+              }
+          - left: { de: "Gedenktag am 27. Januar", en: "Day of remembrance on 27 January" }
+            right:
+              {
+                de: "Er erinnert jedes Jahr zur selben Zeit und erinnert an die Befreiung von Auschwitz.",
+                en: "It remembers every year at the same time and recalls the liberation of Auschwitz.",
+              }
+        distractors:
+          - de: Es zeigt die Namen aller Täter.
+            en: It shows the names of all perpetrators.
+        explanation:
+          de: "Jede Form erinnert anders: an einen Menschen, an alle, zu einem Anlass. Keine ersetzt die anderen."
+          en: "Each form remembers differently: one person, all, on one occasion. None replaces the others."
+      - type: multiple-choice
+        id: grundgesetz
+        text:
+          de: Welche Aussagen über Artikel 1 und 3 des Grundgesetzes sind richtig?
+          en: Which statements about Articles 1 and 3 of the Basic Law are correct?
+        material:
+          - type: quote
+            text:
+              de: "Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Rasse, seiner Sprache, seiner Heimat und Herkunft, seines Glaubens, seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden."
+              en: "No person shall be favoured or disfavoured because of sex, parentage, race, language, homeland and origin, faith, or religious or political opinions."
+            origin:
+              author: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
+              work: { de: "Grundgesetz, Art. 3 Abs. 3", en: "Basic Law, Art. 3 (3) (English - own translation)" }
+              year: 1949
+            source: https://www.gesetze-im-internet.de/gg/art_3.html
+            licence: gemeinfrei
+        options:
+          - text:
+              de: "Sie verbieten genau das, was die Nürnberger Gesetze taten: Menschen wegen ihrer Abstammung benachteiligen."
+              en: "They forbid exactly what the Nuremberg Laws did: disadvantage people because of their descent."
+            correct: true
+            info:
+              de: Richtig. „Abstammung“ steht in beiden Texten, im Grundgesetz als Verbot.
+              en: Correct. "Descent" is in both texts, in the Basic Law as a prohibition.
+          - text:
+              de: Sie gelten für alle Menschen, nicht nur für Deutsche.
+              en: They apply to all people, not only to Germans.
+            correct: true
+            info:
+              de: "Richtig. Artikel 3 Absatz 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“"
+              en: 'Correct. Article 3 (1) says: "All persons shall be equal before the law."'
+          - text:
+              de: Sie erlauben dem Staat, Gruppen zu benachteiligen, wenn die Mehrheit es will.
+              en: They allow the state to disadvantage groups if the majority wants it.
+            correct: false
+            info:
+              de: "Das Gegenteil: Niemand darf benachteiligt werden, auch wenn eine Mehrheit es wollte."
+              en: "The opposite: nobody may be disfavoured, even if a majority wanted it."
+          - text:
+              de: Sie verbieten nur die Benachteiligung wegen des Geschlechts.
+              en: They forbid only disadvantage because of sex.
+            correct: false
+            info:
+              de: Der Text nennt viele Merkmale, zum Beispiel Abstammung, Glauben und Herkunft.
+              en: The text names many features, for example parentage, faith and origin.
+        explanation:
+          de: Das Grundgesetz stellt gegen die Entrechtung des Nationalsozialismus die Würde und Gleichheit jedes Menschen.
+          en: The Basic Law sets the dignity and equality of every person against the loss of rights under National Socialism.
+  - type: section
+    id: urteil
+    title:
+      de: "Urteil: Warum erinnern wir?"
+      en: "Judgement: Why do we remember?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie und warum erinnern wir heute an die Verbrechen des Nationalsozialismus?**
+
+            Vielleicht liegt in deiner Stadt ein Stolperstein. Die Namen und Daten der Steine findest du bei der Stadt oder auf den Seiten der Stolpersteine. Dein Urteil geht über die Frage hinaus, was geschah.
+          en: |
+            **Key question: How and why do we remember the crimes of National Socialism today?**
+
+            Perhaps there is a Stolperstein in your town. You can find the names and dates of the stones at your town or on the Stolpersteine websites. Your judgement goes beyond the question of what happened.
+      - type: single-choice
+        id: urteil-erinnern
+        text:
+          de: Welche Begründung ist die stärkste für das Erinnern, wenn du dich auf diese Seite stützt?
+          en: Which reason for remembering is strongest, if you rely on this page?
+        options:
+          - text:
+              de: Wer die Schritte der Entrechtung kennt, erkennt früh, wann Menschen ausgegrenzt werden, und kann Artikel 1 und 3 des Grundgesetzes verteidigen.
+              en: Whoever knows the steps of loss of rights recognises early when people are excluded, and can defend Articles 1 and 3 of the Basic Law.
+            correct: true
+            info:
+              de: "Richtig. Das Urteil stützt sich auf Belege aus dem Explainer: die Stufen der Entrechtung und das Grundgesetz."
+              en: "Correct. The judgement rests on evidence from the explainer: the steps of loss of rights and the Basic Law."
+          - text:
+              de: Wir müssen erinnern, weil Deutschland dafür bestraft wird.
+              en: We must remember because Germany is being punished for it.
+            correct: false
+            info:
+              de: Erinnern ist keine Strafe, sondern eine Aufgabe der Gesellschaft. Das zeigen Gedenktage und Denkmäler, die Menschen selbst beschlossen haben.
+              en: Remembering is not a punishment but a task of society. Days of remembrance and memorials that people themselves decided on show this.
+          - text:
+              de: Die Vergangenheit ist vorbei und hat mit uns nichts zu tun.
+              en: The past is over and has nothing to do with us.
+            correct: false
+            info:
+              de: Die Zeitzeugin Margot Friedländer sprach bis zuletzt in Schulen, weil sie die Erinnerung für wichtig hielt.
+              en: The witness Margot Friedländer spoke in schools until the end because she thought remembrance important.
+          - text:
+              de: Es reicht, an einem einzigen Tag im Jahr darüber nachzudenken.
+              en: It is enough to think about it on a single day a year.
+            correct: false
+            info:
+              de: Ein Gedenktag ist nur eine von vielen Formen. Stolpersteine liegen das ganze Jahr im Gehweg.
+              en: A day of remembrance is only one of many forms. Stolpersteine lie in the pavement all year.
+        explanation:
+          de: Ein Urteil nennt einen Grund und stützt ihn mit Belegen. Erinnern verbindet das Wissen über die Vergangenheit mit unseren Rechten heute.
+          en: A judgement names a reason and supports it with evidence. Remembering links knowledge of the past with our rights today.
