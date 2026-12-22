@@ -6,6 +6,15 @@ description:
   de: Was Antisemitismus ist und wie der Staat ihn 1933 zu seiner Politik machte. Ein Gesetz zeigt es.
   en: What antisemitism is and how the state made it its policy in 1933. One law shows this.
 competencies: [antisemitismus]
+scope:
+  de: |
+    Die Seite fragt, was Antisemitismus ist und warum er 1933 Staatspolitik wurde. Antisemitismus heißt: Jüdinnen und Juden werden gehasst und mit Vorurteilen belegt, weil sie es sind, egal was der Einzelne tut. Judenfeindschaft ist viel älter als der Nationalsozialismus; im 19. Jahrhundert kam eine Form hinzu, die Menschen nach angeblichen „Rassen“ sortierte, die es nicht gibt. Nach dem verlorenen Ersten Weltkrieg und in der Wirtschaftskrise suchten viele Menschen Schuldige. Die Nationalsozialisten schoben Jüdinnen und Juden die erfundene Schuld an Not und Krieg zu, gewannen damit Anhänger, glaubten oft selbst an die „Rassenlehre“ und wollten die Verfolgten nach 1933 aus dem Leben in Deutschland drängen. Viele Jüdinnen und Juden verstanden sich als Deutsche, viele Männer hatten im Ersten Weltkrieg für Deutschland gekämpft; deshalb hofften viele anfangs, die Verfolgung gehe vorüber. Als Beispiel dient Margot Bendheim, 1933 elf Jahre alt, Schülerin der Jüdischen Mittelschule in Berlin. Zeitmarken: Hitler wird 1933 Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende.
+
+    Quelle ist das „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7. April 1933 (§ 3): Beamte „nicht arischer Abstammung“ sind in den Ruhestand zu versetzen. Gemeint waren Jüdinnen und Juden; es zählten die Vorfahren, nicht Verhalten oder Leistung. Ausnahmen gab es etwa für Frontkämpfer. Die Regierung wollte Jüdinnen und Juden und politische Gegner aus dem Staatsdienst drängen und nur Menschen behalten, die sie für verlässlich hielt; der harmlose Name verbarg das. „Arier“ ist ein wissenschaftlich unsinniges Wort der Täter. Das Gesetz ist ein Überrest: damals entstanden, nicht für die Nachwelt erzählt (anders als eine Tradition).
+  en: |
+    The page asks what antisemitism is and why it became state policy in 1933. Antisemitism means that Jews are hated and met with prejudice simply for being Jews, whatever a person does. Hostility to Jews is much older than the Nazis; in the 19th century a form was added that sorted people into supposed "races", which do not exist. After the lost First World War and in the economic crisis many people looked for someone to blame. The Nazis put the invented blame for hardship and war on Jews, won supporters with it, often believed in "racial doctrine" themselves, and after 1933 wanted to force the persecuted out of life in Germany. Many Jews saw themselves as Germans and many men had fought for Germany in the First World War, so many hoped at first that the persecution would pass. The example is Margot Bendheim, eleven in 1933, a pupil at the Jewish Middle School in Berlin. Dates: Hitler becomes Chancellor in 1933, the November pogrom in 1938, the end of the war in 1945.
+
+    The source is the "Law for the Restoration of the Professional Civil Service" of 7 April 1933 (§ 3): civil servants "not of Aryan descent" are to be retired. This meant Jews; ancestors counted, not conduct or performance. There were exceptions, for instance for front-line soldiers. The government wanted to force Jews and political opponents out of state service and keep only people it considered reliable; the harmless name hid this. "Aryan" is a scientifically nonsensical word of the perpetrators. The law is a remnant: made at the time, not told for posterity (unlike a tradition).
 blocks:
   - type: section
     id: einstieg
@@ -213,19 +222,19 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: "Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf."
-              en: "The descent of the officials decided, not their performance at work."
-            correct: true
-            info:
-              de: "Richtig. Der Text nennt nur die Abstammung. Wer deshalb gehen musste, hatte nichts falsch gemacht."
-              en: "Correct. The text names only descent. Those who had to leave for this reason had done nothing wrong."
-          - text:
               de: "Die Regierung wollte Platz für besser ausgebildete Beamte schaffen."
               en: "The government wanted to make room for better-trained officials."
             correct: false
             info:
               de: "Von Ausbildung steht nichts im Text. Er nennt als Grund die angebliche Abstammung."
               en: "Nothing about training is in the text. The reason it names is supposed descent."
+          - text:
+              de: "Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf."
+              en: "The descent of the officials decided, not their performance at work."
+            correct: true
+            info:
+              de: "Richtig. Der Text nennt nur die Abstammung. Wer deshalb gehen musste, hatte nichts falsch gemacht."
+              en: "Correct. The text names only descent. Those who had to leave for this reason had done nothing wrong."
           - text:
               de: "Beamte, die Fehler bei der Arbeit gemacht hatten, sollten ihre Stelle verlieren."
               en: "Officials who had made mistakes at work were to lose their jobs."

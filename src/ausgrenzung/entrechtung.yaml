@@ -6,6 +6,19 @@ description:
   de: Wie der Staat Jüdinnen und Juden ab 1933 mit Gesetzen und Verordnungen die Rechte nahm, und was das für eine Berliner Familie bedeutete.
   en: How the state used laws and decrees from 1933 to take away the rights of Jews, and what this meant for one Berlin family.
 competencies: [entrechtung-der-juden]
+scope:
+  de: |
+    Leitfrage ist, wie der Staat Jüdinnen und Juden schrittweise ihre Rechte nahm. Entrechtung heißt, dass manchen Menschen Rechte genommen werden, die andere behalten. Die Nationalsozialisten wollten Jüdinnen und Juden aus dem Leben in Deutschland verdrängen und viele zum Weggehen bringen. Schritte: 1. April 1933 Boykott jüdischer Geschäfte, Praxen und Büros durch die SA; 7. April 1933 Berufsbeamtengesetz; 15. September 1935 Nürnberger Gesetze; 5. Oktober 1938 Reisepässe nur noch mit Kennzeichen gültig; 9. November 1938 Novemberpogrom; 12. November 1938 Verbot, Läden und Betriebe zu führen, und eine erzwungene Zahlung von einer Milliarde Reichsmark, von den Tätern „Sühneleistung“ genannt; 1. September 1941 Pflicht zum „Judenstern“; ab 15. Oktober 1941 systematische Deportationen, die ersten nach Łódź (Deportation: mit Gewalt an einen anderen Ort gebracht).
+
+    Das Reichsbürgergesetz, vom Reichstag beschlossen, in dem nur noch die NSDAP und ihre Verbündeten saßen, macht nur Menschen „deutschen oder artverwandten Blutes“ zu Reichsbürgern mit vollen politischen Rechten; Treue kam nur als zweite Bedingung hinzu. Wer als „Jude“ galt, legte eine Verordnung vom 14. November 1935 vor allem nach den Großeltern fest; Verhalten und Glaube halfen nicht. „Rasse“ und „Blut“ sind falsche Vorstellungen der Täter. Die Polizeiverordnung von 1941 zwang alle ab sechs Jahren, den gelben Stern mit der Aufschrift „Jude“ sichtbar zu tragen; so waren die Verfolgten erkennbar, ausgegrenzt und leichter zu kontrollieren und abzuholen. Beide Texte sind Überreste.
+
+    Margot Bendheim (später Friedländer), 1921 in Berlin geboren, lebte nach der Scheidung der Eltern mit Mutter Auguste und Bruder Ralph. Die Auswanderung scheiterte: Viele Länder nahmen wenige auf, und wer ging, verlor viel Besitz an den Staat. Nach dem Pogrom verlor sie ihre Lehre als Schneiderin, ab 1941 leistete sie Zwangsarbeit, die Familie musste in eine „Judenwohnung“. Der Vater Arthur, 1939 aus Deutschland fort, wurde 1942 aus dem besetzten Frankreich nach Auschwitz gebracht und ermordet, Mutter und Bruder Anfang 1943. Margot versteckte sich, wurde 1944 festgenommen und überlebte in Theresienstadt. Stolpersteine erinnern an sie, ihre Mutter und ihren Bruder.
+  en: |
+    The key question is how the state took away the rights of Jews step by step. Loss of rights means that some people lose rights that others keep. The Nazis wanted to force Jews out of life in Germany and to make many of them leave. Steps: 1 April 1933, SA boycott of Jewish shops, surgeries and offices; 7 April 1933, Civil Service Law; 15 September 1935, Nuremberg Laws; 5 October 1938, passports only valid with a mark; 9 November 1938, November pogrom; 12 November 1938, ban on running shops and businesses and a forced payment of one billion Reichsmark, called an "atonement payment" by the perpetrators; 1 September 1941, duty to wear the "Jewish star"; from 15 October 1941 systematic deportations, the first to Łódź (deportation: taken to another place by force).
+
+    The Reich Citizenship Law, passed by a Reichstag in which only the NSDAP and its allies still sat, makes only people of "German or related blood" Reich citizens with full political rights; loyalty was merely a second condition. A decree of 14 November 1935 fixed who counted as a "Jew", above all by grandparents; neither conduct nor faith helped. "Race" and "blood" are false ideas of the perpetrators. The police decree of 1941 forced everyone from the age of six to wear the yellow star with the word "Jew" visibly; this made the persecuted recognisable, shut them out and made them easier to check and take away. Both texts are remnants.
+
+    Margot Bendheim (later Friedländer), born in Berlin in 1921, lived with her mother Auguste and brother Ralph after her parents' divorce. Emigration failed: many countries took few people, and those who left lost much property to the state. After the pogrom she lost her apprenticeship as a seamstress, from 1941 she did forced labour, and the family had to move into a "Jew house". Her father Arthur, who had left Germany in 1939, was taken from occupied France to Auschwitz in 1942 and murdered; mother and brother in early 1943. Margot went into hiding, was arrested in 1944 and survived in Theresienstadt. Stolpersteine remember her, her mother and her brother.
 blocks:
   - type: section
     id: einstieg
@@ -314,13 +327,6 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: "Wer „deutschen oder artverwandten Blutes“ ist: also nach angeblicher Herkunft, nicht nach Verhalten."
-              en: 'Whoever is of "German or related blood": by supposed origin, not by conduct.'
-            correct: true
-            info:
-              de: "Richtig. Das „Blut“ ist die erste Bedingung. Jüdinnen und Juden konnten sie nicht erfüllen. Denn eine Verordnung legte vor allem nach den Großeltern fest, wer als „Jude“ galt."
-              en: 'Correct. "Blood" is the first condition. Jews could not meet it. This is because a decree fixed who counted as a "Jew", above all by grandparents.'
-          - text:
               de: "Wer dem Staat treu dient: Das Verhalten allein entscheidet, die Herkunft nicht."
               en: "Whoever serves the state loyally: conduct alone decides, origin does not."
             correct: false
@@ -334,6 +340,13 @@ blocks:
             info:
               de: "Vom Geburtsort steht nichts im Text. Margot zum Beispiel war in Berlin geboren und lebte dort."
               en: "Place of birth is not in the text. Margot, for example, was born in Berlin and lived there."
+          - text:
+              de: "Wer „deutschen oder artverwandten Blutes“ ist: also nach angeblicher Herkunft, nicht nach Verhalten."
+              en: 'Whoever is of "German or related blood": by supposed origin, not by conduct.'
+            correct: true
+            info:
+              de: "Richtig. Das „Blut“ ist die erste Bedingung. Jüdinnen und Juden konnten sie nicht erfüllen. Denn eine Verordnung legte vor allem nach den Großeltern fest, wer als „Jude“ galt."
+              en: 'Correct. "Blood" is the first condition. Jews could not meet it. This is because a decree fixed who counted as a "Jew", above all by grandparents.'
           - text:
               de: "Wer sich zum christlichen Glauben bekennt: Die Religion allein entscheidet."
               en: "Whoever professes the Christian faith: religion alone decides."
@@ -373,19 +386,19 @@ blocks:
               de: "Richtig. Der Stern war sichtbar auf der Brust zu tragen."
               en: "Correct. The star had to be worn visibly on the chest."
           - text:
-              de: "Auch Kinder ab sechs Jahren mussten den Stern tragen."
-              en: "Children from the age of six also had to wear the star."
-            correct: true
-            info:
-              de: "Richtig. Im Text steht: wer „das sechste Lebensjahr vollendet“ hat."
-              en: 'Correct. The text says: whoever "has completed the sixth year of life".'
-          - text:
               de: "Wer den Stern trug, durfte die Stadt nicht mehr verlassen."
               en: "Whoever wore the star was no longer allowed to leave the city."
             correct: false
             info:
               de: "Das steht nicht in dieser Verordnung. Sie regelt nur die Kennzeichnung."
               en: "This decree does not say that. It regulates only the marking."
+          - text:
+              de: "Auch Kinder ab sechs Jahren mussten den Stern tragen."
+              en: "Children from the age of six also had to wear the star."
+            correct: true
+            info:
+              de: "Richtig. Im Text steht: wer „das sechste Lebensjahr vollendet“ hat."
+              en: 'Correct. The text says: whoever "has completed the sixth year of life".'
           - text:
               de: "Der Stern galt nur für erwachsene Männer, nicht für Frauen."
               en: "The star applied only to adult men, not to women."

@@ -6,6 +6,23 @@ description:
   de: Was in der Nacht vom 9. auf den 10. November 1938 geschah, was die Beteiligten dazu trieb und was es für die Verfolgten hieß.
   en: What happened in the night of 9 to 10 November 1938, what drove those involved and what it meant for the persecuted.
 competencies: [novemberpogrom-1938]
+scope:
+  de: |
+    Die Seite untersucht den Novemberpogrom (ein Pogrom ist ein gewaltsamer Überfall auf eine Minderheit) in der Nacht vom 9. auf den 10. November 1938 und die Behauptung vom „Volkszorn“. Synagogen brannten, Geschäfte wurden zerstört, Tausende Männer verhaftet. „Reichskristallnacht“ ist ein verharmlosendes Wort der Täter. Anlass war das Attentat eines jungen Juden in Paris auf den Diplomaten Ernst vom Rath am 7. November; er war verzweifelt, weil seine Familie kurz zuvor nach Polen vertrieben worden war. Die Nationalsozialisten nutzten die Tat als Vorwand, um härter zu verfolgen und zur Ausreise zu zwingen.
+
+    Ein Fernschreiben der Gestapo (politische Polizei), Amt II unter Müller, vom 9. November vor Mitternacht befiehlt, die Festnahme von etwa 20 000 bis 30 000, vor allem vermögenden, Juden vorzubereiten. Es war geheim und ist ein Überrest, gelesen nach einem Abdruck von 1954. Es zeigt, dass der Staat selbst handelte. Viele Verhaftete kamen nur frei, wenn sie versprachen auszureisen, und mussten Besitz zurücklassen. Gewalt übten vor allem SA-Männer und Parteimitglieder aus, oft in Zivil, weil sie den Aufrufen der Parteiführer folgten und viele Jüdinnen und Juden hassten. Viele Menschen sahen zu: aus Zustimmung durch die Propaganda, aus Angst, selbst verhaftet zu werden (seit 1933 gab es weder Demokratie noch Rechtsstaat), oder aus Gleichgültigkeit. Die Polizei schützte die Opfer meist nicht.
+
+    Zahlen schwanken, weil die Täter selbst und unvollständig zählten: Synagogen 191 in Brand gesetzt und 76 zerstört (Heydrich an Göring, 11. November) gegenüber mehr als 1.400 niedergebrannten (USHMM); Verhaftete etwa 20 000 (Heydrich), etwa 26.000 (USHMM), mindestens 30.000 (deutsche Wikipedia), in Dachau, Buchenwald und Sachsenhausen; Tote 36 (Heydrich), 91 (Oberstes Parteigericht), nach der Forschung mehrere Hundert bis etwa tausend und mehr, auch weil Selbsttötungen und Tode in den Lagern mitzählen.
+
+    Margot Bendheim verlor die Lehre und nähte danach für den Jüdischen Kulturbund. Die Neue Synagoge in Berlin blieb stehen: Polizeireviervorsteher Wilhelm Krützfeld berief sich auf den Denkmalschutz und griff ein, die Feuerwehr löschte. Menschen hatten also Handlungsspielraum.
+  en: |
+    The page examines the November pogrom (a pogrom is a violent attack on a minority) in the night of 9 to 10 November 1938 and the claim of "the people's anger". Synagogues burned, shops were destroyed, thousands of men were arrested. "Reichskristallnacht" is a belittling word of the perpetrators. The trigger was the assassination of the diplomat Ernst vom Rath in Paris on 7 November by a young Jew, who was desperate because his family had just been driven out to Poland. The Nazis used the deed as a pretext to persecute more harshly and force people to leave.
+
+    A telex of the Gestapo (political police), office II under Müller, sent before midnight on 9 November, orders preparations for arresting about 20,000 to 30,000 Jews, above all wealthy ones. It was secret and is a remnant, read from a reprint of 1954. It shows that the state itself acted. Many of those arrested were only released if they promised to emigrate, and had to leave property behind. The violence came mainly from SA men and party members, often in plain clothes, who followed calls by party leaders; many of them hated Jews. Many people watched: out of agreement shaped by propaganda, out of fear of being arrested (there had been no democracy and no rule of law since 1933), or out of indifference. The police mostly did not protect the victims.
+
+    The numbers differ because the perpetrators counted themselves and incompletely: synagogues 191 set on fire and 76 destroyed (Heydrich to Göring, 11 November) against more than 1,400 burned (USHMM); arrested about 20,000 (Heydrich), about 26,000 (USHMM), at least 30,000 (German Wikipedia), held in Dachau, Buchenwald and Sachsenhausen; dead 36 (Heydrich), 91 (Supreme Party Court), according to research several hundred to about a thousand and more, partly because suicides and deaths in the camps are counted.
+
+    Margot Bendheim lost her apprenticeship and then sewed for the Jewish Cultural League. The New Synagogue in Berlin survived: police station chief Wilhelm Krützfeld pointed to its protection as a monument and stepped in, and the fire brigade put out the fire. So people had room to act.
 blocks:
   - type: section
     id: einstieg
@@ -238,20 +255,6 @@ blocks:
           en: "Sources give very different numbers for the dead of the pogrom, from 36 to over a thousand. Which reasons fit?"
         options:
           - text:
-              de: "Der Täterbericht meldete nur einen Teil der Toten."
-              en: "The perpetrators' report counted only part of the dead."
-            correct: true
-            info:
-              de: "Richtig. Heydrichs Bericht nennt 36 Tote, die spätere Forschung zählt deutlich mehr."
-              en: "Correct. Heydrich's report names 36 dead; later research counts many more."
-          - text:
-              de: "Spätere Forschung zählt auch Menschen mit, die sich das Leben nahmen oder in Lagern starben."
-              en: "Later research also counts people who took their own lives or died in the camps."
-            correct: true
-            info:
-              de: "Richtig. Dadurch wird die Zahl größer, und es bleibt eine Spanne."
-              en: "Correct. That makes the number larger, and a range remains."
-          - text:
               de: "Die Täter haben genau gezählt, deshalb ist die niedrigste Zahl die sichere."
               en: "The perpetrators counted exactly, so the lowest number is the secure one."
             correct: false
@@ -259,12 +262,26 @@ blocks:
               de: "Die Täter hatten kein Interesse, alle Toten zu zählen. Spätere Forschung fand mehr."
               en: "The perpetrators had no interest in counting all the dead. Later research found more."
           - text:
+              de: "Der Täterbericht meldete nur einen Teil der Toten."
+              en: "The perpetrators' report counted only part of the dead."
+            correct: true
+            info:
+              de: "Richtig. Heydrichs Bericht nennt 36 Tote, die spätere Forschung zählt deutlich mehr."
+              en: "Correct. Heydrich's report names 36 dead; later research counts many more."
+          - text:
               de: "Der Täterbericht ist die einzige Quelle, alle anderen Zahlen sind bloße Vermutungen."
               en: "The perpetrators' report is the only source, all other numbers are mere guesses."
             correct: false
             info:
               de: "Es gibt weitere Quellen, zum Beispiel das Oberste Parteigericht mit 91 Toten."
               en: "There are other sources, for example the Supreme Party Court with 91 dead."
+          - text:
+              de: "Spätere Forschung zählt auch Menschen mit, die sich das Leben nahmen oder in Lagern starben."
+              en: "Later research also counts people who took their own lives or died in the camps."
+            correct: true
+            info:
+              de: "Richtig. Dadurch wird die Zahl größer, und es bleibt eine Spanne."
+              en: "Correct. That makes the number larger, and a range remains."
         explanation:
           de: "Wo Quellen verschieden zählen, nennt man die Spanne und sagt, woher die Zahlen kommen."
           en: "Where sources count differently, one names the range and says where the numbers come from."

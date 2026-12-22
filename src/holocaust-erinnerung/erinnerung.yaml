@@ -6,6 +6,31 @@ description:
   de: "Wie und warum erinnern wir an die Verbrechen des Nationalsozialismus? Stolpersteine, ein Denkmal, der 27. Januar und das Grundgesetz."
   en: "How and why do we remember the crimes of National Socialism? Stolpersteine, a memorial, 27 January and the Basic Law."
 competencies: [erinnerung-an-den-ns]
+scope:
+  de: |
+    Die Seite fragt, wie und warum heute an die Verbrechen des Nationalsozialismus erinnert wird. Stolpersteine sind kleine Steine im Gehweg, die Gunter Demnig begann, um Namen Verfolgter an ihre Wohnorte zurückzubringen; der erste wurde 1992 in Köln verlegt, heute sind es etwa 116.000 in 31 Ländern. Beispiel ist der Stein für Margot Bendheim (Jahrgang 1921, 1944 deportiert, in Theresienstadt, überlebt) in der Skalitzer Straße 32 in Berlin; Mutter und Bruder wurden ermordet.
+
+    Ein Denkmal oder Mahnmal erinnert an etwas, eine Gedenkstätte ist der Ort des Geschehens mit Ausstellung. Das Denkmal für die ermordeten Juden Europas in Berlin, ein Feld aus 2.711 Betonstelen von Peter Eisenman, beschloss der Bundestag 1999, eröffnet wurde es 2005. Bei Denkmälern fragt man: Woran und für wen, wer erinnert, was bleibt unsichtbar? Der Stolperstein gilt einem Menschen an seinem Wohnort, das Denkmal allen an einem zentralen Ort. Zum Vergleich dient ein Foto von 1967 des 1961 von der DDR errichteten Mahnmals in Sachsenhausen, einem Obelisken mit roten Dreiecken und Figurengruppe; im Konzentrationslager dort wurde auch August Dickmann ermordet.
+
+    Der 27. Januar, Tag der Befreiung von Auschwitz, ist seit 1996 durch Bundespräsident Roman Herzog Gedenktag, damit auch Jüngere lernen; die Vereinten Nationen beschlossen 2005 einen internationalen Gedenktag. Das Grundgesetz sollte nach der Entrechtung (etwa durch die Nürnberger Gesetze von 1935) die Würde jedes Menschen schützen: Art. 1 erklärt sie für unantastbar und verpflichtet alle staatliche Gewalt, Art. 3 sichert Gleichheit vor dem Gesetz und verbietet Benachteiligung unter anderem wegen Abstammung, Herkunft, „Rasse“ oder Glauben, seit 1994 auch wegen einer Behinderung. „Rasse“ steht dort, ohne dass es Menschenrassen gäbe.
+
+    Margot Friedländer kam 2010 nach Berlin zurück, sprach als Zeitzeugin in Schulen, wollte für die sprechen, die es nicht mehr können, und vor Ausgrenzung warnen; sie starb 2025 mit 103 Jahren. In einem Interview von 2022 sagte sie, es gebe nur menschliches Blut und man müsse die Menschen respektieren. Das Interview ist eine Tradition (Bericht für später), anders als ein Überrest, der ohne diese Absicht entstand.
+
+    Beim Urteil nennt man einen Grund und belegt ihn, etwa: Erinnern schützt Rechte heute, weil Art. 1 und 3 auf die Entrechtung antworten. Zahlen allein, nur die Überlebenden oder nur das Ehren der Toten greifen zu kurz.
+
+    Die offene Aufgabe greift die Seite „Der Holocaust“ auf, Berlin Anfang 1943: Die Nationalsozialisten herrschten unkontrolliert und deportierten Jüdinnen und Juden; wer Verfolgte versteckte, riskierte harte Strafen. Viele schauten zu aus Angst, Gleichgültigkeit, durch Propaganda genährter Judenfeindschaft oder eigenem Vorteil wie einer freien Wohnung, was nichts entschuldigt. Wenige halfen aus Mitgefühl, Freundschaft oder Überzeugung. Von außen hätten weniger Gefahr für Helfende, keine ständige Hetze und Gesetze und Gerichte, die alle schützen, das Zuschauen erschwert.
+  en: |
+    The page asks how and why the crimes of National Socialism are remembered today. Stolpersteine are small stones in the pavement, begun by Gunter Demnig to bring the names of the persecuted back to where they lived; the first was laid in Cologne in 1992, and there are now about 116,000 in 31 countries. The example is the stone for Margot Bendheim (born 1921, deported 1944, in Theresienstadt, survived) at Skalitzer Straße 32 in Berlin; her mother and brother were murdered.
+
+    A memorial reminds people of something, a memorial site is the place where it happened, with an exhibition. The Memorial to the Murdered Jews of Europe in Berlin, a field of 2,711 concrete stelae by Peter Eisenman, was decided by the Bundestag in 1999 and opened in 2005. Of a memorial one asks: what and for whom, who remembers, what stays unseen? A Stolperstein is for one person where they lived, the memorial for all at a central place. For comparison there is a 1967 photo of the memorial at Sachsenhausen, built by the GDR in 1961, an obelisk with red triangles and a group of figures; August Dickmann was also murdered in the concentration camp there.
+
+    27 January, when Auschwitz was liberated, has been a day of remembrance since Federal President Roman Herzog declared it in 1996, so that younger people learn too; the United Nations decided on an international day in 2005. After the loss of rights (for instance by the Nuremberg Laws of 1935), the Basic Law was to protect every person's dignity: Art. 1 declares it inviolable and binds all state authority, Art. 3 secures equality before the law and forbids disadvantage because of, among other things, parentage, origin, "race" or faith, and since 1994 disability. The word "race" stands there although there are no human races.
+
+    Margot Friedländer returned to Berlin in 2010, spoke in schools as a witness, wanted to speak for those who no longer can and to warn against shutting people out; she died in 2025 aged 103. In a 2022 interview she said there is only human blood and people must be respected. The interview is a tradition (an account for later), unlike a remnant, made without that intention.
+
+    A judgement names a reason and supports it, for example: remembering protects rights today because Art. 1 and 3 answer the loss of rights. Numbers alone, survivors alone or only honouring the dead fall short.
+
+    The open task takes up the page "The Holocaust", Berlin in early 1943: the Nazis ruled without control and were deporting Jews; anyone who hid the persecuted risked harsh punishment. Many looked on out of fear, indifference, hatred of Jews fed by propaganda, or gain such as an empty flat, which excuses nothing. A few helped out of compassion, friendship or conviction. From outside, less danger for helpers, no constant hate campaign, and laws and courts protecting everyone would have made looking on harder.
 blocks:
   - type: section
     id: einstieg
@@ -257,13 +282,6 @@ blocks:
               de: "Richtig. Der Text nennt die „Abstammung“ ausdrücklich. Niemand darf deswegen benachteiligt werden."
               en: 'Correct. The text names "parentage" expressly. Nobody may be disfavoured because of it.'
           - text:
-              de: "Sie gelten für alle Menschen, nicht nur für Deutsche."
-              en: "They apply to all people, not only to Germans."
-            correct: true
-            info:
-              de: "Richtig. Art. 3 Abs. 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“"
-              en: 'Correct. Art. 3 (1) says: "All persons shall be equal before the law."'
-          - text:
               de: "Sie verbieten Benachteiligung wegen der Religion, aber nicht wegen der Herkunft."
               en: "They forbid disadvantage because of religion, but not because of origin."
             correct: false
@@ -277,6 +295,13 @@ blocks:
             info:
               de: "Die Grundrechte binden gerade den Staat. Nach Art. 1 muss alle staatliche Gewalt die Würde achten und schützen."
               en: "Basic rights bind the state in particular. Under Art. 1 all state authority must respect and protect human dignity."
+          - text:
+              de: "Sie gelten für alle Menschen, nicht nur für Deutsche."
+              en: "They apply to all people, not only to Germans."
+            correct: true
+            info:
+              de: "Richtig. Art. 3 Abs. 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“"
+              en: 'Correct. Art. 3 (1) says: "All persons shall be equal before the law."'
         explanation:
           de: "Die Nationalsozialisten nahmen Menschen ihre Rechte. Das Grundgesetz schützt deshalb die Würde und Gleichheit jedes Menschen."
           en: "The Nazis took away people's rights. That is why the Basic Law protects the dignity and equality of every person."
