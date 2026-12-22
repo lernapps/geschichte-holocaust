@@ -56,28 +56,21 @@ blocks:
             The perpetrators called their plan the "final solution to the Jewish question". That is a cover word: it is meant to hide the murder. So we always put it in quotation marks.
 
             What happened when? The timeline answers this question.
-      - type: definition
-        term:
-          de: Holocaust (Shoah)
-          en: Holocaust (Shoah)
-        explanation:
-          de: Der Massenmord der Nationalsozialisten an etwa sechs Millionen europäischen Jüdinnen und Juden. „Shoah“ ist das hebräische Wort dafür.
-          en: The mass murder by the Nazis of about six million European Jews. "Shoah" is the Hebrew word for it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: leben
           abschnitt: { von: 1939, bis: 1945, name: { de: Krieg und Massenmord, en: War and mass murder } }
           ereignisse:
-            - { name: { de: Deportationen beginnen, en: Deportations begin }, jahr: 1941 }
+            - { name: { de: Systematische Deportationen beginnen, en: Systematic deportations begin }, jahr: 1941 }
             - { name: { de: Wannsee-Konferenz, en: Wannsee Conference }, jahr: 1942 }
             - { name: { de: Befreiung von Auschwitz, en: Liberation of Auschwitz }, jahr: 1945 }
           texte:
             massstab: { de: "Maßstab: die Kriegsjahre", en: "Scale: the war years" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
-              de: "Zeitstrahl von 1939 bis 1945. Eingetragen sind 1941 der Beginn der Deportationen, 1942 die Wannsee-Konferenz und 1945 die Befreiung von Auschwitz."
-              en: "Timeline from 1939 to 1945. Marked are the start of deportations in 1941, the Wannsee Conference in 1942 and the liberation of Auschwitz in 1945."
+              de: "Zeitstrahl von 1939 bis 1945. Eingetragen sind 1941 der Beginn der systematischen Deportationen, 1942 die Wannsee-Konferenz und 1945 die Befreiung von Auschwitz."
+              en: "Timeline from 1939 to 1945. Marked are the start of systematic deportations in 1941, the Wannsee Conference in 1942 and the liberation of Auschwitz in 1945."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -90,8 +83,15 @@ blocks:
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
-          de: "Zeitstrahl mit sieben Kästchen, eines für jedes Jahr von 1939 bis 1945. Eingetragen sind: 1941 Beginn der Deportationen, 1942 Wannsee-Konferenz, 1945 Befreiung von Auschwitz."
-          en: "Timeline with seven boxes, one for each year from 1939 to 1945. Marked: 1941 start of deportations, 1942 Wannsee Conference, 1945 liberation of Auschwitz."
+          de: "Zeitstrahl mit sieben Kästchen, eines für jedes Jahr von 1939 bis 1945. Eingetragen sind: 1941 Beginn der systematischen Deportationen, 1942 Wannsee-Konferenz, 1945 Befreiung von Auschwitz."
+          en: "Timeline with seven boxes, one for each year from 1939 to 1945. Marked: 1941 start of systematic deportations, 1942 Wannsee Conference, 1945 liberation of Auschwitz."
+      - type: definition
+        term:
+          de: Holocaust (Shoah)
+          en: Holocaust (Shoah)
+        explanation:
+          de: Der Massenmord der Nationalsozialisten an etwa sechs Millionen europäischen Jüdinnen und Juden. „Shoah“ ist das hebräische Wort dafür.
+          en: The mass murder by the Nazis of about six million European Jews. "Shoah" is the Hebrew word for it.
       - type: note
         title:
           de: Wörter auf dieser Seite
@@ -492,8 +492,8 @@ blocks:
               de: "Das Protokoll sagt das Gegenteil: Die „Evakuierung“ tritt an die Stelle der Auswanderung."
               en: 'The minutes say the opposite: "evacuation" takes the place of emigration.'
           - text:
-              de: "Eine Rettung aus Städten, die von den Bomben der Alliierten getroffen wurden."
-              en: "A rescue from cities hit by the bombs of the Allies."
+              de: "Eine Rettung aus Städten, die im Krieg von Bomben getroffen wurden."
+              en: "A rescue from cities hit by bombs in the war."
             correct: false
             info:
               de: "Das Protokoll nennt kein solches Ziel. Es geht um den Plan der „Endlösung“."

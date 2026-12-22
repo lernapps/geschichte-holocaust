@@ -89,13 +89,15 @@ blocks:
 
             **Was wollten die Täter?** Die Nationalsozialisten wollten Jüdinnen und Juden aus dem Leben in Deutschland verdrängen. Viele sollten deshalb das Land verlassen. Mit jedem Schritt machte der Staat ihr Leben schwerer.
 
-            Welche Schritte waren das und wann? Das zeigt der Zeitstrahl.
+            Welche Schritte waren das und wann? Das zeigt die **Zeitleiste**. Sie ist eine Liste, die du von oben nach unten liest. Ganz oben steht der früheste Schritt. Zu jedem Schritt siehst du zuerst das Datum, dann den Namen und dann, was geschah. Anklicken musst du nichts.
           en: |
             **Loss of rights** (Entrechtung) means: the state takes away rights from some people that others keep. This did not happen on one day but in many steps.
 
             **What did the perpetrators want?** The Nazis wanted to force Jews out of life in Germany. So many of them were to leave the country. With each step the state made their lives harder.
 
-            What were the steps, and when? The timeline shows this.
+            What were the steps, and when? The **list of dates** shows this. You read it from top to bottom. The earliest step is at the top. For each step you see first the date, then the name and then what happened. There is nothing to click.
+      - type: timeline
+        data: entrechtung
       - type: definition
         term:
           de: Entrechtung
@@ -103,8 +105,6 @@ blocks:
         explanation:
           de: Der Staat nimmt bestimmten Menschen Rechte, die andere weiter haben.
           en: The state takes rights away from certain people that others keep.
-      - type: timeline
-        data: entrechtung
   - type: section
     id: quelle-gesetz
     title:
@@ -114,11 +114,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Nürnberger Gesetze.** Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Der **Reichstag** war das Parlament. Damals saßen dort nur noch Anhänger der NSDAP und ihre Verbündeten. Zwei der Gesetze heißen zusammen **Nürnberger Gesetze**: das „Reichsbürgergesetz“ und das „Blutschutzgesetz“. Damit wollten die Nationalsozialisten Jüdinnen und Juden rechtlich von allen anderen trennen.
+            **Die Nürnberger Gesetze.** Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Der **Reichstag** war das Parlament. Damals saßen dort nur noch Anhänger der NSDAP und ihre Verbündeten. Zwei der Gesetze heißen zusammen **Nürnberger Gesetze**: das „Reichsbürgergesetz“ und das „Blutschutzgesetz“. Das „Blutschutzgesetz“ verbot Ehen zwischen Juden und Nichtjuden. Mit beiden Gesetzen wollten die Nationalsozialisten Jüdinnen und Juden rechtlich von allen anderen trennen.
 
             **Die Wörter der Täter.** In den Gesetzen stehen Wörter wie „artverwandtes Blut“. Die Nationalsozialisten behaupteten, es gebe „Rassen“, und das „Blut“ bestimme einen Menschen. Das ist falsch: Es gibt keine „Menschenrassen“. Deshalb setzen wir diese Wörter in Anführungszeichen.
           en: |
-            **The Nuremberg Laws.** On 15 September 1935 the Reichstag passed several laws in Nuremberg. The **Reichstag** was the parliament. By then only supporters of the NSDAP and their allies sat in it. Two of the laws are together called the **Nuremberg Laws**: the "Reich Citizenship Law" and the "Law for the Protection of German Blood". With them the Nazis wanted to separate Jews from everyone else by law.
+            **The Nuremberg Laws.** On 15 September 1935 the Reichstag passed several laws in Nuremberg. The **Reichstag** was the parliament. By then only supporters of the NSDAP and their allies sat in it. Two of the laws are together called the **Nuremberg Laws**: the "Reich Citizenship Law" and the "Law for the Protection of German Blood". The latter banned marriages between Jews and non-Jews. With both laws the Nazis wanted to separate Jews from everyone else by law.
 
             **The words of the perpetrators.** The laws use words such as "related blood". The Nazis claimed there were "races" and that "blood" determined a person. That is false: there are no human "races". That is why we put these words in quotation marks.
       - type: definition
@@ -386,12 +386,12 @@ blocks:
               de: "Richtig. Der Stern war sichtbar auf der Brust zu tragen."
               en: "Correct. The star had to be worn visibly on the chest."
           - text:
-              de: "Wer den Stern trug, durfte die Stadt nicht mehr verlassen."
-              en: "Whoever wore the star was no longer allowed to leave the city."
+              de: "Wer wollte, durfte den Stern unter dem Mantel verstecken."
+              en: "Anyone who wished could hide the star under a coat."
             correct: false
             info:
-              de: "Das steht nicht in dieser Verordnung. Sie regelt nur die Kennzeichnung."
-              en: "This decree does not say that. It regulates only the marking."
+              de: "Nein. Der Stern musste sichtbar sein. In Quelle 2 steht: Er ist „sichtbar“ auf der Brust zu tragen."
+              en: 'No. The star had to be visible. Source 2 says that it must be worn "visibly" on the chest.'
           - text:
               de: "Auch Kinder ab sechs Jahren mussten den Stern tragen."
               en: "Children from the age of six also had to wear the star."

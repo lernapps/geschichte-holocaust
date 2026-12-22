@@ -42,6 +42,16 @@ Quellen einordnen (single-choice mit quote als material), Stufen ordnen (orderin
 
 Fotos nur von Gegenständen und Orten (Judenstern „Jood“, Neue Synagoge 1878, Mahnmal Sachsenhausen), mit Quelle, Urheber, Lizenz im figure-Block. Keine Fotos von Toten, Gewalt oder Erniedrigten. Zeitstrahl: Komponente ZeitstrahlAnzeige (src/components, Kopie aus Branch vorgaben).
 
+## Components
+
+Je Komponente eine Zeile. Bei der ersten Nutzung steht direkt vor der Komponente, was man sieht und bedient; spätere Seiten nennen nur die Aufgabe („Darauf antwortet …“).
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen und Farben |
+|---|---|---|---|---|
+| Zeitstrahl (ZeitstrahlAnzeige, `massstab: leben`) | ausgrenzung/antisemitismus, `einstieg` | nur lesen, nichts anklicken | Zeitstrahl, Kästchen (ein Jahr), Raute ◆ | „Maßstab: …“, „Ein Kästchen ist ein Jahr.“, „Eingetragen:“; Ereignisjahr blau mit dickem Rand und ◆; gleiche Ereignisnamen wie im Text („Systematische Deportationen beginnen“) |
+| Zeitleiste (`timeline`, src/data/entrechtung.yaml) | ausgrenzung/entrechtung, `zeitleiste` | nur lesen, von oben nach unten | Zeitleiste (en: list of dates), nie „Zeitstrahl“ | je Eintrag Datum, Name, Erklärung |
+| Quellenkärtchen (`table`, `rowHeaders`) | ausgrenzung/antisemitismus, `quelle` | nur lesen, Zeile für Zeile | Quellenkärtchen, Überrest, Tradition | „Quellenkärtchen zu …“; Zeilen Was, Wer, Wann, Für wen, Warum, Überrest oder Tradition; ohne eigene Farbe |
+
 ## Sources
 
 Siehe .vibe/research-holocaust.md: Stolpersteine Berlin, USHMM, Reichsgesetzblatt (servat.unibe.ch), Avalon, bpb. Zitate im Wortlaut gegengelesen vom Fachprüfer; unbelegt oder ungeprüft: Rechte am Bild der Anne Frank Stichting und der HU-Mediathek, Verlag/Ausgabe des Friedländer-Buchs.

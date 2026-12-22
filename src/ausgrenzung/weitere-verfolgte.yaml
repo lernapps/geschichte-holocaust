@@ -47,6 +47,7 @@ blocks:
                 - **Sinti, Roma, Jenische**: Gruppen von Menschen, die seit Jahrhunderten in Europa leben.
                 - **Zeugen Jehovas**: Eine christliche Glaubensgemeinschaft.
                 - **Konzentrationslager**: Ein Lager, in dem der Staat Menschen ohne Urteil einsperrte.
+                - **Vernichtungslager**: Ein Lager, das dazu diente, Menschen zu ermorden.
                 - **Heil- und Pflegeanstalt**: Ein Heim für kranke Menschen und Menschen mit seelischen Leiden.
                 - **Kriegsdienst**: Der Dienst als Soldat im Krieg.
                 - **SS**: Eine besonders brutale Organisation der Nationalsozialisten. Sie führte die Konzentrationslager.
@@ -54,6 +55,7 @@ blocks:
                 - **Sinti, Roma, Jenisch**: Groups of people who have lived in Europe for centuries.
                 - **Jehovah's Witnesses**: A Christian faith community.
                 - **concentration camp**: A camp in which the state locked up people without a verdict.
+                - **killing centre**: A camp used to murder people.
                 - **psychiatric institution**: A home for sick people and people with mental illness.
                 - **military service**: Serving as a soldier.
                 - **SS**: A particularly brutal organisation of the Nazis. It ran the concentration camps.
@@ -205,11 +207,11 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Wie nahm der Staat Menschen Schritt für Schritt ihre Rechte, und wen traf das?**
 
-            Jetzt urteilst du selbst. Stütze dein Urteil auf Belege aus dem Kapitel.
+            Jetzt urteilst du selbst. Eine **Beschreibung** sagt nur, was geschah. Ein **Urteil** sagt, wie du etwas einschätzt, und nennt einen Grund („weil …“). Stütze deinen Grund auf Belege aus dem Kapitel. Ein Beleg ist etwas, das eine Quelle zeigt.
           en: |
             **Key question of the chapter: How did the state take away people's rights step by step, and whom did it hit?**
 
-            Now you form your own judgement. Support it with evidence from the chapter.
+            Now you form your own judgement. A **description** only says what happened. A **judgement** says how you assess something and gives a reason ("because …"). Support your reason with evidence from the chapter. Evidence is something a source shows.
       - type: multiple-choice
         id: belege
         text:
