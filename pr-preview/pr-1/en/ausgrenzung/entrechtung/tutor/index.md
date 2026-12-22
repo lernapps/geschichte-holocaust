@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Persecution and the H
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -181,9 +183,9 @@ Today there are Stolpersteine (stumbling stones) in front of the house at Skalit
 - Task: Who can be a Reich citizen under § 2 of the Reich Citizenship Law?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Whoever is of "German or related blood": by supposed origin, not by conduct. – Correct. "Blood" is the first condition. Jews could not meet it. This is because a decree fixed who counted as a "Jew", above all by grandparents.
   - ✗ Whoever serves the state loyally: conduct alone decides, origin does not. – Loyalty is in the law, but only as an additional condition besides "blood".
   - ✗ Whoever was born in the German Reich: place of birth alone decides. – Place of birth is not in the text. Margot, for example, was born in Berlin and lived there.
+  - ✓ Whoever is of "German or related blood": by supposed origin, not by conduct. – Correct. "Blood" is the first condition. Jews could not meet it. This is because a decree fixed who counted as a "Jew", above all by grandparents.
   - ✗ Whoever professes the Christian faith: religion alone decides. – Religion is not in the text. A person's own faith was not the measure of the law.
 - Solution: Whoever is of "German or related blood": by supposed origin, not by conduct.
 - Explanation: The law gave part of the population fewer rights, and did so because of their origin. That is the core of loss of rights.
@@ -195,8 +197,8 @@ Today there are Stolpersteine (stumbling stones) in front of the house at Skalit
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The persecuted were recognisable to everyone in the street. – Correct. The star had to be worn visibly on the chest.
-  - ✓ Children from the age of six also had to wear the star. – Correct. The text says: whoever "has completed the sixth year of life".
   - ✗ Whoever wore the star was no longer allowed to leave the city. – This decree does not say that. It regulates only the marking.
+  - ✓ Children from the age of six also had to wear the star. – Correct. The text says: whoever "has completed the sixth year of life".
   - ✗ The star applied only to adult men, not to women. – The quotation names no restriction to men. It applies to everyone from the age of six.
 - Solution: The persecuted were recognisable to everyone in the street.; Children from the age of six also had to wear the star.
 - Explanation: The decree does not say what the star is for. But its rules show the intention: the persecuted were to be visible everywhere.
