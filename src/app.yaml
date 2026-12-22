@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/nationalsozialismus
+title:
+  de: Ausgrenzung, Verfolgung und Holocaust
+  en: Persecution and the Holocaust
+intro:
+  de: |
+    Die Nationalsozialisten grenzten Menschen aus, verfolgten und ermordeten sie. Hier erfährst du, wie das geschah. Du liest die Lebensgeschichten von Betroffenen. Du prüfst Quellen: Gesetze, Berichte und Zeugnisse. Am Ende fragst du, wie wir heute an die Opfer erinnern.
+  en: |
+    The Nazis excluded, persecuted and murdered people. Here you learn how this happened. You read the life stories of people who suffered it. You examine sources: laws, reports and testimony. At the end you ask how we remember the victims today.
+languages: [de, en]
+chapters: [ausgrenzung, holocaust-erinnerung]
+scope:
+  text:
+    de: |
+      Die App behandelt Ausgrenzung, Verfolgung und Massenmord im Nationalsozialismus. Sie erklärt Antisemitismus, die schrittweise Entrechtung von Jüdinnen und Juden durch Boykott, Gesetze und Verordnungen, den Novemberpogrom 1938 mit den Gründen für Gewalt, Zusehen und Eingreifen sowie die Verfolgung von Kindern in der Psychiatrie, Sinti und Roma, Zeugen Jehovas und homosexuellen Männern. Darauf folgen der Holocaust mit Ghettos, Massenerschießungen, Deportationen, Wannsee-Konferenz, Vernichtungslagern, Zeugnissen von Überlebenden, Zuschauen und Helfen, und das Erinnern heute: Stolpersteine, das Denkmal für die ermordeten Juden Europas, Gedenkstätten, der 27. Januar, die Artikel 1 und 3 des Grundgesetzes und Margot Friedländer als Zeitzeugin. Geübt werden das Einordnen von Quellen, das Durchschauen der Wörter der Täter und begründete Urteile. Menschen wie Margot Bendheim stehen mit ihrem Namen und belegten Leben im Mittelpunkt.
+    en: |
+      The app deals with exclusion, persecution and mass murder under National Socialism. It explains antisemitism, how Jews lost their rights step by step through boycott, laws and decrees, the November pogrom of 1938 with the reasons for violence, watching and intervening, and the persecution of children in psychiatry, Sinti and Roma, Jehovah's Witnesses and gay men. Then come the Holocaust with ghettos, mass shootings, deportations, the Wannsee Conference, killing centres, testimony of survivors, looking on and helping, and remembrance today: Stolpersteine, the Memorial to the Murdered Jews of Europe, memorial sites, 27 January, Articles 1 and 3 of the Basic Law and Margot Friedländer as a witness. Learners practise examining sources, seeing through the words of the perpetrators and giving reasoned judgements. People such as Margot Bendheim are at the centre, with their names and documented lives.
+  out:
+    - de: Der Verlauf des Zweiten Weltkriegs an den Fronten; der Vernichtungskrieg im Osten wird nur als Vorwissen wiederholt.
+      en: The course of the Second World War at the fronts; the war of annihilation in the East is only recalled as prior knowledge.
+    - de: Wie die Nationalsozialisten an die Macht kamen und die Demokratie abschafften; das wird vorausgesetzt.
+      en: How the Nazis came to power and abolished democracy; this is taken as known.
+    - de: Heutige Parteipolitik und Bewertungen aktueller Konflikte.
+      en: Party politics of today and judgements on current conflicts.
+    - de: Genaue Schilderungen von Gewalt und Tötungen.
+      en: Detailed descriptions of violence and killing.
+    - de: Rollenspiele als Opfer oder Täter.
+      en: Role play as a victim or a perpetrator.

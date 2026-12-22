@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Was du schon können solltest, bevor du dieses Kapitel liest.
+  en: What you should already know before you read this chapter.
+recap:
+  - geschichte/ns-ideologie
+  - geschichte/ermaechtigungsgesetz
+  - geschichte/terror-und-verfolgung
+  - geschichte/juden-im-19-jahrhundert
+scope:
+  de: |
+    Vor dem Kapitel prüfen die Lernenden vier Grundlagen. Sie sollen die Vorstellungen der Nationalsozialisten erklären können („Rassenlehre“, „Führerprinzip“, „Volksgemeinschaft“, alles Wörter der Täter), außerdem, wie das Ermächtigungsgesetz 1933 Demokratie und Rechtsstaat beseitigte und wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte. Schließlich geht es um das 19. Jahrhundert: Jüdinnen und Juden wurden gleichberechtigt, zugleich entstand ein neuer Antisemitismus. Das Kapitel behandelt Ausgrenzung, Entrechtung, Verfolgung und Mord und zeigt keine Bilder von Toten oder Gewalt.
+  en: |
+    Before the chapter, learners check four basics. They should be able to explain what the Nazis believed in ("racial doctrine", "leader principle", "national community", all words of the perpetrators), how the Enabling Act of 1933 did away with democracy and the rule of law, and how the Nazi state persecuted opponents with terror, secret police and concentration camps. The last point is the 19th century: Jews gained equal rights, and at the same time a new antisemitism arose. The chapter deals with exclusion, loss of rights, persecution and murder and shows no pictures of the dead or of violence.
+blocks:
+  - type: note
+    title:
+      de: Hinweis
+      en: Note
+    blocks:
+      - type: text
+        text:
+          de: Dieses Kapitel erzählt, wie Menschen ausgegrenzt, entrechtet, verfolgt und ermordet wurden. Es zeigt keine Bilder von Toten oder von Gewalt.
+          en: This chapter tells how people were excluded, deprived of their rights, persecuted and murdered. It shows no pictures of the dead or of violence.
+  - type: section
+    id: wiederholung
+    title:
+      de: Kannst du das schon?
+      en: Can you do this already?
+    blocks:
+      - type: text
+        text:
+          de: |
+            - **NS-Ideologie:** Ich kann erklären, woran die Nationalsozialisten glaubten, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.
+            - **Ermächtigungsgesetz:** Ich kann erklären, wie die Nationalsozialisten 1933 mit diesem Gesetz die Demokratie und den Rechtsstaat abschafften.
+            - **Terror gegen politische Gegner:** Ich kann erklären, wie der NS-Staat seine Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte.
+            - **Jüdinnen und Juden im 19. Jahrhundert:** Ich kann beschreiben, wie sie gleiche Rechte erhielten und wie trotzdem ein neuer Antisemitismus (Hass auf Jüdinnen und Juden) entstand.
+
+            „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“ sind Wörter der Täter. Deshalb stehen sie hier immer in Anführungszeichen.
+          en: |
+            - **Nazi ideology:** I can explain what the Nazis believed in, for example "racial doctrine", "leader principle" and "national community".
+            - **Enabling Act:** I can explain how the Nazis used this law in 1933 to abolish democracy and the rule of law.
+            - **Terror against political opponents:** I can explain how the Nazi state persecuted its opponents with terror, secret police and concentration camps.
+            - **Jews in the 19th century:** I can describe how they gained equal rights and how a new antisemitism (hatred of Jews) arose all the same.
+
+            "Racial doctrine", "leader principle" and "national community" are words of the perpetrators. That is why they always appear in quotation marks here.

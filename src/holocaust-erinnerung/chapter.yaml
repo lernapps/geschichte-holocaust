@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Holocaust und Erinnerung
+  en: The Holocaust and remembrance
+summary:
+  de: Wie der Holocaust geschah und wie und warum wir heute an die Verbrechen erinnern.
+  en: How the Holocaust happened, and how and why we remember these crimes today.
+scope:
+  de: |
+    Das Kapitel erklärt zuerst, wie aus der Entrechtung der Jüdinnen und Juden der Holocaust wurde, und lässt dabei neben einem Dokument der Täter Verfolgte zu Wort kommen. Danach geht es darum, wie und warum heute an die Verbrechen des Nationalsozialismus erinnert wird. Eine Wiederholung zum Vernichtungskrieg im Osten steht am Anfang.
+  en: |
+    The chapter first explains how the loss of rights of Jews turned into the Holocaust, and alongside a document of the perpetrators it lets persecuted people speak. It then asks how and why the crimes of National Socialism are remembered today. A recap of the war of annihilation in the East comes first.
+pages: [wiederholung, holocaust, erinnerung]

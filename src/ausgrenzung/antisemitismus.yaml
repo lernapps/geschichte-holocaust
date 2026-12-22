@@ -1,0 +1,283 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Was ist Antisemitismus?
+  en: What is antisemitism?
+description:
+  de: Was Antisemitismus ist und wie der Staat ihn 1933 zu seiner Politik machte. Ein Gesetz zeigt es.
+  en: What antisemitism is and how the state made it its policy in 1933. One law shows this.
+competencies: [antisemitismus]
+scope:
+  de: |
+    Die Seite fragt, was Antisemitismus ist und warum er 1933 Staatspolitik wurde. Antisemitismus heißt: Jüdinnen und Juden werden gehasst und mit Vorurteilen belegt, weil sie es sind, egal was der Einzelne tut. Judenfeindschaft ist viel älter als der Nationalsozialismus; im 19. Jahrhundert kam eine Form hinzu, die Menschen nach angeblichen „Rassen“ sortierte, die es nicht gibt. Nach dem verlorenen Ersten Weltkrieg und in der Wirtschaftskrise suchten viele Menschen Schuldige. Die Nationalsozialisten schoben Jüdinnen und Juden die erfundene Schuld an Not und Krieg zu, gewannen damit Anhänger, glaubten oft selbst an die „Rassenlehre“ und wollten die Verfolgten nach 1933 aus dem Leben in Deutschland drängen. Viele Jüdinnen und Juden verstanden sich als Deutsche, viele Männer hatten im Ersten Weltkrieg für Deutschland gekämpft; deshalb hofften viele anfangs, die Verfolgung gehe vorüber. Als Beispiel dient Margot Bendheim, 1933 elf Jahre alt, Schülerin der Jüdischen Mittelschule in Berlin. Zeitmarken: Hitler wird 1933 Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende.
+
+    Quelle ist das „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7. April 1933 (§ 3): Beamte „nicht arischer Abstammung“ sind in den Ruhestand zu versetzen. Gemeint waren Jüdinnen und Juden; es zählten die Vorfahren, nicht Verhalten oder Leistung. Ausnahmen gab es etwa für Frontkämpfer. Die Regierung wollte Jüdinnen und Juden und politische Gegner aus dem Staatsdienst drängen und nur Menschen behalten, die sie für verlässlich hielt; der harmlose Name verbarg das. „Arier“ ist ein wissenschaftlich unsinniges Wort der Täter. Das Gesetz ist ein Überrest: damals entstanden, nicht für die Nachwelt erzählt (anders als eine Tradition).
+  en: |
+    The page asks what antisemitism is and why it became state policy in 1933. Antisemitism means that Jews are hated and met with prejudice simply for being Jews, whatever a person does. Hostility to Jews is much older than the Nazis; in the 19th century a form was added that sorted people into supposed "races", which do not exist. After the lost First World War and in the economic crisis many people looked for someone to blame. The Nazis put the invented blame for hardship and war on Jews, won supporters with it, often believed in "racial doctrine" themselves, and after 1933 wanted to force the persecuted out of life in Germany. Many Jews saw themselves as Germans and many men had fought for Germany in the First World War, so many hoped at first that the persecution would pass. The example is Margot Bendheim, eleven in 1933, a pupil at the Jewish Middle School in Berlin. Dates: Hitler becomes Chancellor in 1933, the November pogrom in 1938, the end of the war in 1945.
+
+    The source is the "Law for the Restoration of the Professional Civil Service" of 7 April 1933 (§ 3): civil servants "not of Aryan descent" are to be retired. This meant Jews; ancestors counted, not conduct or performance. There were exceptions, for instance for front-line soldiers. The government wanted to force Jews and political opponents out of state service and keep only people it considered reliable; the harmless name hid this. "Aryan" is a scientifically nonsensical word of the perpetrators. The law is a remnant: made at the time, not told for posterity (unlike a tradition).
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Zeit, um die es geht
+      en: The period we look at
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was ist Antisemitismus – und warum wurde er 1933 zur Politik des Staates?**
+
+            Margot Bendheim war 1933 elf Jahre alt. Sie ging in Berlin auf die Jüdische Mittelschule. Margot ist eine echte Person.
+
+            Ab 1933 änderte sich ihr Leben. Denn die neue Regierung bekämpfte Jüdinnen und Juden jetzt mit der Macht des Staates.
+
+            Wann geschah das, wovon wir erzählen? Das zeigt der **Zeitstrahl**. Jedes Kästchen ist ein Jahr. Du liest die Kästchen wie einen Text: von links nach rechts, dann in der nächsten Zeile. Ein blaues Kästchen mit dickem Rand und einer Raute (◆) heißt: In diesem Jahr geschah etwas Wichtiges. Was es war, steht unter den Kästchen. Anklicken musst du nichts.
+          en: |
+            **Key question: What is antisemitism, and why did it become state policy in 1933?**
+
+            Margot Bendheim was eleven years old in 1933. She went to the Jewish Middle School in Berlin. Margot was a real person.
+
+            From 1933 her life changed. This was because the new government now used the power of the state against Jews.
+
+            When did the events we tell about happen? The **timeline** shows this. Each box is one year. You read the boxes like a text: from left to right, then on the next line. A blue box with a thick border and a diamond (◆) means: something important happened in this year. What it was is written below the boxes. There is nothing to click.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: leben
+          abschnitt: { von: 1933, bis: 1945, name: { de: NS-Zeit, en: Nazi era } }
+          ereignisse:
+            - { name: { de: Hitler wird Reichskanzler, en: Hitler becomes Chancellor }, jahr: 1933 }
+            - { name: { de: Novemberpogrom, en: November pogrom }, jahr: 1938 }
+            - { name: { de: Kriegsende, en: End of the war }, jahr: 1945 }
+          texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            massstab: { de: "Maßstab: die Jahre der NS-Zeit", en: "Scale: the years of the Nazi era" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl der NS-Zeit, von 1933 bis 1945. Eingetragen sind 1933 die Ernennung Hitlers zum Reichskanzler, 1938 der Novemberpogrom und 1945 das Kriegsende."
+              en: "Timeline of the Nazi era from 1933 to 1945. Marked are Hitler's appointment as Chancellor in 1933, the November pogrom in 1938 and the end of the war in 1945."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl der NS-Zeit mit 13 Kästchen, eines für jedes Jahr von 1933 bis 1945. Eingetragen sind: 1933 Hitler wird Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende."
+          en: "Timeline of the Nazi era with 13 boxes, one for each year from 1933 to 1945. Marked: 1933 Hitler becomes Chancellor, 1938 November pogrom, 1945 end of the war."
+      - type: note
+        title:
+          de: Wörter auf dieser Seite
+          en: Words on this page
+        blocks:
+          - type: text
+            text:
+              de: |
+                - **Reichskanzler**: Der Chef der Regierung im Deutschen Reich.
+                - **Machtübernahme**: 1933 kamen die Nationalsozialisten an die Regierung und hatten bald alle Macht.
+              en: |
+                - **Chancellor**: The head of the government of the German Reich.
+                - **seizure of power**: In 1933 the Nazis came to government and soon held all power.
+  - type: section
+    id: begriff
+    title:
+      de: "Antisemitismus: Was heißt das?"
+      en: "Antisemitism: what does it mean?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Antisemitismus** ist Hass auf Jüdinnen und Juden. Dazu gehören Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind. Was ein einzelner Mensch tut, spielt dabei keine Rolle.
+
+            Judenfeindschaft gab es schon lange vor den Nationalsozialisten. Im 19. Jahrhundert entstand außerdem ein neuer Antisemitismus. Er teilte Menschen angeblich nach ihrer „Rasse“ ein. Die Nationalsozialisten übernahmen diese Idee. Das Wort „Rasse“ setzen wir in Anführungszeichen, weil es keine menschlichen „Rassen“ gibt.
+
+            **Warum machten die Nationalsozialisten den Hass zur Politik?** Nach dem verlorenen Ersten Weltkrieg und in der Wirtschaftskrise ging es vielen Menschen schlecht. Viele suchten einen Schuldigen. Die Nationalsozialisten behaupteten, Jüdinnen und Juden seien schuld an Not und Krieg. Das war erfunden. Aber die Behauptung half ihnen, Anhänger zu gewinnen. Viele von ihnen glaubten auch selbst an die „Rassenlehre“: die falsche Idee, dass es wertvollere und weniger wertvolle Menschen-„Rassen“ gibt. Als sie 1933 regierten, wollten sie Jüdinnen und Juden aus dem Leben in Deutschland verdrängen.
+
+            **Wie ging es den Verfolgten?** Viele Jüdinnen und Juden fühlten sich als Deutsche. Viele jüdische Männer hatten im Ersten Weltkrieg für Deutschland gekämpft. Sie dachten: Wer für Deutschland gekämpft hat, dem wird Deutschland nichts Schlimmes tun. Deshalb hofften viele zuerst, dass die Verfolgung bald vorbeigehen würde.
+          en: |
+            **Antisemitism** is hatred of Jews. It includes prejudice against them, simply because they are Jews. What a single person does plays no part in it.
+
+            Hostility to Jews existed long before the Nazis. In the 19th century a new antisemitism arose as well. It claimed to sort people by "race". The Nazis took up this idea. We put the word "race" in quotation marks because there are no human "races".
+
+            **Why did the Nazis make hatred into policy?** After the lost First World War and in the economic crisis, many people were badly off. Many looked for someone to blame. The Nazis claimed that Jews were to blame for hardship and war. That was invented. But the claim helped them to win supporters. Many of the Nazis also believed in "racial doctrine" themselves: the false idea that there are more and less valuable human "races". Once they were in government in 1933, they wanted to force Jews out of life in Germany.
+
+            **What was it like for the persecuted?** Many Jews felt they were Germans. Many Jewish men had fought for Germany in the First World War. They thought: Germany will not do anything terrible to people who fought for it. That is why many hoped at first that the persecution would soon pass.
+      - type: definition
+        term:
+          de: Antisemitismus
+          en: Antisemitism
+        explanation:
+          de: Hass auf Jüdinnen und Juden und Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind.
+          en: Hatred of Jews and prejudice against them, simply because they are Jews.
+  - type: section
+    id: quelle
+    title:
+      de: "Quelle: Das Berufsbeamtengesetz"
+      en: "Source: The Civil Service Law"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Kurz nach der Machtübernahme traf der Hass Menschen mit Berufen beim Staat. Am 7. April 1933 erließ die neue Regierung das „Gesetz zur Wiederherstellung des Berufsbeamtentums“.
+
+            Beamte arbeiten für den Staat, zum Beispiel als Lehrer, als Richter oder in einem Amt. Der Name des Gesetzes klang harmlos. Aber das Gesetz richtete sich gegen Jüdinnen und Juden und gegen politische Gegner. Die Regierung wollte im Staatsdienst nur Menschen haben, die sie für verlässlich hielt.
+
+            Das Gesetz hat mehrere Abschnitte, die Paragrafen (§) heißen. Das Zitat unten stammt aus Paragraf 3. Er betrifft nur die Abstammung, also die Vorfahren eines Menschen. Für politische Gegner gab es einen eigenen Abschnitt, Paragraf 4. „In den Ruhestand versetzen“ heißt: Die Beamten mussten aufhören zu arbeiten.
+          en: |
+            Soon after the seizure of power, the hatred hit people who worked for the state. On 7 April 1933 the new government issued the "Law for the Restoration of the Professional Civil Service".
+
+            Civil servants work for the state, for example as teachers, as judges or in an office. The name of the law sounded harmless. But the law was aimed at Jews and at political opponents. The government wanted only people in state service whom it considered reliable.
+
+            The law has several parts, called sections (§). The quotation below is from section 3. It concerns only descent, that is, a person's ancestors. For political opponents there was a separate part, section 4. "To retire" someone here means: the officials had to stop working.
+      - type: quote
+        text:
+          de: "Beamte, die nicht arischer Abstammung sind, sind in den Ruhestand (§§ 8 ff.) zu versetzen; …"
+          en: "Civil servants who are not of Aryan descent are to be retired (§§ 8 ff.); …"
+        origin:
+          author: { de: "Die Reichsregierung", en: "The Reich government" }
+          work:
+            {
+              de: "Gesetz zur Wiederherstellung des Berufsbeamtentums, § 3 Absatz 1, Reichsgesetzblatt 1933, Teil I, S. 175",
+              en: "Law for the Restoration of the Professional Civil Service, § 3 (1), Reich Law Gazette 1933, part I, p. 175 (English - own translation)",
+            }
+          year: 1933
+        source: https://www.servat.unibe.ch/dns/RGBl_1933_I_175_G_Berufsbeamtentum.html
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer hat dieses Gesetz wann, für wen und warum geschrieben? Das beantwortet das **Quellenkärtchen**. Es ist eine kleine Tabelle: Links steht die Frage, rechts die Antwort. Du liest sie Zeile für Zeile. ‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten."
+          en: "Who wrote this law, when, for whom and why? The **source card** answers this. It is a small table: the question is on the left, the answer on the right. You read it line by line. 'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later."
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Berufsbeamtengesetz
+          en: Source card for the Civil Service Law
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: "Ein Gesetz mit neuen Regeln für Beamte."
+              en: "A law with new rules for civil servants."
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: "Die Reichsregierung unter Reichskanzler Hitler."
+              en: "The Reich government under Chancellor Hitler."
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: "7. April 1933, wenige Wochen nach der Machtübernahme."
+              en: "7 April 1933, a few weeks after the Nazis took power."
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für die Beamten im Deutschen Reich. Als Gesetz konnte es jeder lesen."
+              en: "For civil servants across the German Reich. As a law, anyone could read it."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: "Die Regierung wollte Jüdinnen und Juden und politische Gegner aus dem Staatsdienst drängen. Das Wort „Wiederherstellung“ verbirgt das."
+              en: 'The government wanted to force Jews and political opponents out of state service. The word "Restoration" hides this.'
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remnant or tradition?**"
+            - de: "Überrest: der Gesetzestext selbst."
+              en: "Remnant: the text of the law itself."
+      - type: text
+        text:
+          de: |
+            **Was bedeutet „nicht arischer Abstammung“?** Diese Wendung stammt von den Tätern. Gemeint waren Jüdinnen und Juden. Ob jemand als „arisch“ galt, hing nicht von seinem Verhalten ab, sondern von seinen Vorfahren.
+
+            Es gab Ausnahmen, zum Beispiel für Frontkämpfer. Das waren Männer, die im Ersten Weltkrieg an der Front gekämpft hatten. Für alle anderen zählte allein die Herkunft, nicht die Leistung im Beruf.
+          en: |
+            **What does "not of Aryan descent" mean?** This phrase comes from the perpetrators. It meant Jews. Whether someone counted as "Aryan" did not depend on their conduct but on their ancestors.
+
+            There were exceptions, for example for front-line soldiers. These were men who had fought at the front in the First World War. For everyone else only origin counted, not how well they did their job.
+      - type: definition
+        term:
+          de: „Arier“
+          en: '"Aryan"'
+        explanation:
+          de: "Ein Wort der Täter. Es sollte angeblich „reinrassige“ Deutsche bezeichnen. Die Wissenschaft zeigt: Das ist Unsinn."
+          en: A word of the perpetrators. It was supposed to describe "racially pure" Germans. Science shows that this is nonsense.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: single-choice
+        id: gesetz-grund
+        text:
+          de: "Was zeigt der Gesetzestext darüber, warum Beamte gehen mussten?"
+          en: "What does the text of the law show about why officials had to leave?"
+        material:
+          - type: quote
+            text:
+              de: "Beamte, die nicht arischer Abstammung sind, sind in den Ruhestand (§§ 8 ff.) zu versetzen; …"
+              en: "Civil servants who are not of Aryan descent are to be retired (§§ 8 ff.); …"
+            origin:
+              author: { de: "Die Reichsregierung", en: "The Reich government" }
+              work:
+                {
+                  de: "Berufsbeamtengesetz, § 3 Absatz 1, 1933",
+                  en: "Civil Service Law, § 3 (1), 1933 (English - own translation)",
+                }
+              year: 1933
+            source: https://www.servat.unibe.ch/dns/RGBl_1933_I_175_G_Berufsbeamtentum.html
+            licence: gemeinfrei
+        options:
+          - text:
+              de: "Die Regierung wollte Platz für besser ausgebildete Beamte schaffen."
+              en: "The government wanted to make room for better-trained officials."
+            correct: false
+            info:
+              de: "Von Ausbildung steht nichts im Text. Er nennt als Grund die angebliche Abstammung."
+              en: "Nothing about training is in the text. The reason it names is supposed descent."
+          - text:
+              de: "Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf."
+              en: "The descent of the officials decided, not their performance at work."
+            correct: true
+            info:
+              de: "Richtig. Der Text nennt nur die Abstammung. Wer deshalb gehen musste, hatte nichts falsch gemacht."
+              en: "Correct. The text names only descent. Those who had to leave for this reason had done nothing wrong."
+          - text:
+              de: "Beamte, die Fehler bei der Arbeit gemacht hatten, sollten ihre Stelle verlieren."
+              en: "Officials who had made mistakes at work were to lose their jobs."
+            correct: false
+            info:
+              de: "Von Fehlern steht nichts im Text. Es geht um die Herkunft, nicht um die Arbeit."
+              en: "Nothing about mistakes is in the text. It is about origin, not about work."
+          - text:
+              de: "Beamte, die sich gegen die Regierung äußerten, sollten in den Ruhestand gehen."
+              en: "Officials who spoke out against the government were to retire."
+            correct: false
+            info:
+              de: "Politische Gegner traf ein anderer Paragraf des Gesetzes. Dieser Absatz betrifft die Abstammung."
+              en: "Political opponents were hit by a different section of the law. This paragraph concerns descent."
+        explanation:
+          de: "Antisemiten behandeln alle Jüdinnen und Juden als eine Gruppe. Sie bestrafen Menschen dafür, was sie angeblich sind, nicht dafür, was sie tun."
+          en: "Antisemites treat all Jews as one group. They punish people for what they supposedly are, not for what they do."
+      - type: matching
+        id: taeterwoerter
+        text:
+          de: Ordne die Wörter der Täter der Erklärung zu.
+          en: Match the words of the perpetrators to their explanation.
+        pairs:
+          - left: { de: "„nicht arischer Abstammung“", en: '"not of Aryan descent"' }
+            right: { de: "Ein Wort der Täter für Jüdinnen und Juden.", en: "A word of the perpetrators for Jews." }
+          - left:
+              { de: "„Wiederherstellung des Berufsbeamtentums“", en: '"Restoration of the Professional Civil Service"' }
+            right:
+              {
+                de: "Ein Name, der die Entlassungen harmlos klingen lässt.",
+                en: "A name that makes the dismissals sound harmless.",
+              }
+          - left: { de: "„Rasse“ als Ordnung der Menschen", en: '"race" as an order of people' }
+            right: { de: "Eine erfundene Einteilung der Menschen.", en: "An invented division of people." }
+        distractors:
+          - de: "Ein Fachwort der Verwaltung für Beamtengehälter."
+            en: "An administrative term for civil servants' salaries."
+          - de: "Eine Regel zum Schutz der Beamten vor Kündigung."
+            en: "A rule protecting civil servants from dismissal."
+        explanation:
+          de: Die Täter wählten Wörter, mit denen Verfolgung harmlos oder wissenschaftlich klang. Darum prüfen wir solche Wörter und setzen sie in Anführungszeichen.
+          en: The perpetrators chose words that made persecution sound harmless or scientific. That is why we examine such words and put them in quotation marks.

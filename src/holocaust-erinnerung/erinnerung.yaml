@@ -1,0 +1,415 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Erinnern heute
+  en: Remembering today
+description:
+  de: "Wie und warum erinnern wir an die Verbrechen des Nationalsozialismus? Stolpersteine, ein Denkmal, der 27. Januar und das Grundgesetz."
+  en: "How and why do we remember the crimes of National Socialism? Stolpersteine, a memorial, 27 January and the Basic Law."
+competencies: [erinnerung-an-den-ns]
+scope:
+  de: |
+    Die Seite fragt, wie und warum heute an die Verbrechen des Nationalsozialismus erinnert wird. Stolpersteine sind kleine Steine im Gehweg, die Gunter Demnig begann, um Namen Verfolgter an ihre Wohnorte zurückzubringen; der erste wurde 1992 in Köln verlegt, heute sind es etwa 116.000 in 31 Ländern. Beispiel ist der Stein für Margot Bendheim (Jahrgang 1921, 1944 deportiert, in Theresienstadt, überlebt) in der Skalitzer Straße 32 in Berlin; Mutter und Bruder wurden ermordet.
+
+    Ein Denkmal oder Mahnmal erinnert an etwas, eine Gedenkstätte ist der Ort des Geschehens mit Ausstellung. Das Denkmal für die ermordeten Juden Europas in Berlin, ein Feld aus 2.711 Betonstelen von Peter Eisenman, beschloss der Bundestag 1999, eröffnet wurde es 2005. Bei Denkmälern fragt man: Woran und für wen, wer erinnert, was bleibt unsichtbar? Der Stolperstein gilt einem Menschen an seinem Wohnort, das Denkmal allen an einem zentralen Ort. Zum Vergleich dient ein Foto von 1967 des 1961 von der DDR errichteten Mahnmals in Sachsenhausen, einem Obelisken mit roten Dreiecken und Figurengruppe; im Konzentrationslager dort wurde auch August Dickmann ermordet.
+
+    Der 27. Januar, Tag der Befreiung von Auschwitz, ist seit 1996 durch Bundespräsident Roman Herzog Gedenktag, damit auch Jüngere lernen; die Vereinten Nationen beschlossen 2005 einen internationalen Gedenktag. Das Grundgesetz sollte nach der Entrechtung (etwa durch die Nürnberger Gesetze von 1935) die Würde jedes Menschen schützen: Art. 1 erklärt sie für unantastbar und verpflichtet alle staatliche Gewalt, Art. 3 sichert Gleichheit vor dem Gesetz und verbietet Benachteiligung unter anderem wegen Abstammung, Herkunft, „Rasse“ oder Glauben, seit 1994 auch wegen einer Behinderung. „Rasse“ steht dort, ohne dass es Menschenrassen gäbe.
+
+    Margot Friedländer kam 2010 nach Berlin zurück, sprach als Zeitzeugin in Schulen, wollte für die sprechen, die es nicht mehr können, und vor Ausgrenzung warnen; sie starb 2025 mit 103 Jahren. In einem Interview von 2022 sagte sie, es gebe nur menschliches Blut und man müsse die Menschen respektieren. Das Interview ist eine Tradition (Bericht für später), anders als ein Überrest, der ohne diese Absicht entstand.
+
+    Beim Urteil nennt man einen Grund und belegt ihn, etwa: Erinnern schützt Rechte heute, weil Art. 1 und 3 auf die Entrechtung antworten. Zahlen allein, nur die Überlebenden oder nur das Ehren der Toten greifen zu kurz.
+
+    Die offene Aufgabe greift die Seite „Der Holocaust“ auf, Berlin Anfang 1943: Die Nationalsozialisten herrschten unkontrolliert und deportierten Jüdinnen und Juden; wer Verfolgte versteckte, riskierte harte Strafen. Viele schauten zu aus Angst, Gleichgültigkeit, durch Propaganda genährter Judenfeindschaft oder eigenem Vorteil wie einer freien Wohnung, was nichts entschuldigt. Wenige halfen aus Mitgefühl, Freundschaft oder Überzeugung. Von außen hätten weniger Gefahr für Helfende, keine ständige Hetze und Gesetze und Gerichte, die alle schützen, das Zuschauen erschwert.
+  en: |
+    The page asks how and why the crimes of National Socialism are remembered today. Stolpersteine are small stones in the pavement, begun by Gunter Demnig to bring the names of the persecuted back to where they lived; the first was laid in Cologne in 1992, and there are now about 116,000 in 31 countries. The example is the stone for Margot Bendheim (born 1921, deported 1944, in Theresienstadt, survived) at Skalitzer Straße 32 in Berlin; her mother and brother were murdered.
+
+    A memorial reminds people of something, a memorial site is the place where it happened, with an exhibition. The Memorial to the Murdered Jews of Europe in Berlin, a field of 2,711 concrete stelae by Peter Eisenman, was decided by the Bundestag in 1999 and opened in 2005. Of a memorial one asks: what and for whom, who remembers, what stays unseen? A Stolperstein is for one person where they lived, the memorial for all at a central place. For comparison there is a 1967 photo of the memorial at Sachsenhausen, built by the GDR in 1961, an obelisk with red triangles and a group of figures; August Dickmann was also murdered in the concentration camp there.
+
+    27 January, when Auschwitz was liberated, has been a day of remembrance since Federal President Roman Herzog declared it in 1996, so that younger people learn too; the United Nations decided on an international day in 2005. After the loss of rights (for instance by the Nuremberg Laws of 1935), the Basic Law was to protect every person's dignity: Art. 1 declares it inviolable and binds all state authority, Art. 3 secures equality before the law and forbids disadvantage because of, among other things, parentage, origin, "race" or faith, and since 1994 disability. The word "race" stands there although there are no human races.
+
+    Margot Friedländer returned to Berlin in 2010, spoke in schools as a witness, wanted to speak for those who no longer can and to warn against shutting people out; she died in 2025 aged 103. In a 2022 interview she said there is only human blood and people must be respected. The interview is a tradition (an account for later), unlike a remnant, made without that intention.
+
+    A judgement names a reason and supports it, for example: remembering protects rights today because Art. 1 and 3 answer the loss of rights. Numbers alone, survivors alone or only honouring the dead fall short.
+
+    The open task takes up the page "The Holocaust", Berlin in early 1943: the Nazis ruled without control and were deporting Jews; anyone who hid the persecuted risked harsh punishment. Many looked on out of fear, indifference, hatred of Jews fed by propaganda, or gain such as an empty flat, which excuses nothing. A few helped out of compassion, friendship or conviction. From outside, less danger for helpers, no constant hate campaign, and laws and courts protecting everyone would have made looking on harder.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Stein im Gehweg
+      en: A stone in the pavement
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie und warum erinnern wir heute an die Verbrechen des Nationalsozialismus?**
+
+            **Der Stein für Margot.** In Berlin-Kreuzberg liegt vor dem Haus Skalitzer Straße 32 ein kleiner Stein im Gehweg. Darauf steht: „Hier wohnte Margot Bendheim / Jg. 1921 / deportiert 1944 / Theresienstadt / überlebt“. „Jg.“ bedeutet Jahrgang, also das Geburtsjahr. „Deportiert“ kommt von Deportation: Der Staat bringt Menschen mit Gewalt an einen anderen Ort. Theresienstadt war ein Ghetto bei Prag, ein abgesperrter Ort für Jüdinnen und Juden. Daneben erinnern Steine an Margots Mutter und Bruder.
+
+            **Die Stolpersteine.** Solche Steine heißen **Stolpersteine**. Der Künstler Gunter Demnig begann damit. Er wollte die Namen der Verfolgten an die Orte zurückbringen, an denen sie gelebt hatten. Der erste Stein wurde am 16. Dezember 1992 vor dem Kölner Rathaus verlegt. Heute gibt es nach stolpersteine.eu (Abfrage im Dezember 2026) etwa 116.000 Steine in 31 Ländern.
+
+            **Margots Geschichte.** Margot Bendheim (echt) wurde 1921 in Berlin geboren. Du kennst sie von den Seiten davor: Sie ging in Berlin zur Schule. Die Nationalsozialisten ermordeten ihre Mutter und ihren Bruder. Margot überlebte.
+          en: |
+            **Key question: How and why do we remember the crimes of National Socialism today?**
+
+            **The stone for Margot.** In Berlin-Kreuzberg a small stone lies in the pavement in front of the house at Skalitzer Straße 32. It reads: "Here lived Margot Bendheim / born 1921 / deported 1944 / Theresienstadt / survived". "Deported" comes from deportation: the state takes people to another place by force. Theresienstadt was a ghetto near Prague, a closed-off place for Jews. Next to it, stones remember Margot's mother and brother.
+
+            **The Stolpersteine.** Stones like this are called **Stolpersteine** ("stumbling stones"). The artist Gunter Demnig began them. He wanted to bring the names of the persecuted back to the places where they had lived. The first stone was laid on 16 December 1992 in front of Cologne town hall. Today, according to stolpersteine.eu (checked in December 2026), there are about 116,000 stones in 31 countries.
+
+            **Margot's story.** Margot Bendheim (real) was born in Berlin in 1921. You know her from the earlier pages: she went to school in Berlin. The Nazis murdered her mother and her brother. Margot survived.
+      - type: text
+        text:
+          de: "Ein Foto des Steins findest du auf [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stolperstein_Skalitzer_Str_32_(Kreuzb)_Margot_Bendheim.jpg). Quellen: Stolpersteine, Wikipedia, [de.wikipedia.org](https://de.wikipedia.org/wiki/Stolpersteine); Zahlen: [stolpersteine.eu](https://www.stolpersteine.eu/en/information/facts-and-figures); Inschrift: Wikidata Q44199714, [wikidata.org](https://www.wikidata.org/wiki/Q44199714)."
+          en: "You can find a photo of the stone on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stolperstein_Skalitzer_Str_32_(Kreuzb)_Margot_Bendheim.jpg). Sources: Stolpersteine, Wikipedia, [de.wikipedia.org](https://de.wikipedia.org/wiki/Stolpersteine); numbers: [stolpersteine.eu](https://www.stolpersteine.eu/en/information/facts-and-figures); inscription: Wikidata Q44199714, [wikidata.org](https://www.wikidata.org/wiki/Q44199714)."
+  - type: section
+    id: denkmal
+    title:
+      de: Ein Denkmal untersuchen
+      en: Examining a memorial
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Denkmal und Gedenkstätte.** Ein Denkmal (auch: Mahnmal) erinnert an etwas. Eine Gedenkstätte ist der Ort, an dem es geschah, mit Ausstellung.
+
+            **Das Denkmal in Berlin.** Auch die Bundesrepublik wollte die ermordeten Menschen ehren und die Erinnerung an sie wachhalten. Deshalb beschloss der Bundestag (das Parlament der Bundesrepublik) 1999 das **Denkmal für die ermordeten Juden Europas**. Der Architekt Peter Eisenman hat es entworfen. Am 10. Mai 2005 wurde es eröffnet. Es ist ein Feld aus 2.711 Stelen, das sind aufrechte Blöcke aus Beton. Fotos zeigt die [Stiftung Denkmal für die ermordeten Juden Europas](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); wir zeigen hier keins. Quelle: Stiftung Denkmal für die ermordeten Juden Europas, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
+
+            **Fragen an ein Denkmal.** Woran erinnert es? Für wen wurde es gebaut? Wer erinnert, und was bleibt dabei unsichtbar?
+
+            **Zwei Arten zu erinnern.** Ein Stolperstein nennt einen Namen und ein Schicksal an dem Ort, wo ein Mensch lebte. Das Denkmal erinnert dagegen an einem zentralen Ort an alle ermordeten Jüdinnen und Juden Europas.
+          en: |
+            **Memorial and memorial site.** A memorial (German also: Mahnmal) reminds people of something. A memorial site is the place where it happened, with an exhibition.
+
+            **The memorial in Berlin.** The Federal Republic also wanted to honour the murdered people and keep their memory alive. So the Bundestag (the parliament of the Federal Republic) decided in 1999 on the **Memorial to the Murdered Jews of Europe**. The architect Peter Eisenman designed it. It opened on 10 May 2005. It is a field of 2,711 stelae, which are upright blocks of concrete. Photos are shown by the [Foundation Memorial to the Murdered Jews of Europe](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); we show none here. Source: Foundation Memorial to the Murdered Jews of Europe, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
+
+            **Questions for a memorial.** What does it remember? For whom was it built? Who remembers, and what stays unseen?
+
+            **Two ways of remembering.** A Stolperstein gives a name and a fate at the place where a person lived. The memorial, by contrast, remembers all the murdered Jews of Europe at one central place.
+      - type: figure
+        image: images/sachsenhausen-mahnmal-1967.jpg
+        alt:
+          de: "Hoher, schmaler Obelisk aus Stein (eine spitz zulaufende Säule) mit Reihen roter Dreiecke auf einer Wiese. Davor steht ein kahler Baum, am Fuß eine Figurengruppe."
+          en: "A tall, narrow stone obelisk (a pillar that tapers to a point) with rows of red triangles, on a meadow. A bare tree stands in front, a group of figures at its foot."
+        caption:
+          de: "Wie erinnerte die DDR, der Staat im Osten Deutschlands? Das Bild zeigt das Mahnmal der Gedenkstätte Sachsenhausen in Oranienburg, Aufnahme von 1967. Die DDR errichtete es 1961. Im Konzentrationslager (Lager, in dem die Nationalsozialisten Menschen ohne Urteil einsperrten) Sachsenhausen wurde auch August Dickmann ermordet. Vergleiche das Mahnmal mit dem Berliner Denkmal: Welche Form hat es? Woran erinnert es? Wer hat es gebaut?"
+          en: "How did the GDR, the state in the east of Germany, remember? The picture shows the memorial at the Sachsenhausen memorial site in Oranienburg, photographed in 1967. The GDR built it in 1961. August Dickmann was also murdered in the Sachsenhausen concentration camp (a camp where the Nazis locked people up without a trial). Compare it with the Berlin memorial: What shape does it have? What does it remember? Who built it?"
+        source: https://rs.cms.hu-berlin.de/ikb_mediathek/pages/view.php?ref=9287
+        author:
+          de: "Fotograf unbekannt (Medienbibliothek des Instituts für Kunst- und Bildgeschichte, HU Berlin, Inv.-Nr. 104.14); Mahnmal von Ludwig Deiters, Horst Kutzat, Reinhold Lingner und Kurt Tausendschön"
+          en: "Photographer unknown (media library of the Institute for Art and Visual History, HU Berlin, no. 104.14); memorial by Ludwig Deiters, Horst Kutzat, Reinhold Lingner and Kurt Tausendschön"
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: tage
+    title:
+      de: Gedenktag und Grundgesetz
+      en: Day of remembrance and the Basic Law
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Der Gedenktag.** Am 27. Januar 1945 wurde Auschwitz befreit. Der Bundespräsident Roman Herzog erklärte diesen Tag 1996 zum Gedenktag für die Opfer des Nationalsozialismus. Er wollte, dass die Erinnerung nicht endet und auch Jüngere aus ihr lernen. Die Vereinten Nationen (der Zusammenschluss fast aller Staaten) beschlossen am 1. November 2005 einen internationalen Gedenktag. Ein solches Verbrechen soll sich nirgends wiederholen.
+
+            **Das Grundgesetz.** Das Grundgesetz ist die Verfassung der Bundesrepublik, also ihr oberstes Gesetz. Die Nationalsozialisten hatten Menschen ihre Rechte genommen. Die Nürnberger Gesetze von 1935 trafen Jüdinnen und Juden wegen ihrer Herkunft. Wer 1948 und 1949 das Grundgesetz schrieb, wollte das für die Zukunft verhindern. Der Staat sollte die Würde jedes Menschen schützen. Welche Rechte das sichern, zeigen diese Sätze:
+          en: |
+            **The day of remembrance.** Auschwitz was liberated on 27 January 1945. In 1996 Federal President Roman Herzog declared this day a day of remembrance for the victims of National Socialism. He wanted the memory not to end and younger people to learn from it too. The United Nations (the organisation of almost all states) decided on an international day of remembrance on 1 November 2005. Such a crime is not to be repeated anywhere.
+
+            **The Basic Law.** The Basic Law is the constitution of the Federal Republic, its highest law. The Nazis had taken away people's rights. The Nuremberg Laws of 1935 hit Jews because of their origin. Those who wrote the Basic Law in 1948 and 1949 wanted to prevent this in future. The state was to protect the dignity of every person. These sentences show which rights secure that:
+      - type: quote
+        text:
+          de: |
+            Art. 1 Abs. 1: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+
+            Art. 3 Abs. 1: Alle Menschen sind vor dem Gesetz gleich.
+
+            Art. 3 Abs. 3: Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Rasse, seiner Sprache, seiner Heimat und Herkunft, seines Glaubens, seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden. Niemand darf wegen seiner Behinderung benachteiligt werden.
+          en: |
+            Art. 1 (1): Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority.
+
+            Art. 3 (1): All persons shall be equal before the law.
+
+            Art. 3 (3): No person shall be favoured or disfavoured because of sex, parentage, race, language, homeland and origin, faith, or religious or political opinions. No person shall be disfavoured because of disability.
+        origin:
+          author: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
+          work:
+            {
+              de: "Grundgesetz für die Bundesrepublik Deutschland, Art. 1 und 3 (englisch eigene Übersetzung)",
+              en: "Basic Law for the Federal Republic of Germany, Art. 1 and 3 (English - own translation)",
+            }
+          year: 1949
+        source: https://www.gesetze-im-internet.de/gg/art_1.html
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: Den Satz zur Behinderung fügten Bundestag und Bundesrat (die Vertretung der Bundesländer) erst 1994 hinzu.
+          en: The sentence on disability was only added in 1994, by the Bundestag and the Bundesrat (which represents the federal states).
+      - type: text
+        text:
+          de: Das Wort „Rasse“ steht noch im Grundgesetz. Das heißt nicht, dass es Menschenrassen gibt. Der Satz soll verbieten, Menschen wegen solcher Vorstellungen zu benachteiligen.
+          en: The word "race" is still in the Basic Law. That does not mean that human races exist. The sentence is meant to forbid disadvantaging people because of such ideas.
+  - type: section
+    id: zeitzeugin
+    title:
+      de: Eine Zeitzeugin spricht
+      en: A witness speaks
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Margot kommt zurück.** Margot Friedländer kam 2010 nach Berlin zurück. In Schulen sprach sie als Zeitzeugin, also als Mensch, der die Zeit selbst erlebt hat. Sie wollte für die sprechen, die nicht mehr sprechen können, und junge Menschen davor warnen, andere auszugrenzen. Sie starb am 9. Mai 2025 im Alter von 103 Jahren. Was wollte sie den Menschen mitgeben? Darauf antwortet ein Satz aus einem Interview von 2022. Er steht hier unverändert.
+          en: |
+            **Margot returns.** Margot Friedländer returned to Berlin in 2010. She spoke in schools as a witness, a person who had lived through that time herself. She wanted to speak for those who can no longer speak, and to warn young people against shutting others out. She died on 9 May 2025 at the age of 103. What did she want to give people? A sentence from an interview in 2022 answers this. It stands here unchanged.
+      - type: quote
+        text:
+          de: "Es gibt kein christliches Blut, kein jüdisches Blut, kein muslimisches Blut – es gibt nur menschliches Blut, und wir müssen die Menschen respektieren."
+          en: "Es gibt kein christliches Blut, kein jüdisches Blut, kein muslimisches Blut – es gibt nur menschliches Blut, und wir müssen die Menschen respektieren."
+        origin:
+          author:
+            {
+              de: "Margot Friedländer, im Interview mit Barbara Witting und Sharon Adler",
+              en: "Margot Friedländer, in an interview with Barbara Witting and Sharon Adler",
+            }
+          work:
+            {
+              de: "Deutschland Archiv der Bundeszentrale für politische Bildung, 1. April 2022",
+              en: "Deutschland Archiv of the Federal Agency for Civic Education, 1 April 2022 (original German)",
+            }
+          year: 2022
+        source: https://www.bpb.de/themen/deutschlandarchiv/506886/margot-friedlaender-ich-spreche-fuer-die-die-nicht-mehr-sprechen-koennen/
+        licence: CC-BY-NC-ND-3.0-DE
+      - type: text
+        text:
+          de: "In English (eigene Übersetzung, nicht Teil des Zitats): „There is no Christian blood, no Jewish blood, no Muslim blood – there is only human blood, and we must respect people.“"
+          en: 'In English (our own translation, not part of the quotation): "There is no Christian blood, no Jewish blood, no Muslim blood – there is only human blood, and we must respect people."'
+      - type: text
+        text:
+          de: |
+            Wann und für wen sprach Margot diesen Satz? Darauf antwortet das Quellenkärtchen.
+
+            ‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
+          en: |
+            When and for whom did Margot say this sentence? The source card answers these questions.
+
+            'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
+      - type: table
+        caption:
+          de: "Quellenkärtchen zum Interview"
+          en: "Source card for the interview"
+        rowHeaders: true
+        rows:
+          - - de: "**Was?**"
+              en: "**What?**"
+            - de: "Ein Interview, gedruckt und online veröffentlicht."
+              en: "An interview, printed and published online."
+          - - de: "**Wer?**"
+              en: "**Who?**"
+            - de: "Margot Friedländer, befragt von Barbara Witting und Sharon Adler."
+              en: "Margot Friedländer, interviewed by Barbara Witting and Sharon Adler."
+          - - de: "**Wann?**"
+              en: "**When?**"
+            - de: "1. April 2022, Margot war 100 Jahre alt."
+              en: "1 April 2022, Margot was 100 years old."
+          - - de: "**Für wen?**"
+              en: "**For whom?**"
+            - de: "Für die Leserinnen und Leser des Deutschland Archivs der Bundeszentrale für politische Bildung."
+              en: "For the readers of the Deutschland Archiv of the Federal Agency for Civic Education."
+          - - de: "**Warum?**"
+              en: "**Why?**"
+            - de: "Zeitzeuginnen sprechen, damit die Erinnerung weitergegeben wird."
+              en: "Witnesses speak so that the memory is passed on."
+          - - de: "**Überrest oder Tradition?**"
+              en: "**Remnant or tradition?**"
+            - de: "Tradition: eine Erinnerung, die Jahrzehnte später erzählt wird."
+              en: "Tradition: a memory told decades later."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Exercises
+    blocks:
+      - type: matching
+        id: gedenkformen
+        text:
+          de: Was kann jede Form der Erinnerung leisten? Ordne zu.
+          en: What can each form of remembrance do? Match them.
+        pairs:
+          - left: { de: "Stolperstein", en: "Stolperstein" }
+            right:
+              {
+                de: "Ein Name und ein Schicksal mitten im Alltag eines Straßenzugs.",
+                en: "A name and a fate in the middle of the everyday life of a street.",
+              }
+          - left: { de: "Denkmal in Berlin", en: "Memorial in Berlin" }
+            right:
+              {
+                de: "Ein großer, stiller Ort in der Hauptstadt für die Opfer eines Massenmords.",
+                en: "A large, quiet place in the capital for the victims of a mass murder.",
+              }
+          - left: { de: "Gedenktag am 27. Januar", en: "Day of remembrance on 27 January" }
+            right:
+              {
+                de: "Ein fester Tag im Jahr, an dem Schulen und Politik innehalten.",
+                en: "A fixed day each year on which schools and politicians pause.",
+              }
+        distractors:
+          - de: "Ein Museum, das jede einzelne Person mit einem Foto zeigt."
+            en: "A museum that shows every single person with a photo."
+          - de: "Ein Gesetz, das die Namen aller Opfer für immer festlegt."
+            en: "A law that fixes the names of all victims for ever."
+        explanation:
+          de: "Jede Form erinnert anders: an einen Menschen, an viele zusammen oder an einem bestimmten Tag. Keine ersetzt die anderen."
+          en: "Each form remembers differently: one person, many together, or on a particular day. None replaces the others."
+      - type: multiple-choice
+        id: grundgesetz
+        text:
+          de: "Welche Aussagen über die Artikel 1 und 3 des Grundgesetzes sind richtig?"
+          en: "Which statements about Articles 1 and 3 of the Basic Law are correct?"
+        material:
+          - type: quote
+            text:
+              de: "Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Rasse, seiner Sprache, seiner Heimat und Herkunft, seines Glaubens, seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden."
+              en: "No person shall be favoured or disfavoured because of sex, parentage, race, language, homeland and origin, faith, or religious or political opinions."
+            origin:
+              author: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
+              work: { de: "Grundgesetz, Art. 3 Abs. 3", en: "Basic Law, Art. 3 (3) (English - own translation)" }
+              year: 1949
+            source: https://www.gesetze-im-internet.de/gg/art_3.html
+            licence: gemeinfrei
+        options:
+          - text:
+              de: "Sie verbieten Benachteiligung wegen der Herkunft, wie sie die Nürnberger Gesetze enthielten."
+              en: "They forbid disadvantage because of origin, as the Nuremberg Laws contained."
+            correct: true
+            info:
+              de: "Richtig. Der Text nennt die „Abstammung“ ausdrücklich. Niemand darf deswegen benachteiligt werden."
+              en: 'Correct. The text names "parentage" expressly. Nobody may be disfavoured because of it.'
+          - text:
+              de: "Sie verbieten Benachteiligung wegen der Religion, aber nicht wegen der Herkunft."
+              en: "They forbid disadvantage because of religion, but not because of origin."
+            correct: false
+            info:
+              de: "Der Text nennt beides: den Glauben und auch die Abstammung und die Herkunft."
+              en: "The text names both: faith, and also parentage and origin."
+          - text:
+              de: "Sie schützen nur vor Benachteiligung durch Privatleute, nicht durch den Staat."
+              en: "They only protect against disadvantage by private people, not by the state."
+            correct: false
+            info:
+              de: "Die Grundrechte binden gerade den Staat. Nach Art. 1 muss alle staatliche Gewalt die Würde achten und schützen."
+              en: "Basic rights bind the state in particular. Under Art. 1 all state authority must respect and protect human dignity."
+          - text:
+              de: "Sie gelten für alle Menschen, nicht nur für Deutsche."
+              en: "They apply to all people, not only to Germans."
+            correct: true
+            info:
+              de: "Richtig. Art. 3 Abs. 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“"
+              en: 'Correct. Art. 3 (1) says: "All persons shall be equal before the law."'
+        explanation:
+          de: "Die Nationalsozialisten nahmen Menschen ihre Rechte. Das Grundgesetz schützt deshalb die Würde und Gleichheit jedes Menschen."
+          en: "The Nazis took away people's rights. That is why the Basic Law protects the dignity and equality of every person."
+  - type: section
+    id: urteil
+    title:
+      de: "Urteil: Warum erinnern wir?"
+      en: "Judgement: Why do we remember?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie und warum erinnern wir heute an die Verbrechen des Nationalsozialismus?**
+
+            Du weißt jetzt, wie wir erinnern. Nun geht es um das Warum. Welche Begründung überzeugt, und welcher Beleg stützt sie?
+
+            Vielleicht liegt auch in deiner Stadt ein Stolperstein. Namen und Daten findest du bei der Stadt oder auf den Seiten der Stolpersteine.
+          en: |
+            **Key question: How and why do we remember the crimes of National Socialism today?**
+
+            You now know how we remember. Now the question is why. Which reason convinces, and what evidence supports it?
+
+            Perhaps there is a Stolperstein in your town too. You can find names and dates at your town hall or on the Stolpersteine websites.
+      - type: single-choice
+        id: urteil-erinnern
+        text:
+          de: "Welche Begründung für das Erinnern stützt sich am besten auf diese Seite?"
+          en: "Which reason for remembering relies best on this page?"
+        options:
+          - text:
+              de: "Erinnern schützt unsere Rechte heute: Artikel 1 und 3 sind die Lehre aus der Entrechtung."
+              en: "Remembering protects our rights today: Articles 1 and 3 are the lesson of the loss of rights."
+            correct: true
+            info:
+              de: "Richtig. Das Grundgesetz antwortet auf die Entrechtung. Damit hat die Begründung einen Beleg."
+              en: "Correct. The Basic Law answers the loss of rights. So this reason has evidence."
+          - text:
+              de: "Erinnern ist vor allem wichtig, damit wir die genauen Zahlen und Daten kennen."
+              en: "Remembering matters mainly so that we know the exact numbers and dates."
+            correct: false
+            info:
+              de: "Zahlen und Daten gehören dazu. Die Seite zeigt aber mehr: Steine und Denkmal ehren Menschen, und das Grundgesetz schützt Rechte."
+              en: "Numbers and dates are part of it. But the page shows more: stones and memorial honour people, and the Basic Law protects rights."
+          - text:
+              de: "Erinnern ist allein Aufgabe der Überlebenden, die selbst davon erzählen."
+              en: "Remembering is the task of survivors alone, who tell about it themselves."
+            correct: false
+            info:
+              de: "Auch Städte, Schulen und der Staat erinnern. Viele Verfolgte konnten nie erzählen, weil sie ermordet wurden."
+              en: "Towns, schools and the state remember too. Many of the persecuted could never tell their story because they were murdered."
+          - text:
+              de: "Erinnern ehrt allein die Toten von damals; mit unseren Rechten von heute hat es aber nichts zu tun."
+              en: "Remembering honours only the dead of that time, but it has nothing to do with our rights today."
+            correct: false
+            info:
+              de: "Erinnern ehrt die Toten. Die Seite zeigt aber auch die Verbindung zu heute: Artikel 1 und 3 antworten auf die Entrechtung."
+              en: "Remembering does honour the dead. But the page also shows the link to today: Articles 1 and 3 answer the loss of rights."
+        explanation:
+          de: "Ein Urteil nennt einen Grund und stützt ihn mit Belegen. Erinnern verbindet das Wissen über die Vergangenheit mit unseren Rechten heute."
+          en: "A judgement names a reason and supports it with evidence. Remembering links knowledge of the past with our rights today."
+      - type: open-task
+        id: zuschauen-helfen
+        task:
+          de: |
+            Zurück zur Seite „Der Holocaust“: Dort hast du von Margots Familie gelesen.
+
+            Berlin, Anfang 1943: Die Täter deportieren Jüdinnen und Juden. Denke an die Menschen, die nicht verfolgt wurden.
+
+            1. Beschreibe in eigenen Worten, wie die Lage war und was diese Menschen dazu brachte, zuzuschauen oder zu helfen.
+            2. Was hätte sich von außen ändern müssen, damit mehr Menschen geholfen statt zugeschaut hätten?
+          en: |
+            Back to the page "The Holocaust": there you read about Margot's family.
+
+            Berlin, early 1943: the perpetrators are deporting Jews. Think of the people who were not persecuted.
+
+            1. Describe in your own words what the situation was and what led these people to look on or to help.
+            2. What would have had to change from outside so that more people helped instead of looking on?
+        points:
+          - text:
+              de: Du beschreibst die Lage der Verfolgten und die Gefahr für die Helfenden.
+              en: You describe the situation of the persecuted and the danger for those who helped.
+            source: /holocaust-erinnerung/holocaust/#zeugnisse
+          - text:
+              de: Du nennst Gründe für das Zuschauen und Gründe für das Helfen.
+              en: You give reasons for looking on and reasons for helping.
+            source: /holocaust-erinnerung/holocaust/#zeugnisse
+          - text:
+              de: Du nennst eine Änderung von außen und erklärst, welchen Grund für das Zuschauen sie schwächt.
+              en: You name a change from outside and explain which reason for looking on it weakens.
+            source: /holocaust-erinnerung/holocaust/#zeugnisse
+          - text:
+              de: Du schreibst in ganzen Sätzen und begründest mit „weil“ oder „deshalb“.
+              en: You write in full sentences and give reasons with "because" or "so".
+            kind: form
+        solution:
+          de: |
+            **Die Lage.** Die Nationalsozialisten herrschten ohne Kontrolle. Sie deportierten Jüdinnen und Juden, und wer Verfolgte versteckte, riskierte harte Strafen.
+
+            **Zuschauen.** Viele schauten weg, weil sie Angst hatten oder weil ihnen die Verfolgten gleichgültig waren. Manche teilten die Judenfeindschaft, die die Propaganda verbreitete. Manche hatten einen Vorteil, zum Beispiel eine frei gewordene Wohnung. Diese Gründe erklären das Zuschauen, sie entschuldigen es nicht.
+
+            **Helfen.** Wenige halfen trotz der Gefahr, aus Mitgefühl, aus Freundschaft oder aus Überzeugung.
+
+            **Von außen.** Mehr Menschen hätten vielleicht geholfen, wenn das Helfen weniger gefährlich gewesen wäre. Auch ohne die ständige Hetze hätten wohl weniger Menschen die Judenfeindschaft geteilt. Und wenn Gesetze und Gerichte die Rechte aller geschützt hätten, hätte niemand die Verfolgten straflos berauben und verschleppen können.
+          en: |
+            **The situation.** The Nazis ruled without any control. They deported Jews, and anyone who hid persecuted people risked harsh punishment.
+
+            **Looking on.** Many looked away because they were afraid or because they did not care about the persecuted. Some shared the hatred of Jews that propaganda spread. Some gained from it, for example a flat that had become empty. These reasons explain looking on; they do not excuse it.
+
+            **Helping.** A few helped in spite of the danger, out of compassion, friendship or conviction.
+
+            **From outside.** More people might have helped if helping had been less dangerous. Without the constant hate campaign, fewer people would probably have shared the hatred of Jews. And if laws and courts had protected everyone's rights, nobody could have robbed and carried off the persecuted without punishment.
