@@ -3,14 +3,14 @@ title:
   de: Weitere verfolgte Gruppen
   en: Other persecuted groups
 description:
-  de: Drei Lebenswege von Menschen, die als Sinti, als Kind in der NS-Psychiatrie oder als Zeuge Jehovas verfolgt wurden, und ein Urteil zum Kapitel.
-  en: Three life stories of people persecuted as Sinti, as a child in Nazi psychiatry or as a Jehovah's Witness, and a judgement for the chapter.
+  de: "Drei Lebenswege: ein Kind in der NS-Psychiatrie, eine Sintezza und ein Zeuge Jehovas. Am Ende urteilst du über das Kapitel."
+  en: "Three life stories: a child in Nazi psychiatry, a Sinti woman and a Jehovah's Witness. At the end you form a judgement on the chapter."
 competencies: [weitere-verfolgte]
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Nicht nur Juden wurden verfolgt
+      de: Nicht nur Jüdinnen und Juden wurden verfolgt
       en: Not only Jews were persecuted
     blocks:
       - type: text
@@ -18,11 +18,15 @@ blocks:
           de: |
             **Leitfrage: Wie wurde aus Ausgrenzung Verfolgung, und wen traf sie?**
 
-            Die Nationalsozialisten verfolgten viele Gruppen. Sie ordneten Menschen in Gruppen und sagten, manche seien „minderwertig“. Das Wort ist ein Wort der Täter. Es ist falsch. Hier lernst du drei Menschen kennen, die in drei verschiedenen Gruppen verfolgt wurden. Alle drei sind echte Menschen. Wir erzählen nur, was Quellen belegen.
+            Die Nationalsozialisten verfolgten nicht nur Jüdinnen und Juden. Sie wollten eine „Volksgemeinschaft“, in die nur passte, wer nach ihrer Meinung „gesund“, „arisch“ und gehorsam war. Alle anderen grenzten sie aus. Manche nannten sie „minderwertig“, also weniger wert. Das ist ein Wort der Täter, und es ist falsch.
+
+            Hier lernst du drei Menschen aus drei verfolgten Gruppen kennen. Alle drei sind echte Menschen. Wir erzählen nur, was Quellen belegen.
           en: |
             **Key question: How did exclusion become persecution, and whom did it hit?**
 
-            The Nazis persecuted many groups. They sorted people into groups and said some were "inferior". That word belongs to the perpetrators. It is false. Here you meet three people who were persecuted in three different groups. All three are real people. We tell only what sources document.
+            The Nazis did not only persecute Jews. They wanted a "national community" that only took in those they considered "healthy", "Aryan" and obedient. They excluded everyone else. Some they called "inferior", that is, worth less. That word belongs to the perpetrators, and it is false.
+
+            Here you meet three people from three persecuted groups. All three are real people. We tell only what sources document.
       - type: note
         title:
           de: Wörter auf dieser Seite
@@ -34,12 +38,16 @@ blocks:
                 - **Sinti, Roma, Jenische**: Gruppen von Menschen, die seit Jahrhunderten in Europa leben.
                 - **Zeugen Jehovas**: Eine christliche Glaubensgemeinschaft.
                 - **Konzentrationslager**: Ein Lager, in dem der Staat Menschen ohne Urteil einsperrte.
-                - **Heil- und Pflegeanstalt**: Eine Einrichtung für kranke Menschen und Menschen mit seelischen Leiden.
+                - **Heil- und Pflegeanstalt**: Ein Heim für kranke Menschen und Menschen mit seelischen Leiden.
+                - **Kriegsdienst**: Der Dienst als Soldat im Krieg.
+                - **SS**: Eine besonders brutale Organisation der Nationalsozialisten. Sie führte die Konzentrationslager.
               en: |
                 - **Sinti, Roma, Jenisch**: Groups of people who have lived in Europe for centuries.
                 - **Jehovah's Witnesses**: A Christian faith community.
                 - **concentration camp**: A camp in which the state locked up people without a verdict.
-                - **psychiatric institution**: An institution for sick people and people with mental illness.
+                - **psychiatric institution**: A home for sick people and people with mental illness.
+                - **military service**: Serving as a soldier.
+                - **SS**: A particularly brutal organisation of the Nazis. It ran the concentration camps.
   - type: section
     id: ernst
     title:
@@ -49,17 +57,21 @@ blocks:
       - type: text
         text:
           de: |
-            **Ernst Lossa** wurde am 1. November 1929 in Augsburg geboren. Er gehörte zur Minderheit der Jenischen. Seine Mutter starb 1933, sein Vater kam 1939 im Konzentrationslager um. Ernst wuchs in Kinderheimen auf. 1942 kam er in die Heil- und Pflegeanstalt Kaufbeuren, im Mai 1943 nach Irsee. Dort wurde er am 9. August 1944 ermordet. Er war 14 Jahre alt.
+            **Ein Junge aus Augsburg.** **Ernst Lossa** wurde am 1. November 1929 in Augsburg geboren. Er gehörte zur Minderheit der Jenischen. Seine Mutter starb 1933. Sein Vater wurde mehrmals eingesperrt, auch in Konzentrationslagern. Er starb 1942 im Konzentrationslager Flossenbürg. Ernst wuchs in Kinderheimen auf. 1942 kam er in die Heil- und Pflegeanstalt Kaufbeuren, im Mai 1943 nach Irsee. Dort wurde er am 9. August 1944 ermordet. Er war 14 Jahre alt.
 
-            Die Täter stempelten Ernst als „unerziehbar“ ab. Er war nicht behindert. Die Nationalsozialisten nannten kranke und behinderte Menschen „lebensunwertes Leben“. Das ist ein Wort der Täter. Es ist falsch und menschenverachtend. Bis August 1941 ermordeten sie in sechs Tötungsanstalten über 70.000 Menschen. Dieser Mordplan hieß später „Aktion T4“, ein Name nach der Berliner Adresse der Planer. Ernst wurde danach in der zweiten Phase der Krankenmorde ermordet.
+            **Warum wurde er ermordet?** Die Täter stempelten Ernst als „unerziehbar“ ab, als ein Kind, das man angeblich nicht erziehen kann. Er war nicht behindert.
 
-            Seit 2009 erinnert ein Stolperstein an Ernst Lossa. In Augsburg ist seit 2007 eine Straße nach ihm benannt. Quelle: Wikipedia, Ernst Lossa, [de.wikipedia.org](https://de.wikipedia.org/wiki/Ernst_Lossa); Wikipedia, Aktion T4, [de.wikipedia.org](https://de.wikipedia.org/wiki/Aktion_T4).
+            **Die Krankenmorde.** Die Nationalsozialisten nannten kranke und behinderte Menschen „lebensunwertes Leben“. Das ist ein Wort der Täter. Es ist falsch und menschenverachtend. Die Täter sahen in diesen Menschen eine Last, die Geld kostet, und wollten ein „gesundes Volk“. Bis August 1941 ermordeten sie in sechs Tötungsanstalten über 70.000 Menschen. Dieser Mordplan hieß später „Aktion T4“, nach der Berliner Adresse der Planer. Danach gingen die Morde in Anstalten weiter. In dieser zweiten Phase wurde auch Ernst ermordet.
+
+            **Erinnerung.** Seit 2009 erinnert ein Stolperstein an Ernst Lossa, ein kleiner Gedenkstein im Gehweg. In Augsburg ist seit 2007 eine Straße nach ihm benannt. Quelle: Wikipedia, Ernst Lossa, [de.wikipedia.org](https://de.wikipedia.org/wiki/Ernst_Lossa); Wikipedia, Aktion T4, [de.wikipedia.org](https://de.wikipedia.org/wiki/Aktion_T4); Bezirk Schwaben, Ernst Lossa, [bezirk-schwaben.de](https://bezirk-schwaben.de/media/11999/flyer_ernst_lossa.pdf).
           en: |
-            **Ernst Lossa** was born on 1 November 1929 in Augsburg. He belonged to the Jenisch minority. His mother died in 1933, his father died in a concentration camp in 1939. Ernst grew up in children's homes. In 1942 he was sent to the Kaufbeuren psychiatric institution and in May 1943 to Irsee. There he was murdered on 9 August 1944. He was 14 years old.
+            **A boy from Augsburg.** **Ernst Lossa** was born on 1 November 1929 in Augsburg. He belonged to the Jenisch minority. His mother died in 1933. His father was locked up several times, also in concentration camps. He died in Flossenbürg concentration camp in 1942. Ernst grew up in children's homes. In 1942 he was sent to the Kaufbeuren psychiatric institution and in May 1943 to Irsee. There he was murdered on 9 August 1944. He was 14 years old.
 
-            The perpetrators branded Ernst "uneducable". He was not disabled. The Nazis called sick and disabled people "life unworthy of life". That is a word of the perpetrators. It is false and inhuman. By August 1941 they murdered more than 70,000 people in six killing centres. This murder plan was later called "Aktion T4", a name taken from the Berlin address of the planners. Ernst was murdered afterwards, in the second phase of the "euthanasia" killings.
+            **Why was he murdered?** The perpetrators branded Ernst "uneducable", a child who supposedly could not be brought up. He was not disabled.
 
-            Since 2009 a Stolperstein remembers Ernst Lossa. A street in Augsburg has been named after him since 2007. Source: Wikipedia, Ernst Lossa, [de.wikipedia.org](https://de.wikipedia.org/wiki/Ernst_Lossa); Wikipedia, Aktion T4, [de.wikipedia.org](https://de.wikipedia.org/wiki/Aktion_T4).
+            **The "euthanasia" killings.** The Nazis called sick and disabled people "life unworthy of life". That is a word of the perpetrators. It is false and inhuman. The perpetrators saw these people as a burden that cost money, and wanted a "healthy people". By August 1941 they murdered more than 70,000 people in six killing centres. This murder plan was later called "Aktion T4", after the Berlin address of the planners. After that the killings went on in institutions. Ernst was murdered in this second phase.
+
+            **Remembrance.** Since 2009 a Stolperstein, a small memorial stone in the pavement, has remembered Ernst Lossa. A street in Augsburg has been named after him since 2007. Source: Wikipedia, Ernst Lossa, [de.wikipedia.org](https://de.wikipedia.org/wiki/Ernst_Lossa); Wikipedia, Aktion T4, [de.wikipedia.org](https://de.wikipedia.org/wiki/Aktion_T4); Bezirk Schwaben, Ernst Lossa, [bezirk-schwaben.de](https://bezirk-schwaben.de/media/11999/flyer_ernst_lossa.pdf).
   - type: section
     id: zilli
     title:
@@ -69,13 +81,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Zilli Schmidt** wurde am 10. Juli 1924 geboren. Sie war eine Sintezza, eine Frau aus der Gruppe der Sinti. Im Juni 1942 wurde sie in Straßburg verhaftet. Im März 1943 kam sie nach Auschwitz-Birkenau. Ihre Eltern, ihre Schwester und ihre Tochter Gretel wurden im August 1944 ermordet. Im Februar 1945 gelang ihr die Flucht. Sie starb 2022 in Mannheim.
+            **Ihr Leben.** **Zilli Schmidt** wurde am 10. Juli 1924 geboren. Sie war eine Sintezza, eine Frau aus der Gruppe der Sinti. Im Juni 1942 wurde sie in Straßburg verhaftet. Im März 1943 kam sie nach Auschwitz-Birkenau, in ein Konzentrations- und Vernichtungslager. Am 2. August 1944 brachte die SS sie in das Konzentrationslager Ravensbrück. In der folgenden Nacht ermordete die SS in Auschwitz ihre Eltern, ihre Schwester und ihre Tochter Gretel. Im Februar 1945 floh Zilli aus einem Außenlager in Wittenberg. Sie starb 2022 in Mannheim.
 
-            Sinti und Roma wurden von den Nationalsozialisten als Gruppe verfolgt. Das United States Holocaust Memorial Museum schätzt, dass mindestens 250.000 und möglicherweise bis zu 500.000 Sinti und Roma ermordet wurden. Entschädigung für Zilli Schmidt wurde zunächst abgelehnt. 1988 sagte sie als Zeugin in einem Prozess aus. Quelle: Wikipedia, Zilli Schmidt, [de.wikipedia.org](https://de.wikipedia.org/wiki/Zilli_Schmidt); USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945).
+            **Warum wurden Sinti und Roma verfolgt?** Die Nationalsozialisten knüpften an alte Vorurteile an. Sie behaupteten, Sinti und Roma seien eine fremde „Rasse“ und neigten zu Verbrechen. Das war falsch. Trotzdem verfolgten sie sie als ganze Gruppe. Das United States Holocaust Memorial Museum schätzt, dass mindestens 250.000 und möglicherweise bis zu 500.000 Sinti und Roma ermordet wurden.
+
+            **Nach dem Krieg.** Zilli Schmidt bekam zunächst keine Entschädigung, also keinen Ausgleich für das erlittene Unrecht. Trotzdem sagte sie 1988 vor Gericht gegen einen früheren SS-Mann aus, der in Auschwitz gemordet hatte. Quelle: Wikipedia, Zilli Schmidt, [de.wikipedia.org](https://de.wikipedia.org/wiki/Zilli_Schmidt); USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945).
           en: |
-            **Zilli Schmidt** was born on 10 July 1924. She was a Sinti woman, from the Sinti group. In June 1942 she was arrested in Strasbourg. In March 1943 she was taken to Auschwitz-Birkenau. Her parents, her sister and her daughter Gretel were murdered in August 1944. In February 1945 she managed to escape. She died in Mannheim in 2022.
+            **Her life.** **Zilli Schmidt** was born on 10 July 1924. She was a Sinti woman, from the Sinti group. In June 1942 she was arrested in Strasbourg. In March 1943 she was taken to Auschwitz-Birkenau, a concentration and extermination camp. On 2 August 1944 the SS took her to Ravensbrück concentration camp. The following night the SS murdered her parents, her sister and her daughter Gretel in Auschwitz. In February 1945 Zilli escaped from a subcamp in Wittenberg. She died in Mannheim in 2022.
 
-            The Nazis persecuted Sinti and Roma as a group. The United States Holocaust Memorial Museum estimates that at least 250,000 and possibly up to 500,000 Sinti and Roma were murdered. Compensation for Zilli Schmidt was at first refused. In 1988 she testified as a witness in a trial. Source: Wikipedia, Zilli Schmidt, [de.wikipedia.org](https://de.wikipedia.org/wiki/Zilli_Schmidt); USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945).
+            **Why were Sinti and Roma persecuted?** The Nazis built on old prejudices. They claimed that Sinti and Roma were a foreign "race" and inclined to crime. That was false. Still, they persecuted them as a whole group. The United States Holocaust Memorial Museum estimates that at least 250,000 and possibly up to 500,000 Sinti and Roma were murdered.
+
+            **After the war.** At first Zilli Schmidt received no compensation, that is, nothing to make up for the wrong done to her. Even so, in 1988 she testified in court against a former SS man who had committed murder in Auschwitz. Source: Wikipedia, Zilli Schmidt, [de.wikipedia.org](https://de.wikipedia.org/wiki/Zilli_Schmidt); USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945).
   - type: section
     id: august
     title:
@@ -85,13 +101,17 @@ blocks:
       - type: text
         text:
           de: |
-            **August Dickmann** wurde am 7. Januar 1910 in Dinslaken geboren. Er war ein Zeuge Jehovas. Aus Glaubensgründen verweigerte er den Kriegsdienst. Er kam in das Konzentrationslager Sachsenhausen. Dort wurde er am 15. September 1939 ermordet. Er war 29 Jahre alt. Eine Gedenktafel in Sachsenhausen erinnert an ihn. Quelle: Wikipedia, August Dickmann, [de.wikipedia.org](https://de.wikipedia.org/wiki/August_Dickmann).
+            **Sein Glaube.** **August Dickmann** wurde am 7. Januar 1910 in Dinslaken geboren. Er war ein Zeuge Jehovas. Sein Glaube verbot ihm, im Krieg zu kämpfen. Deshalb verweigerte er den Kriegsdienst.
 
-            Auch Männer, die Männer liebten, wurden verfolgt. Der Paragraf 175 des Strafgesetzbuchs bestrafte das. Viele kamen ins Gefängnis oder in Lager. Zu diesem Thema steht hier keine einzelne Lebensgeschichte. Quelle: USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime).
+            **Die Antwort des Staates.** Der NS-Staat hatte die Zeugen Jehovas verboten und verlangte unbedingten Gehorsam. 1937 sperrte er Dickmann in das Konzentrationslager Sachsenhausen. Als der Krieg begann, sollte er dort seinen Wehrpass unterschreiben, den Ausweis für Soldaten. Er weigerte sich. Deshalb ließ die SS ihn am 15. September 1939 vor den anderen Häftlingen erschießen. Das sollte andere abschrecken. Er war 29 Jahre alt. Eine Gedenktafel in Sachsenhausen erinnert an ihn. Quelle: Wikipedia, August Dickmann, [de.wikipedia.org](https://de.wikipedia.org/wiki/August_Dickmann).
+
+            **Homosexuelle Männer.** Auch Männer, die Männer liebten, wurden verfolgt. Die Nationalsozialisten sagten, sie bekämen keine Kinder und schadeten dem „Volk“. Der Paragraf 175 des Strafgesetzbuchs, des Gesetzbuchs für Straftaten, stellte ihre Liebe unter Strafe. Viele kamen ins Gefängnis oder in Lager. Zu diesem Thema steht hier keine einzelne Lebensgeschichte. Quelle: USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime).
           en: |
-            **August Dickmann** was born on 7 January 1910 in Dinslaken. He was a Jehovah's Witness. For reasons of faith he refused military service. He was sent to the Sachsenhausen concentration camp. There he was murdered on 15 September 1939. He was 29 years old. A memorial plaque in Sachsenhausen remembers him. Source: Wikipedia, August Dickmann, [de.wikipedia.org](https://de.wikipedia.org/wiki/August_Dickmann).
+            **His faith.** **August Dickmann** was born on 7 January 1910 in Dinslaken. He was a Jehovah's Witness. His faith forbade him to fight in war. That is why he refused military service.
 
-            Gay men were persecuted too. Paragraph 175 of the criminal code punished men who loved men. Many were sent to prison or to camps. No single life story is told here on this topic. Source: USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime).
+            **The state's answer.** The Nazi state had banned Jehovah's Witnesses and demanded total obedience. In 1937 it locked Dickmann up in Sachsenhausen concentration camp. When the war began, he was told to sign his military service book there, the identity book for soldiers. He refused. So on 15 September 1939 the SS had him shot in front of the other prisoners, to frighten others. He was 29 years old. A memorial plaque in Sachsenhausen remembers him. Source: Wikipedia, August Dickmann, [de.wikipedia.org](https://de.wikipedia.org/wiki/August_Dickmann).
+
+            **Gay men.** Men who loved men were persecuted too. The Nazis said they would have no children and harmed the "people". Paragraph 175 of the criminal code, the book of laws on crimes, made their love punishable. Many were sent to prison or to camps. No single life story is told here on this topic. Source: USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime).
   - type: section
     id: uebung
     title:
@@ -101,8 +121,8 @@ blocks:
       - type: matching
         id: lebenswege
         text:
-          de: Ordne jede Person dem zu, was von ihr belegt ist.
-          en: Match each person to what is documented about them.
+          de: Was wissen wir aus den Quellen über jede Person? Ordne zu.
+          en: What do the sources tell us about each person? Match them.
         pairs:
           - left: { de: "Ernst Lossa", en: "Ernst Lossa" }
             right:
@@ -126,7 +146,7 @@ blocks:
           - de: Wurde 1938 aus dem Schuldienst entlassen und wanderte aus.
             en: Was dismissed from teaching in 1938 and emigrated.
         explanation:
-          de: "Die Nationalsozialisten verfolgten Menschen aus verschiedenen Gründen: wegen angeblicher Herkunft, wegen Krankheit oder Behinderung und wegen ihres Glaubens."
+          de: "Die Nationalsozialisten verfolgten Menschen aus verschiedenen Gründen: wegen ihrer angeblichen Herkunft, wegen Krankheit oder Behinderung und wegen ihres Glaubens."
           en: "The Nazis persecuted people for different reasons: because of supposed origin, because of illness or disability, and because of their faith."
       - type: single-choice
         id: gemeinsam
@@ -139,8 +159,8 @@ blocks:
               en: "The state persecuted them because of a group they were assigned to."
             correct: true
             info:
-              de: "Richtig. Bei Ernst zählte die Abstempelung als „unerziehbar“, bei Zilli die Zugehörigkeit zu den Sinti, bei August seine Glaubensgemeinschaft und seine Weigerung."
-              en: 'Correct. For Ernst the label "uneducable" counted, for Zilli belonging to the Sinti, for August his faith community and his refusal.'
+              de: "Richtig. Bei Ernst zählte der Stempel „unerziehbar“, bei Zilli, dass sie Sintezza war, bei August sein Glaube und seine Weigerung."
+              en: 'Correct. For Ernst the label "uneducable" counted, for Zilli being a Sinti woman, for August his faith and his refusal.'
           - text:
               de: "Alle drei hatten Straftaten begangen, für die sie bestraft wurden."
               en: "All three had committed crimes for which they were punished."
@@ -163,8 +183,8 @@ blocks:
               de: "Die Verfolgung hatte schon vor 1939 begonnen. Das zeigt dieses Kapitel an den Gesetzen von 1933 bis 1938."
               en: "Persecution had begun before 1939. This chapter shows it with the laws from 1933 to 1938."
         explanation:
-          de: "Verfolgung nach Gruppenmerkmalen heißt: Es zählt nicht, was ein Mensch tut, sondern was ihm zugeschrieben wird."
-          en: "Persecution by group features means: what counts is not what a person does but what is ascribed to them."
+          de: "Die Nationalsozialisten steckten Menschen in Gruppen und verfolgten sie dafür. Dabei zählte nicht, was ein Mensch tat, sondern was man ihm zuschrieb."
+          en: "The Nazis put people into groups and persecuted them for it. What counted was not what a person did but what was ascribed to them."
   - type: section
     id: urteil
     title:
@@ -176,11 +196,11 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Wie nahm der Staat Menschen Schritt für Schritt ihre Rechte, und wen traf das?**
 
-            Urteile selbst. Dazu brauchst du Belege aus dem Kapitel.
+            Jetzt urteilst du selbst. Stütze dein Urteil auf Belege aus dem Kapitel.
           en: |
             **Key question of the chapter: How did the state take away people's rights step by step, and whom did it hit?**
 
-            Form your own judgement. You need evidence from the chapter.
+            Now you form your own judgement. Support it with evidence from the chapter.
       - type: multiple-choice
         id: belege
         text:
@@ -192,22 +212,22 @@ blocks:
               en: "Zilli Schmidt was arrested in 1942 and taken to Auschwitz-Birkenau in 1943."
             correct: true
             info:
-              de: "Richtig. Verhaftung und Deportation sind Handeln von Behörden."
-              en: "Correct. Arrest and deportation are actions by authorities."
+              de: "Richtig. Verhaften und deportieren konnten nur Behörden. Deportation: Der Staat bringt Menschen mit Gewalt an einen anderen Ort."
+              en: "Correct. Only authorities could arrest and deport. Deportation: the state takes people to another place by force."
           - text:
-              de: "August Dickmann kam wegen seiner Weigerung in das Konzentrationslager Sachsenhausen."
-              en: "August Dickmann was sent to Sachsenhausen concentration camp because of his refusal."
+              de: "August Dickmann wurde im Lager Sachsenhausen erschossen, weil er den Kriegsdienst verweigerte."
+              en: "August Dickmann was shot in Sachsenhausen camp because he refused military service."
             correct: true
             info:
-              de: "Richtig. Das Lager war eine Einrichtung des Staates."
-              en: "Correct. The camp was an institution of the state."
+              de: "Richtig. Die SS erschoss ihn in einem Lager des Staates."
+              en: "Correct. The SS shot him in a camp run by the state."
           - text:
               de: "Die Verfolgung geschah gegen den Willen der Behörden und ohne ihr Wissen."
               en: "The persecution happened against the will of the authorities and without their knowledge."
             correct: false
             info:
-              de: "Die genannten Maßnahmen sind Verhaftung, Lager und Mord durch staatliche Stellen."
-              en: "The measures named are arrest, camps and murder by state bodies."
+              de: "Das Gegenteil stimmt: Staatliche Stellen verhafteten die Menschen, sperrten sie in Lager und ermordeten sie."
+              en: "The opposite is true: state bodies arrested people, locked them in camps and murdered them."
           - text:
               de: "Die Verfolgung traf nur Menschen, die sich dagegen gewehrt hatten."
               en: "The persecution hit only people who had resisted."
@@ -216,8 +236,8 @@ blocks:
               de: "Ernst Lossa war ein Kind. Er hatte nichts getan."
               en: "Ernst Lossa was a child. He had done nothing."
         explanation:
-          de: "Verhaftungen, Lager und Anstalten zeigen: Der Staat selbst verfolgte Menschen."
-          en: "Arrests, camps and institutions show: the state itself persecuted people."
+          de: "Verhaftungen, Lager und Morde in Anstalten zeigen: Der Staat selbst verfolgte Menschen."
+          en: "Arrests, camps and killings in institutions show: the state itself persecuted people."
       - type: single-choice
         id: urteilsart
         text:
@@ -225,8 +245,8 @@ blocks:
           en: "Which statement is a reasoned judgement and not just a description?"
         options:
           - text:
-              de: "Die Entrechtung geschah in Schritten, weil jeder Schritt auf dem früheren aufbaute."
-              en: "The loss of rights happened in steps, because each step built on the earlier one."
+              de: "Die Entrechtung war gefährlich, weil jeder Schritt den nächsten leichter machte."
+              en: "The loss of rights was dangerous because each step made the next one easier."
             correct: true
             info:
               de: "Richtig. Das Urteil sagt etwas und nennt einen Grund aus dem Kapitel."
@@ -239,8 +259,8 @@ blocks:
               de: "Das ist ein Urteil, aber der Grund ist falsch: Die Schritte lagen Jahre auseinander."
               en: "That is a judgement, but the reason is wrong: the steps were years apart."
           - text:
-              de: "Am 15. September 1935 beschloss der Reichstag die Nürnberger Gesetze und das Reichsflaggengesetz."
-              en: "On 15 September 1935 the Reichstag passed the Nuremberg Laws and the Reich Flag Law."
+              de: "Am 15. September 1935 beschloss der Reichstag die Nürnberger Gesetze."
+              en: "On 15 September 1935 the Reichstag passed the Nuremberg Laws."
             correct: false
             info:
               de: "Das ist ein Datum und eine Beschreibung, aber kein Urteil."
@@ -255,3 +275,34 @@ blocks:
         explanation:
           de: "Ein Urteil nennt eine Einschätzung, begründet sie und stützt sie mit Belegen."
           en: "A judgement states an assessment, gives a reason and supports it with evidence."
+      - type: open-task
+        id: zuschauer-und-helfer
+        task:
+          de: "Zum Schluss schaust du noch einmal auf die Seite „Der Novemberpogrom 1938“ zurück. Dort handelten viele: Täter, Zuschauer, Helfer. Beschreibe in eigenen Worten, wie die Lage beim Novemberpogrom 1938 war und was viele Menschen dazu brachte, nur zuzusehen. Was hätte sich von außen ändern müssen, damit die Zuschauer anders gehandelt hätten und mehr Menschen geholfen hätten?"
+          en: "Finally, look back at the page 'The November pogrom of 1938'. Many people were involved there: perpetrators, onlookers, helpers. Describe in your own words what the situation was like in the November pogrom of 1938 and what led many people only to watch. What would have had to change around them for the onlookers to act differently and for more people to help?"
+        points:
+          - text:
+              de: "Die Lage: SA und Parteimitglieder übten Gewalt aus, und die Polizei schützte die Opfer meist nicht."
+              en: "The situation: the SA and party members used violence, and the police mostly did not protect the victims."
+            source: /ausgrenzung/novemberpogrom/#quelle
+          - text:
+              de: "Gründe fürs Zusehen: Zustimmung durch Propaganda, Angst vor Verhaftung oder Gleichgültigkeit."
+              en: "Reasons for watching: agreement because of propaganda, fear of arrest, or not caring."
+            source: /ausgrenzung/novemberpogrom/#quelle
+          - text:
+              de: "Trotzdem gab es Spielraum: Wilhelm Krützfeld griff bei der Neuen Synagoge ein."
+              en: "There was still room to act: Wilhelm Krützfeld stepped in at the New Synagogue."
+            source: /ausgrenzung/novemberpogrom/#menschen
+          - text:
+              de: "Du nennst eine Änderung von außen und begründest sie (weil …)."
+              en: "You name a change in the circumstances and give a reason (because …)."
+            kind: form
+        solution:
+          de: |
+            In der Nacht vom 9. auf den 10. November 1938 zerstörten vor allem SA-Männer und Parteimitglieder Synagogen und Geschäfte. Die Polizei schützte die Opfer meist nicht. Viele Menschen sahen nur zu. Manche glaubten der Propaganda und fanden die Gewalt richtig. Andere hatten Angst, weil es keinen Rechtsstaat mehr gab und jeder, der widersprach, verhaftet werden konnte. Vielen waren die Opfer gleichgültig.
+
+            Anders hätten viele vielleicht gehandelt, wenn Polizei und Gerichte die Opfer geschützt und die Täter bestraft hätten. Dann hätte man beim Helfen weniger Angst haben müssen. Auch freie Zeitungen hätten geholfen, weil sie der Propaganda widersprochen hätten. Wilhelm Krützfeld zeigt aber: Auch damals konnte man handeln.
+          en: |
+            In the night of 9 to 10 November 1938 it was above all SA men and party members who destroyed synagogues and shops. The police mostly did not protect the victims. Many people only watched. Some believed the propaganda and thought the violence was right. Others were afraid because there was no rule of law any more and anyone who objected could be arrested. Many did not care about the victims.
+
+            Many might have acted differently if police and courts had protected the victims and punished the perpetrators. Then people would have had less to fear when helping. A free press would have helped too, because it would have contradicted the propaganda. But Wilhelm Krützfeld shows that even then it was possible to act.

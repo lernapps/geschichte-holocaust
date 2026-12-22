@@ -3,8 +3,8 @@ title:
   de: Das brauchst du hier
   en: What you need here
 description:
-  de: Wiederholung der Grundlagen, auf denen dieses Kapitel aufbaut.
-  en: A reminder of the basics this chapter builds on.
+  de: Was du schon können solltest, bevor du dieses Kapitel liest.
+  en: What you should already know before you read this chapter.
 recap:
   - geschichte/ns-ideologie
   - geschichte/ermaechtigungsgesetz
@@ -18,8 +18,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Dieses Kapitel handelt von der Ausgrenzung, Entrechtung und Verfolgung von Menschen und von Mord; es zeigt keine Bilder von Toten oder von Gewalt.
-          en: This chapter is about the exclusion, loss of rights and persecution of people, and about murder; it shows no pictures of the dead or of violence.
+          de: Dieses Kapitel erzählt, wie Menschen ausgegrenzt, entrechtet, verfolgt und ermordet wurden. Es zeigt keine Bilder von Toten oder von Gewalt.
+          en: This chapter tells how people were excluded, deprived of their rights, persecuted and murdered. It shows no pictures of the dead or of violence.
   - type: section
     id: wiederholung
     title:
@@ -29,16 +29,16 @@ blocks:
       - type: text
         text:
           de: |
-            - **NS-Ideologie:** Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.
-            - **Ermächtigungsgesetz:** Ich kann erklären, wie die Nationalsozialisten 1933 mit dem Ermächtigungsgesetz die Demokratie und den Rechtsstaat abschafften.
-            - **Terror gegen politische Gegner:** Ich kann erklären, wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte.
-            - **Juden im 19. Jahrhundert:** Ich kann beschreiben, wie Juden im 19. Jahrhundert gleiche Rechte erhielten und zugleich ein neuer Antisemitismus entstand.
+            - **NS-Ideologie:** Ich kann erklären, woran die Nationalsozialisten glaubten, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.
+            - **Ermächtigungsgesetz:** Ich kann erklären, wie die Nationalsozialisten 1933 mit diesem Gesetz die Demokratie und den Rechtsstaat abschafften.
+            - **Terror gegen politische Gegner:** Ich kann erklären, wie der NS-Staat seine Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte.
+            - **Jüdinnen und Juden im 19. Jahrhundert:** Ich kann beschreiben, wie sie gleiche Rechte erhielten und wie trotzdem ein neuer Antisemitismus (Hass auf Jüdinnen und Juden) entstand.
 
-            Wörter wie „Rassenlehre“ und „Volksgemeinschaft“ sind Wörter der Täter. Sie stehen in diesem Explainer immer in Anführungszeichen.
+            „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“ sind Wörter der Täter. Deshalb stehen sie hier immer in Anführungszeichen.
           en: |
-            - **Nazi ideology:** I can explain the basic ideas of Nazi ideology, for example "racial doctrine", "leader principle" and "national community".
-            - **Enabling Act:** I can explain how the Nazis abolished democracy and the rule of law in 1933 with the Enabling Act.
-            - **Terror against political opponents:** I can explain how the Nazi state persecuted opponents with terror, secret police and concentration camps.
-            - **Jews in the 19th century:** I can describe how Jews gained equal rights in the 19th century and how, at the same time, a new antisemitism arose.
+            - **Nazi ideology:** I can explain what the Nazis believed in, for example "racial doctrine", "leader principle" and "national community".
+            - **Enabling Act:** I can explain how the Nazis used this law in 1933 to abolish democracy and the rule of law.
+            - **Terror against political opponents:** I can explain how the Nazi state persecuted its opponents with terror, secret police and concentration camps.
+            - **Jews in the 19th century:** I can describe how they gained equal rights and how a new antisemitism (hatred of Jews) arose all the same.
 
-            Words such as "racial doctrine" and "national community" are words of the perpetrators. They always appear in quotation marks in this explainer.
+            "Racial doctrine", "leader principle" and "national community" are words of the perpetrators. That is why they always appear in quotation marks here.

@@ -36,7 +36,7 @@ Sprache der Täter immer in Anführungszeichen und erklärt („Rasse“, „ari
 
 ## Exercise patterns
 
-Quellen einordnen (single-choice mit quote als material), Stufen ordnen (ordering ohne Zahlen), Täterwörter zuordnen (matching), Belege wählen (multiple-choice), Urteil (single-choice). Falsche Optionen sind gleich lang und typische Fehlvorstellungen. Kein Rollenspiel, keine Spielelemente.
+Quellen einordnen (single-choice mit quote als material), Stufen ordnen (ordering ohne Zahlen), Täterwörter zuordnen (matching), Belege wählen (multiple-choice), Urteil (single-choice), am Kapitelende offene Aufgabe (open-task) mit den beiden Fragen und Musterantwort. Falsche Optionen sind gleich lang und typische Fehlvorstellungen. Kein Rollenspiel, keine Spielelemente.
 
 ## Figures
 
@@ -45,6 +45,10 @@ Fotos nur von Gegenständen und Orten (Judenstern „Jood“, Neue Synagoge 1878
 ## Sources
 
 Siehe .vibe/research-holocaust.md: Stolpersteine Berlin, USHMM, Reichsgesetzblatt (servat.unibe.ch), Avalon, bpb. Zitate im Wortlaut gegengelesen vom Fachprüfer; unbelegt oder ungeprüft: Rechte am Bild der Anne Frank Stichting und der HU-Mediathek, Verlag/Ausgabe des Friedländer-Buchs.
+
+## Sprache
+
+Nach Wolf Schneider: kurze Sätze, ausgeschriebene Zusammenhänge (weil, deshalb, trotzdem), Motive aller Beteiligten (Täter nur sachlich), ein Gedanke je Absatz, vor Zeitstrahl und Tabelle ein Fragesatz. „Darstellung“ nur neben einer Quelle.
 
 ## Adding a chapter or round
 

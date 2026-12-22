@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Dieses Kapitel handelt vom Massenmord an den europäischen Juden und an anderen Verfolgten; es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
-          en: This chapter is about the mass murder of European Jews and of other persecuted people; it describes it factually and shows no pictures of the dead or of violence.
+          de: Dieses Kapitel handelt vom Massenmord an den Jüdinnen und Juden Europas und an anderen Verfolgten. Es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
+          en: This chapter is about the mass murder of the Jews of Europe and of other persecuted people. It describes it factually and shows no pictures of the dead or of violence.
   - type: section
     id: wiederholung
     title:
@@ -25,10 +25,14 @@ blocks:
       - type: text
         text:
           de: |
-            - **Vernichtungskrieg im Osten** (ein Krieg, der von Anfang an auf Mord an der Zivilbevölkerung zielte): Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Zivilbevölkerung bedeutete.
+            - **Vernichtungskrieg im Osten:** Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Menschen dort bedeutete.
 
-            Im Juni 1941 überfiel das Deutsche Reich die Sowjetunion. Hinter der Front begann der Massenmord an Jüdinnen und Juden. Davon handelt dieses Kapitel.
+            Ein **Vernichtungskrieg** zielt von Anfang an auch darauf, die Zivilbevölkerung zu ermorden, also Menschen, die nicht kämpfen.
+
+            Im Juni 1941 überfiel das Deutsche Reich die Sowjetunion. Die Nationalsozialisten wollten dort Land für Deutsche erobern und den Kommunismus, die Idee hinter dem Sowjetstaat, zerstören. Die Sowjetunion verteidigte sich. Hinter der Front begann der Massenmord an Jüdinnen und Juden. Davon handelt dieses Kapitel.
           en: |
-            - **War of annihilation in the East:** I can explain why the war against the Soviet Union was a war of annihilation and what it meant for the civilian population.
+            - **War of annihilation in the East:** I can explain why the war against the Soviet Union was a war of annihilation and what it meant for the people there.
 
-            In June 1941 the German Reich attacked the Soviet Union. Behind the front the mass murder of Jews began. This chapter is about that.
+            A **war of annihilation** aims from the start also to murder the civilian population, that is, people who are not fighting.
+
+            In June 1941 the German Reich attacked the Soviet Union. The Nazis wanted to conquer land there for Germans and to destroy communism, the idea behind the Soviet state. The Soviet Union defended itself. Behind the front the mass murder of Jews began. This chapter is about that.
