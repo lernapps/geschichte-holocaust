@@ -43,10 +43,12 @@ Wiederholung des Vernichtungskriegs im Osten, auf dem dieses Kapitel aufbaut.
 
 **Merke: Hinweis**
 
-Dieses Kapitel handelt vom Massenmord an den europäischen Juden und an anderen Verfolgten; es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
+Dieses Kapitel handelt vom Massenmord an den Jüdinnen und Juden Europas und an anderen Verfolgten. Es beschreibt ihn sachlich und zeigt keine Bilder von Toten oder von Gewalt.
 
 ### Kannst du das schon?
 
-- **Vernichtungskrieg im Osten** (ein Krieg, der von Anfang an auf Mord an der Zivilbevölkerung zielte): Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Zivilbevölkerung bedeutete.
+- **Vernichtungskrieg im Osten:** Ich kann erklären, warum der Krieg gegen die Sowjetunion ein Vernichtungskrieg war und was er für die Menschen dort bedeutete.
 
-Im Juni 1941 überfiel das Deutsche Reich die Sowjetunion. Hinter der Front begann der Massenmord an Jüdinnen und Juden. Davon handelt dieses Kapitel.
+Ein **Vernichtungskrieg** zielt von Anfang an auch darauf, die Zivilbevölkerung zu ermorden, also Menschen, die nicht kämpfen.
+
+Im Juni 1941 überfiel das Deutsche Reich die Sowjetunion. Die Nationalsozialisten wollten dort Land für Deutsche erobern und den Kommunismus, die Idee hinter dem Sowjetstaat, zerstören. Die Sowjetunion verteidigte sich. Hinter der Front begann der Massenmord an Jüdinnen und Juden. Davon handelt dieses Kapitel.

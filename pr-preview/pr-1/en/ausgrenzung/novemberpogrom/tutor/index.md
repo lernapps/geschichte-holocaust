@@ -39,17 +39,21 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The November pogrom of 1938”
 
-What happened in the night of 9 to 10 November 1938, who prepared it and what it meant for the persecuted.
+What happened in the night of 9 to 10 November 1938, what drove those involved and what it meant for the persecuted.
 
 ### A night in November
 
-**Key question: What happened on 9 and 10 November 1938, and was it "the people's anger"?**
+**Key question: What happened on 9 and 10 November 1938, and was it really ordinary people acting out of anger? The Nazis called this "the people's anger".**
 
-In the night of 9 to 10 November 1938 synagogues (houses of worship of the Jews) burned throughout the German Reich. Shops of Jews were destroyed. Thousands of men were arrested. The Nazis later called it "Reichskristallnacht". That word belongs to the perpetrators and makes the violence small. We say **November pogrom**.
+In the night of 9 to 10 November 1938 synagogues, the Jewish houses of worship, burned throughout the German Reich. Shops of Jewish people were destroyed. Thousands of men were arrested.
+
+The Nazis later called this night "Reichskristallnacht". That word belongs to the perpetrators. It makes the violence small. That is why we say **November pogrom**.
 
 - **Pogrom**: A violent attack on a minority, here on Jews.
 
-The reason given was an assassination (a murderous attack): on 7 November 1938 a young man shot the German diplomat Ernst vom Rath in Paris. The Nazis used this as an excuse. They said the "people" was taking revenge. Let us examine a source.
+**The trigger.** On 7 November 1938 a young Jewish man shot the German diplomat Ernst vom Rath in Paris. Such a murderous attack is called an assassination. The young man was desperate because the German authorities had shortly before driven his family out to Poland.
+
+**The excuse.** The Nazis used the deed as a pretext. They claimed that the "people" was taking revenge. In truth they wanted to persecute Jews even more harshly and force them to leave Germany. Is the claim about the "people" true? We test it with a source.
 
 ### Source: A telex of the Gestapo
 
@@ -57,31 +61,39 @@ The reason given was an assassination (a murderous attack): on 7 November 1938 a
 >
 > – Secret State Police (Gestapo), office II, Müller, Telex of 9 November 1938, 23.55 hrs, item 3; reprinted in Aus Politik und Zeitgeschichte 45/1954 (English - own translation), 1938
 
+Who sent this telex (a typed message sent down a wire), when, for whom and why? The source card answers this. 'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
+
 Source card for the telex:
-- **What?** | An order of the Secret State Police, sent by telex to its offices.
-- **Who?** | The Gestapo, the Secret State Police, office II under Heinrich Müller.
+- **What?** | An order of the Secret State Police to its offices, sent by telex.
+- **Who?** | The Gestapo (Secret State Police, the political police of the Nazi state), office II under Heinrich Müller.
 - **When?** | On the evening of 9 November 1938, before midnight.
 - **For whom?** | For Gestapo offices across the Reich. It was not meant for the public.
-- **Why?** | The Gestapo wanted to order arrests while the violence began. Especially "wealthy" Jews were to be arrested.
+- **Why?** | The violence was starting, and the Gestapo wanted to order arrests, above all of "wealthy" (rich) Jews. In this way the state wanted to force them to leave: many were only released if they promised to leave Germany. In doing so they had to give up property.
 - **Remnant or tradition?** | Remnant: a document of the perpetrators from 1938. We read it from a reprint of 1954.
 
-The source shows: the authorities knew in advance and ordered arrests. The violence came from SA men (members of the Sturmabteilung, a thug force of the NSDAP) and others, often in plain clothes. Many people watched. The word "people's anger" was an invention of propaganda.
+**What the source shows.** The Gestapo ordered that arrests be prepared. So the state did not just look on, it acted itself.
+
+**Who used violence.** Above all SA men and other party members, often in ordinary clothes. The SA (Sturmabteilung) was a thug force of the NSDAP, the Nazi party. They followed the calls of party leaders, and many of them hated Jews.
+
+**Who watched.** Many people only watched. Some thought the violence was right because they believed the propaganda, the state's one-sided and false advertising. Others were horrified but kept silent out of fear. Since 1933 there had been no democracy and no rule of law, under which the state too must obey the law, and anyone who objected could be arrested themselves. Many also simply did not care about the victims. The police mostly did not protect the victims.
+
+So the word "people's anger" was an invention of propaganda.
 
 ### How many were there?
 
-There are no exact numbers. Different sources give different numbers. There are reasons: the perpetrators did their own counting, and they did not count everything.
+There are no exact numbers. The sources give different numbers. This is because the perpetrators did their own counting, and they did not count everything.
 
-- **Synagogues:** A report by Reinhard Heydrich to Hermann Göring of 11 November 1938 names 191 synagogues set on fire and 76 completely destroyed. The United States Holocaust Memorial Museum (USHMM) writes of more than 1,400 burned synagogues.
-- **Arrested:** Heydrich says "about 20 000". The USHMM speaks of about 26,000, the German Wikipedia names at least 30,000. They were taken to the camps at Dachau, Buchenwald and Sachsenhausen.
-- **Dead:** Heydrich reports 36 dead. The Supreme Party Court of the NSDAP later named 91. Research estimates range from several hundred to about a thousand and more, because people who took their own lives or died in the camps are also counted.
+- **Synagogues:** On 11 November 1938 Reinhard Heydrich, a leading man in the Nazi police, wrote a report to Hermann Göring, one of the most powerful Nazis. The report names 191 synagogues set on fire and 76 completely destroyed. The United States Holocaust Memorial Museum (USHMM) writes of more than 1,400 burned synagogues. Heydrich's report came only a day after the night. By then far from all the damage had been reported.
+- **Arrested:** Heydrich says "about 20 000". The USHMM speaks of about 26,000, the German Wikipedia of at least 30,000. Those arrested were taken to the concentration camps of Dachau, Buchenwald and Sachsenhausen. There the state locked people up without a verdict.
+- **Dead:** Heydrich reports 36 dead. The Supreme Party Court, a court of the NSDAP, later named 91. Researchers estimate several hundred to about a thousand and more. These numbers are higher because they also count people who took their own lives or died in the camps.
 
 Sources: Aus Politik und Zeitgeschichte 45/1954 (bpb), [bpb.de](https://www.bpb.de/system/files/apuz_files/1954-45/APuZ_1954_45.pdf); USHMM, Kristallnacht, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/kristallnacht); Wikipedia, Novemberpogrome 1938, [de.wikipedia.org](https://de.wikipedia.org/wiki/Novemberpogrome_1938).
 
 ### People in this night
 
-**Margot Bendheim** (real) lost her apprenticeship as a seamstress after the pogrom. After that she sewed costumes for the Jewish Cultural League (Jüdischer Kulturbund). Source: Stolpersteine Berlin, [stolpersteine-berlin.de](https://www.stolpersteine-berlin.de/de/biografie/2122).
+**Margot Bendheim** (real) lost her apprenticeship as a seamstress after the pogrom. After that she sewed costumes for the Jewish Cultural League (Jüdischer Kulturbund), an association for Jewish artists and their audience. Source: Stolpersteine Berlin, [stolpersteine-berlin.de](https://www.stolpersteine-berlin.de/de/biografie/2122).
 
-**The New Synagogue in Berlin** did not burn down that night. The police station chief Wilhelm Krützfeld stepped in, and the fire brigade put the fire out. The building remained standing. It shows: people had room to act. Source: Wikipedia, Neue Synagoge (Berlin), [de.wikipedia.org](https://de.wikipedia.org/wiki/Neue_Synagoge_(Berlin)).
+**The New Synagogue in Berlin** did not burn down that night. This was because Wilhelm Krützfeld, head of the local police station, stepped in. He pointed out that the building was a protected monument, an old and valuable building that must not be damaged. The fire brigade put the fire out, and the building remained standing. It shows: people had room to act, they could also act differently. Source: Wikipedia, Neue Synagoge (Berlin), [de.wikipedia.org](https://de.wikipedia.org/wiki/Neue_Synagoge_(Berlin)).
 
 Picture: A sepia photograph of the New Synagogue in Berlin with a dome and two towers, a street in front. Caption: The New Synagogue in Oranienburger Straße in Berlin, photographed in 1878. The building stood long before the pogrom and survived the night of 9 to 10 November 1938. In November 1943 it was badly damaged by an air raid.
 
@@ -96,12 +108,12 @@ Picture: A sepia photograph of the New Synagogue in Berlin with a dome and two t
 - Task: What does the Gestapo telex show about the November pogrom?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Gestapo knew about the actions in advance and ordered arrests. – Correct. "To be prepared" means: the authority planned along, still on the evening of 9 November.
+  - ✓ The Gestapo knew about the actions in advance and ordered arrests. – Correct. "To be prepared" means: the authority itself took part in the planning, on the very evening of 9 November.
   - ✗ The Gestapo was to stop the violence of the crowd so that nothing got out of control. – The text says nothing about that. It is about arresting the persecuted themselves.
   - ✗ The arrests were to hit people who had themselves committed a crime. – No crime is named. "Wealthy Jews" were to be selected.
-  - ✗ The Gestapo learned of the riots only the next morning. – The telex was sent before midnight on 9 November.
+  - ✗ The Gestapo learned of the riots only the next morning. – The Gestapo had already sent the telex before midnight on 9 November.
 - Solution: The Gestapo knew about the actions in advance and ordered arrests.
-- Explanation: The source contradicts the claim of spontaneous "people's anger". A source from the perpetrators can show what the perpetrators planned.
+- Explanation: The Gestapo planned arrests that very night. So the state itself took action. The claim of "the people's anger" was false.
 - Link: [../?via=tutor#geplant](../?via=tutor#geplant)
 
 ### Exercise zahlen-spanne
@@ -111,8 +123,8 @@ Picture: A sepia photograph of the New Synagogue in Berlin with a dome and two t
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The perpetrators' report counted only part of the dead. – Correct. Heydrich's report names 36 dead; later research counts many more.
   - ✓ Later research also counts people who took their own lives or died in the camps. – Correct. That makes the number larger, and a range remains.
-  - ✗ The perpetrators counted exactly, so the lowest number is the secure one. – The perpetrators had no interest in an exact count. Their report itself gives minimum numbers.
-  - ✗ The perpetrators' report is the only source, all other numbers are mere guesses. – There are other sources, for example counts in the camps and the Supreme Party Court with 91 dead.
+  - ✗ The perpetrators counted exactly, so the lowest number is the secure one. – The perpetrators had no interest in counting all the dead. Later research found more.
+  - ✗ The perpetrators' report is the only source, all other numbers are mere guesses. – There are other sources, for example the Supreme Party Court with 91 dead.
 - Solution: The perpetrators' report counted only part of the dead.; Later research also counts people who took their own lives or died in the camps.
 - Explanation: Where sources count differently, one names the range and says where the numbers come from.
 - Link: [../?via=tutor#zahlen-spanne](../?via=tutor#zahlen-spanne)

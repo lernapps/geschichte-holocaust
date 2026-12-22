@@ -39,13 +39,17 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Holocaust”
 
-How the Nazis murdered the European Jews, based on sources and testimony, without pictures of violence.
+How the Nazis murdered the Jews of Europe: with sources and testimony, without pictures of violence.
 
 ### From loss of rights to mass murder
 
-**Key question: How did loss of rights become mass murder, and what do survivors tell us?**
+**Key question: How did loss of rights turn into mass murder, and what do survivors tell us?**
 
-The timeline shows the years of this chapter. The mass murder of the European Jews is called the **Holocaust** or **Shoah**. The perpetrators called it the "final solution to the Jewish question". That is a cover word. It is meant to hide the murder. We always put it in quotation marks.
+First the Nazis took away the rights of Jews. Later they murdered millions of them. This mass murder is called the **Holocaust** or **Shoah**.
+
+The perpetrators called their plan the "final solution to the Jewish question". That is a cover word: it is meant to hide the murder. So we always put it in quotation marks.
+
+What happened when? The timeline answers this question.
 
 - **Holocaust (Shoah)**: The mass murder by the Nazis of about six million European Jews. "Shoah" is the Hebrew word for it.
 
@@ -53,43 +57,59 @@ Interactive: Timeline with seven boxes, one for each year from 1939 to 1945. Mar
 
 **Remember: Words on this page**
 
-- **ghetto**: A closed-off part of a city into which the Germans shut Jews.
-- **killing centre**: A camp built to murder people.
-- **death march**: Prisoners were driven away on foot. Many died on the way.
+- **ghetto**: A closed-off part of a city. The Germans forced Jews to live there.
+- **deportation**: the state takes people to another place by force.
+- **SS**: A Nazi organisation. It guarded the camps and carried out the mass murder.
+- **killing centre**: A camp used to murder people.
+- **death march**: The perpetrators drove prisoners away on foot. Many died on the way.
 - **USHMM**: The Holocaust museum of the USA in Washington. It collects sources and numbers.
 
 ### How it happened
 
-The path to mass murder had several stages:
+**What the perpetrators wanted.** The Nazis were **antisemites**, people who hate Jews. They claimed that Jews were a foreign "race" and enemies of the Germans. None of this is true. Still, their aim was a Reich without Jews.
+
+**From driving out to killing.** At first the Nazis pushed Jews to emigrate. In 1939 the war began. The Germans conquered countries where millions of Jews lived, and emigration became almost impossible. Nobody forced the perpetrators to murder. They wanted to get rid of the Jews at any price. When driving them out was hardly possible any more, they decided to kill them.
+
+**The situation of the persecuted.** Jews wanted to survive and to protect their families. But they had hardly any way out, because the perpetrators guarded them, took their property and locked them up.
+
+Which stages led to mass murder, and how did it end? This list shows it:
 
 - **Ghettos:** From October 1939 the Germans shut Jews in Poland into ghettos, first in Piotrków Trybunalski. The USHMM counts more than 1,300 ghettos.
-- **Mass shootings:** After the attack on the Soviet Union in June 1941, **Einsatzgruppen** (killing squads of the SS and the police) killed people behind the front. The USHMM writes of well over a million civilians killed.
+- **Mass shootings:** In June 1941 Germany attacked the Soviet Union. Behind the front, **Einsatzgruppen** (killing squads of the SS and the police) murdered people. The USHMM writes of well over a million civilians killed.
 - **Deportations:** From 15 October 1941 trains carried Jews from the German Reich to the East, first to Łódź.
-- **Wannsee Conference:** On 20 January 1942 senior officials met in Berlin to discuss organising the "final solution".
-- **Killing centres:** In five camps the perpetrators murdered people systematically.
+- **Wannsee Conference:** On 20 January 1942 senior officials met in Berlin and planned how to organise the "final solution".
+- **Killing centres:** In five camps the perpetrators murdered people according to plan.
 - **Liberation:** On 27 January 1945 the Red Army (the army of the Soviet Union) liberated Auschwitz. Before that, the perpetrators drove many prisoners on death marches.
 
 Sources: USHMM, Ghettos, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/ghettos); USHMM, Einsatzgruppen, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen); USHMM, Deportations, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/deportations-to-killing-centers).
 
 ### Source: The Wannsee Conference minutes
 
+How did the perpetrators plan the murder? Minutes show it, that is, the written record of a meeting. In January 1942 senior officials met at the Wannsee in Berlin. The murder had already begun. Now government offices and the SS were to work together.
+
 > In place of emigration, a further possible solution has now appeared, after prior approval by the Führer: the evacuation of the Jews to the East.
 >
 > – Participants of the Wannsee Conference, minutes, Minutes of the Wannsee Conference, 20 January 1942 (Political Archive of the Foreign Office) (English - own translation), 1942
 
-Source card for the Wannsee minutes:
-- **What?** | Minutes of a meeting, edited by Adolf Eichmann.
-- **Who?** | Senior officials from state and SS, chaired by Reinhard Heydrich.
-- **When?** | 20 January 1942 in a villa at the Wannsee in Berlin.
-- **For whom?** | Only for the participants. It was secret.
-- **Why?** | The ministries were to organise the mass murder of the European Jews together. The minutes use cover words such as "evacuation".
-- **Remnant or tradition?** | Remnant: only one copy survives. It is a perpetrators' document.
+Who wrote this source, when and why? The source card answers these questions.
 
-"Evacuation" sounds like rescue. What was meant was deportation to death. Such cover words ("resettlement", "labour deployment") were meant to deceive the victims and relieve the perpetrators of guilt. So we always examine them carefully.
+'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
+
+Source card for the Wannsee minutes:
+- **What?** | Minutes of a meeting. Adolf Eichmann, an SS officer, edited them.
+- **Who?** | Senior officials from the state and the SS. Reinhard Heydrich, a leader in the SS, chaired the meeting.
+- **When?** | 20 January 1942, in a villa at the Wannsee in Berlin.
+- **For whom?** | Only for the participants and their offices. It was secret.
+- **Why?** | The ministries were to organise the mass murder of the European Jews together. The minutes hide this behind cover words such as "evacuation".
+- **Remnant or tradition?** | Remnant: it was made as part of the crime itself. Only one copy survives. It is a perpetrators' document.
+
+**The cover word "evacuation".** It sounds like rescue, because people are usually evacuated out of danger. But what was meant was deportation to death. Such cover words ("resettlement", "labour deployment") were meant to deceive the victims. They were also meant to relieve the perpetrators of guilt. So we examine them closely.
 
 ### The five killing centres
 
-The USHMM names five killing centres. They served murder; Auschwitz was also a forced-labour camp. The numbers are estimates by the USHMM.
+In five camps the perpetrators murdered especially large numbers of people. The USHMM calls them killing centres because they served murder. Auschwitz was also a forced-labour camp.
+
+Which camps were they, when did the killing take place there, and how many Jews died? The table gives name, period and number. The numbers are estimates by the USHMM.
 
 Killing centres and murdered Jews (USHMM estimate):
 - Camp | Period | Murdered Jews
@@ -99,39 +119,55 @@ Killing centres and murdered Jews (USHMM estimate):
 - Treblinka | Jul. 1942 to Sep. 1943 | about 925,000
 - Auschwitz-Birkenau | Mar. 1942 to Oct./Nov. 1944 | about 1 million
 
-Together that is about 2.7 million Jews, almost half of all those murdered. In total the USHMM says about **six million** Jewish men, women and children were murdered. At least 1.3 million people were taken to Auschwitz. The Auschwitz Memorial names about 1.1 million dead, of them about one million Jews, and also about 70,000 Poles, about 21,000 Sinti and Roma and about 15,000 Soviet prisoners of war.
+**The numbers in context.** In the five camps about 2.7 million Jews died in total. That is almost half of all those murdered. The others died, for example, in shootings or in the ghettos. In total, the USHMM says, about **six million** Jewish men, women and children were murdered.
+
+**Auschwitz.** At least 1.3 million people were taken to Auschwitz. The Auschwitz Memorial names about 1.1 million dead. About one million of them were Jews. About 70,000 Poles, about 21,000 Sinti and Roma and about 15,000 Soviet prisoners of war also died there.
 
 Sources: USHMM, Killing Centers, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/killing-centers-an-overview); USHMM, Auschwitz, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/auschwitz); Auschwitz Memorial, [auschwitz.org](https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-number-of-victims/); USHMM, Documenting Numbers of Victims, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution).
 
 ### Testimony of survivors
 
-The Germans set up the Vilna ghetto (today Vilnius) in 1941. The poet **Abraham Sutzkever** (real) lived there. On 27 February 1946 he gave testimony as a witness before the International Military Tribunal in Nuremberg. The court tried the crimes of the major war criminals. Before that he described the death of his child in the ghetto. The quotation survives in English in the transcript. The German version is our own translation.
+**Abraham Sutzkever in the Vilna ghetto.** The perpetrators' source does not show what the persecuted lived through. That is why we need the testimony of survivors. In 1941 the Germans set up a ghetto in Vilna (today Vilnius). The poet **Abraham Sutzkever** (real) lived there.
+
+**Sutzkever in court.** After the war the victorious powers put the most important people responsible on trial, the **major war criminals**. They wanted to punish the perpetrators and prove their crimes. The court was called the International Military Tribunal and sat in Nuremberg. On 27 February 1946 Sutzkever testified there as a witness, so that the world learned what had happened. First he described the death of his child in the ghetto. Then he spoke about his mother. His words are in the transcript in English. The German version is our own translation.
 
 > On the next day I went to my mother in the ghetto, and I found her room empty. A prayer book was still open on the table and a glass of tea, not yet touched.
 >
 > – Abraham Sutzkever, witness, Testimony before the International Military Tribunal, Nuremberg, 27 February 1946, 1946
 
+**What happened to his mother.** Sutzkever went on to testify: in the night the Germans had seized all the people in the house and taken them to Ponary. Ponary is near Vilna. There the perpetrators shot Jews. Later a cartload of shoes of those shot was brought into the ghetto. Among them Sutzkever recognised his mother's shoes.
+
+Who testified here, when and for what purpose? The source card answers these questions.
+
 Source card for Sutzkever's testimony:
-- **What?** | Testimony in court, preserved in English in the transcript.
+- **What?** | Testimony in court. The transcript gives it in English.
 - **Who?** | Abraham Sutzkever, poet and survivor of the Vilna ghetto.
 - **When?** | 27 February 1946, after the war.
-- **For whom?** | For the court and the public; the transcript was published.
-- **Why?** | The court was to prove the crimes with witnesses.
-- **Remnant or tradition?** | Remnant: a court transcript from 1946. The English translation comes from the transcript.
+- **For whom?** | For the court and the public. The transcript was published.
+- **Why?** | The court wanted to prove the crimes with witnesses.
+- **Remnant or tradition?** | Both: the transcript is a remnant of the trial. Sutzkever's account in it is a tradition, because he tells it so that others learn of it.
 
-And Margot's family? Her mother Auguste went to the police in early 1943 to stay with her son Ralph. Neighbours brought Margot this message. Auguste and Ralph were deported to Auschwitz on 29 January 1943 and murdered. Margot lived underground. In spring 1944 she was arrested and on 16 June 1944 taken to Theresienstadt. There she lived through the end of the war. In 1946 she emigrated to New York.
+**Margot's family.** And what happened to Margot Bendheim and her family in Berlin? She was later called Margot Friedländer. In early 1943 her brother Ralph was arrested. Their mother Auguste did not want to leave him alone. So she went to the police. Neighbours brought Margot her message:
 
 > I am going with Ralph, wherever that may be. Try to make your life.
 >
-> – Auguste Bendheim, passed on orally to Margot Friedländer, Margot Friedländer with Malin Schwerdtfeger: Versuche, dein Leben zu machen, prologue, p. 13 of the excerpt (bpb); first edition Rowohlt 2008 (publisher and edition to be checked before publication); English - own translation, 2008
+> – Auguste Bendheim, passed on orally to Margot Friedländer, Margot Friedländer with Malin Schwerdtfeger: Versuche, dein Leben zu machen, prologue, p. 13 of the excerpt (bpb); first edition Rowohlt Berlin 2008; English - own translation, 2008
+
+Who passed these words on, and when were they written down? The source card answers these questions.
 
 Source card for the mother's message:
 - **What?** | A message passed on orally, later written down in a book.
-- **Who?** | Margot Friedländer, with the author Malin Schwerdtfeger. She reports her mother's words.
+- **Who?** | Margot Friedländer, with the author Malin Schwerdtfeger. Margot reports her mother's words.
 - **When?** | Spoken in January 1943, published in 2008.
 - **For whom?** | For Margot, later for readers.
-- **Why?** | Margot later told schools about her family so that the memory remains.
-- **Remnant or tradition?** | Tradition: it is a memory written down decades later.
+- **Why?** | The mother wanted her daughter to go on living. Margot later told schools about her family so that the memory remains.
+- **Remnant or tradition?** | Tradition: a memory written down decades later.
+
+**What became of the family.** Auguste and Ralph were deported to Auschwitz on 29 January 1943 and murdered. Margot wanted to survive. So she lived underground, that is, in hiding. In spring 1944 she was arrested nevertheless. On 16 June 1944 the perpetrators took her to Theresienstadt, a ghetto near Prague. There she lived to see the end of the war. In 1946 she emigrated to New York.
+
+**Looking on.** The deportations did not happen unnoticed. Still, many Germans looked away. Some were afraid of being punished themselves. Some did not care what happened to the persecuted. Others shared the hatred of Jews that the state had been spreading for years in its **propaganda** (advertising for its own views). Some also gained from it, for example a flat that had become empty.
+
+**Helping.** Only a few helped and hid persecuted people. They risked harsh punishment. They helped anyway, out of compassion, friendship or conviction.
 
 ### Exercises
 
@@ -146,17 +182,17 @@ Source card for the mother's message:
 - Task: The minutes speak of the "evacuation of the Jews to the East". What does this word hide?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Deportation to camps in the East in which people were murdered. – Correct. According to the minutes evacuation took the place of emigration, as a step in the "final solution".
-  - ✗ A resettlement to villages in the East where Jews were to make a new start. – That was the perpetrators' promise. What was meant was death, not a new start.
-  - ✗ A voluntary emigration to countries that took in Jews. – The minutes say precisely that evacuation takes the place of emigration.
+  - ✓ Deportation to camps in the East in which people were murdered. – Correct. According to the minutes "evacuation" took the place of emigration. It was a step in the "final solution".
+  - ✗ A resettlement to villages in the East where Jews were to make a new start. – That is how the perpetrators presented it, in order to deceive. What was meant was death, not a new start.
+  - ✗ A voluntary emigration to countries that took in Jews. – The minutes say the opposite: "evacuation" takes the place of emigration.
   - ✗ A rescue from cities hit by the bombs of the Allies. – The minutes name no such aim. They are about the plan of the "final solution".
 - Solution: Deportation to camps in the East in which people were murdered.
-- Explanation: Cover words of the perpetrators hide the murder. You see through them when you compare the source with what happened later.
+- Explanation: The perpetrators used cover words to hide the murder. You see through them when you compare the source with what really happened.
 - Link: [../?via=tutor#evakuierung](../?via=tutor#evakuierung)
 
 ### Exercise ablauf-ordnen
 
-- Task: Put these stages on the path to mass murder in order, from earliest to latest.
+- Task: Put the steps in order, from earliest to latest.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The first ghetto in Poland is set up., 2. Einsatzgruppen begin mass shootings behind the front in the East., 3. The systematic deportations from the Reich to the East begin., 4. Senior officials discuss the organisation of the "final solution" in Berlin., 5. The Red Army (the army of the Soviet Union) liberates Auschwitz.
 - Explanation: The order: first ghetto in October 1939, Einsatzgruppen from June 1941, systematic deportations from 15 October 1941, Wannsee Conference on 20 January 1942, liberation of Auschwitz on 27 January 1945.
@@ -164,13 +200,13 @@ Source card for the mother's message:
 
 ### Exercise zeugnis-lesen
 
-- Task: Two testimonies stand on this page: Abraham Sutzkever's statement and Auguste Bendheim's message. What applies to both?
+- Task: You have read two testimonies: Abraham Sutzkever's statement and Auguste Bendheim's message. What applies to both?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ They show the view of people who were persecuted. – Correct. This view is missing from the perpetrators' minutes.
-  - ✓ They were said or written down only later than the events themselves. – Correct. Sutzkever testified in 1946, Margot's book appeared in 2008. With testimony you therefore ask: when did it arise?
+  - ✓ They were said or written down only later than the events themselves. – Correct. Sutzkever testified in 1946, Margot's book appeared in 2008. So with testimony you ask: when was it made?
   - ✗ They were written by the perpetrators to calm the victims. – Sutzkever and Margot were persecuted people. Nobody wanted to calm them.
   - ✗ They were secretly written down during the murders. – The statement was made in court in 1946, the message was later recorded in a book.
 - Solution: They show the view of people who were persecuted.; They were said or written down only later than the events themselves.
-- Explanation: A source gains when you ask who wrote it, when and why. This holds for perpetrators' sources and for victims' testimonies.
+- Explanation: You understand a source better when you ask who wrote it, when and why. This holds for the perpetrators' sources and for the victims' testimony.
 - Link: [../?via=tutor#zeugnis-lesen](../?via=tutor#zeugnis-lesen)

@@ -39,17 +39,17 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/geschichte/c/ns-ideologie/, https://lernapps.net/apps/map/geschichte/c/ermaechtigungsgesetz/, https://lernapps.net/apps/map/geschichte/c/terror-und-verfolgung/, https://lernapps.net/apps/map/geschichte/c/juden-im-19-jahrhundert/
 
-A reminder of the basics this chapter builds on.
+What you should already know before you read this chapter.
 
 **Remember: Note**
 
-This chapter is about the exclusion, loss of rights and persecution of people, and about murder; it shows no pictures of the dead or of violence.
+This chapter tells how people were excluded, deprived of their rights, persecuted and murdered. It shows no pictures of the dead or of violence.
 
 ### Can you do this already?
 
-- **Nazi ideology:** I can explain the basic ideas of Nazi ideology, for example "racial doctrine", "leader principle" and "national community".
-- **Enabling Act:** I can explain how the Nazis abolished democracy and the rule of law in 1933 with the Enabling Act.
-- **Terror against political opponents:** I can explain how the Nazi state persecuted opponents with terror, secret police and concentration camps.
-- **Jews in the 19th century:** I can describe how Jews gained equal rights in the 19th century and how, at the same time, a new antisemitism arose.
+- **Nazi ideology:** I can explain what the Nazis believed in, for example "racial doctrine", "leader principle" and "national community".
+- **Enabling Act:** I can explain how the Nazis used this law in 1933 to abolish democracy and the rule of law.
+- **Terror against political opponents:** I can explain how the Nazi state persecuted its opponents with terror, secret police and concentration camps.
+- **Jews in the 19th century:** I can describe how they gained equal rights and how a new antisemitism (hatred of Jews) arose all the same.
 
-Words such as "racial doctrine" and "national community" are words of the perpetrators. They always appear in quotation marks in this explainer.
+"Racial doctrine", "leader principle" and "national community" are words of the perpetrators. That is why they always appear in quotation marks here.

@@ -39,49 +39,62 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Was ist Antisemitismus?“
 
-Was Antisemitismus ist und wie er 1933 zum Staatsprogramm wurde, an einem Gesetz gezeigt.
+Was Antisemitismus ist und wie der Staat ihn 1933 zu seiner Politik machte. Ein Gesetz zeigt es.
 
 ### Die Zeit, um die es geht
 
 **Leitfrage: Was ist Antisemitismus – und warum wurde er 1933 zur Politik des Staates?**
 
-Margot Bendheim war 1933 elf Jahre alt. Sie ging in Berlin auf die Jüdische Mittelschule, und sie ist eine echte Person. Ihr Leben änderte sich ab 1933, weil Politik gegen Jüdinnen und Juden zum Handeln des Staates wurde. Der Zeitstrahl zeigt, wo die Jahre liegen, von denen wir erzählen.
+Margot Bendheim war 1933 elf Jahre alt. Sie ging in Berlin auf die Jüdische Mittelschule. Margot ist eine echte Person.
+
+Ab 1933 änderte sich ihr Leben. Denn die neue Regierung bekämpfte Jüdinnen und Juden jetzt mit der Macht des Staates.
+
+Wann geschah das, wovon wir erzählen? Das zeigt der Zeitstrahl.
 
 Interaktiv: Zeitstrahl der NS-Zeit mit 13 Kästchen, eines für jedes Jahr von 1933 bis 1945. Eingetragen sind: 1933 Hitler wird Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende.
 
 **Merke: Wörter auf dieser Seite**
 
 - **Reichskanzler**: Der Chef der Regierung im Deutschen Reich.
-- **Machtübernahme**: So nennt man, dass die Nationalsozialisten 1933 an die Regierung kamen und bald alle Macht hatten.
-- **Propaganda**: Absichtliche Beeinflussung der Menschen mit einseitigen oder falschen Aussagen.
+- **Machtübernahme**: 1933 kamen die Nationalsozialisten an die Regierung und hatten bald alle Macht.
 
 ### Antisemitismus: Was heißt das?
 
-**Antisemitismus** ist Hass auf Jüdinnen und Juden und Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind. Der Hass hat nichts mit dem zu tun, was ein einzelner Mensch tut. Judenfeindschaft gab es lange vor den Nationalsozialisten. Im 19. Jahrhundert entstand ein neuer Antisemitismus, der Menschen angeblich nach ihrer „Rasse“ ordnete. Die Nationalsozialisten machten daraus ihre Politik.
+**Antisemitismus** ist Hass auf Jüdinnen und Juden. Dazu gehören Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind. Was ein einzelner Mensch tut, spielt dabei keine Rolle.
 
-In der NS-Ideologie stand der Hass auf Juden im Mittelpunkt. Die Nationalsozialisten behaupteten, Juden seien schuld an Not und Krieg. Das war erfunden. Das Wort „Rasse“ setzen wir in Anführungszeichen, weil es keine menschlichen „Rassen“ gibt.
+Judenfeindschaft gab es schon lange vor den Nationalsozialisten. Im 19. Jahrhundert entstand außerdem ein neuer Antisemitismus. Er teilte Menschen angeblich nach ihrer „Rasse“ ein. Die Nationalsozialisten übernahmen diese Idee. Das Wort „Rasse“ setzen wir in Anführungszeichen, weil es keine menschlichen „Rassen“ gibt.
+
+**Warum machten die Nationalsozialisten den Hass zur Politik?** Nach dem verlorenen Ersten Weltkrieg und in der Wirtschaftskrise ging es vielen Menschen schlecht. Viele suchten einen Schuldigen. Die Nationalsozialisten behaupteten, Jüdinnen und Juden seien schuld an Not und Krieg. Das war erfunden. Aber die Behauptung half ihnen, Anhänger zu gewinnen. Viele von ihnen glaubten auch selbst an die „Rassenlehre“: die falsche Idee, dass es wertvollere und weniger wertvolle Menschen-„Rassen“ gibt. Als sie 1933 regierten, wollten sie Jüdinnen und Juden aus dem Leben in Deutschland verdrängen.
+
+**Wie ging es den Verfolgten?** Viele Jüdinnen und Juden fühlten sich als Deutsche. Viele jüdische Männer hatten im Ersten Weltkrieg für Deutschland gekämpft. Sie dachten: Wer für Deutschland gekämpft hat, dem wird Deutschland nichts Schlimmes tun. Deshalb hofften viele zuerst, dass die Verfolgung bald vorbeigehen würde.
 
 - **Antisemitismus**: Hass auf Jüdinnen und Juden und Vorurteile gegen sie, nur weil sie Jüdinnen und Juden sind.
 
 ### Quelle: Das Berufsbeamtengesetz
 
-Am 7. April 1933 erließ die neue Regierung ein Gesetz mit einem langen Namen: das „Gesetz zur Wiederherstellung des Berufsbeamtentums“. Es sah harmlos aus. Aber es richtete sich gegen Jüdinnen und Juden und gegen politische Gegner. Wer Beamter war, arbeitete für den Staat, zum Beispiel als Lehrer, Richter oder Beamter in einem Amt.
+Kurz nach der Machtübernahme traf der Hass Menschen mit Berufen beim Staat. Am 7. April 1933 erließ die neue Regierung das „Gesetz zur Wiederherstellung des Berufsbeamtentums“.
+
+Beamte arbeiten für den Staat, zum Beispiel als Lehrer, als Richter oder in einem Amt. Der Name des Gesetzes klang harmlos. Aber das Gesetz richtete sich gegen Jüdinnen und Juden und gegen politische Gegner. Die Regierung wollte im Staatsdienst nur Menschen haben, die sie für verlässlich hielt.
 
 > Beamte, die nicht arischer Abstammung sind, sind in den Ruhestand (§§ 8 ff.) zu versetzen; …
 >
 > – Die Reichsregierung, Gesetz zur Wiederherstellung des Berufsbeamtentums, § 3 Absatz 1, Reichsgesetzblatt 1933, Teil I, S. 175, 1933
 
+Wer hat dieses Gesetz wann, für wen und warum geschrieben? Das beantwortet das Quellenkärtchen. ‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
+
 Quellenkärtchen zum Berufsbeamtengesetz:
-- **Was?** | Ein Gesetz mit einer Regel für Beamte.
+- **Was?** | Ein Gesetz mit neuen Regeln für Beamte.
 - **Wer?** | Die Reichsregierung unter Reichskanzler Hitler.
 - **Wann?** | 7. April 1933, wenige Wochen nach der Machtübernahme.
-- **Für wen?** | Für die Beamten im Reich. Als Gesetz war es für alle öffentlich.
-- **Warum?** | Die Regierung wollte Jüdinnen und Juden und politische Gegner aus dem Staatsdienst entfernen. Der Name „Wiederherstellung“ verschleiert das.
+- **Für wen?** | Für die Beamten im Deutschen Reich. Als Gesetz konnte es jeder lesen.
+- **Warum?** | Die Regierung wollte Jüdinnen und Juden und politische Gegner aus dem Staatsdienst drängen. Das Wort „Wiederherstellung“ verbirgt das.
 - **Überrest oder Tradition?** | Überrest: der Gesetzestext selbst.
 
-„Nicht arischer Abstammung“ ist eine Wendung der Täter. Gemeint waren Jüdinnen und Juden. Ob jemand „arisch“ war, hing nicht von ihm selbst ab, sondern von seinen Vorfahren. Es gab Ausnahmen, zum Beispiel für Frontkämpfer (Männer, die im Ersten Weltkrieg an der Front gekämpft hatten). Auch das zeigt: Es ging um Herkunft, nicht um Leistung im Beruf.
+**Was bedeutet „nicht arischer Abstammung“?** Diese Wendung stammt von den Tätern. Gemeint waren Jüdinnen und Juden. Ob jemand als „arisch“ galt, hing nicht von seinem Verhalten ab, sondern von seinen Vorfahren.
 
-- **„Arier“**: Ein Wort der Nazi-Ideologie. Es sollte angeblich „reinrassige“ Deutsche bezeichnen. Wissenschaftlich ist es unsinnig.
+Es gab Ausnahmen, zum Beispiel für Frontkämpfer. Das waren Männer, die im Ersten Weltkrieg an der Front gekämpft hatten. Für alle anderen zählte allein die Herkunft, nicht die Leistung im Beruf.
+
+- **„Arier“**: Ein Wort der Täter. Es sollte angeblich „reinrassige“ Deutsche bezeichnen. Die Wissenschaft zeigt: Das ist Unsinn.
 
 ### Übung
 
@@ -91,15 +104,15 @@ Quellenkärtchen zum Berufsbeamtengesetz:
 
 ### Aufgabe gesetz-grund
 
-- Aufgabe: Was zeigt der Gesetzestext über die Gründe für die Entlassung der Beamten?
+- Aufgabe: Was zeigt der Gesetzestext darüber, warum Beamte gehen mussten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf. – Richtig. Der Text nennt nur die Abstammung. Wer entlassen wurde, hatte nichts falsch gemacht.
-  - ✗ Die Regierung wollte Platz für besser ausgebildete Beamte schaffen. – Von Ausbildung steht nichts im Text. Der Grund ist die angebliche Abstammung.
+  - ✓ Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf. – Richtig. Der Text nennt nur die Abstammung. Wer deshalb gehen musste, hatte nichts falsch gemacht.
+  - ✗ Die Regierung wollte Platz für besser ausgebildete Beamte schaffen. – Von Ausbildung steht nichts im Text. Er nennt als Grund die angebliche Abstammung.
   - ✗ Beamte, die Fehler bei der Arbeit gemacht hatten, sollten ihre Stelle verlieren. – Von Fehlern steht nichts im Text. Es geht um die Herkunft, nicht um die Arbeit.
   - ✗ Beamte, die sich gegen die Regierung äußerten, sollten in den Ruhestand gehen. – Politische Gegner traf ein anderer Paragraf des Gesetzes. Dieser Absatz betrifft die Abstammung.
 - Lösung: Die Abstammung der Beamten entschied, nicht ihre Leistung im Beruf.
-- Erklärung: Antisemitismus macht Menschen zu einer Gruppe und straft sie für das, was sie angeblich sind, nicht für das, was sie tun.
+- Erklärung: Antisemiten behandeln alle Jüdinnen und Juden als eine Gruppe. Sie bestrafen Menschen dafür, was sie angeblich sind, nicht dafür, was sie tun.
 - Link: [../?via=tutor#gesetz-grund](../?via=tutor#gesetz-grund)
 
 ### Aufgabe taeterwoerter
@@ -107,5 +120,5 @@ Quellenkärtchen zum Berufsbeamtengesetz:
 - Aufgabe: Ordne die Wörter der Täter der Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „nicht arischer Abstammung“ – Ein Wort der Täter für Jüdinnen und Juden.; „Wiederherstellung des Berufsbeamtentums“ – Ein Name, der die Entlassungen harmlos klingen lässt.; „Rasse“ als Ordnung der Menschen – Eine erfundene Einteilung der Menschen.
-- Erklärung: Die Täter wählten Wörter, die Verfolgung harmlos oder wissenschaftlich klingen ließen. Darum prüfen wir Wörter und setzen sie in Anführungszeichen.
+- Erklärung: Die Täter wählten Wörter, mit denen Verfolgung harmlos oder wissenschaftlich klang. Darum prüfen wir solche Wörter und setzen sie in Anführungszeichen.
 - Link: [../?via=tutor#taeterwoerter](../?via=tutor#taeterwoerter)

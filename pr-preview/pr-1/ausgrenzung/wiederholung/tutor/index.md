@@ -39,17 +39,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/ns-ideologie/, https://lernapps.net/apps/map/geschichte/c/ermaechtigungsgesetz/, https://lernapps.net/apps/map/geschichte/c/terror-und-verfolgung/, https://lernapps.net/apps/map/geschichte/c/juden-im-19-jahrhundert/
 
-Wiederholung der Grundlagen, auf denen dieses Kapitel aufbaut.
+Was du schon können solltest, bevor du dieses Kapitel liest.
 
 **Merke: Hinweis**
 
-Dieses Kapitel handelt von der Ausgrenzung, Entrechtung und Verfolgung von Menschen und von Mord; es zeigt keine Bilder von Toten oder von Gewalt.
+Dieses Kapitel erzählt, wie Menschen ausgegrenzt, entrechtet, verfolgt und ermordet wurden. Es zeigt keine Bilder von Toten oder von Gewalt.
 
 ### Kannst du das schon?
 
-- **NS-Ideologie:** Ich kann die Grundgedanken der NS-Ideologie erklären, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.
-- **Ermächtigungsgesetz:** Ich kann erklären, wie die Nationalsozialisten 1933 mit dem Ermächtigungsgesetz die Demokratie und den Rechtsstaat abschafften.
-- **Terror gegen politische Gegner:** Ich kann erklären, wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte.
-- **Juden im 19. Jahrhundert:** Ich kann beschreiben, wie Juden im 19. Jahrhundert gleiche Rechte erhielten und zugleich ein neuer Antisemitismus entstand.
+- **NS-Ideologie:** Ich kann erklären, woran die Nationalsozialisten glaubten, zum Beispiel „Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“.
+- **Ermächtigungsgesetz:** Ich kann erklären, wie die Nationalsozialisten 1933 mit diesem Gesetz die Demokratie und den Rechtsstaat abschafften.
+- **Terror gegen politische Gegner:** Ich kann erklären, wie der NS-Staat seine Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte.
+- **Jüdinnen und Juden im 19. Jahrhundert:** Ich kann beschreiben, wie sie gleiche Rechte erhielten und wie trotzdem ein neuer Antisemitismus (Hass auf Jüdinnen und Juden) entstand.
 
-Wörter wie „Rassenlehre“ und „Volksgemeinschaft“ sind Wörter der Täter. Sie stehen in diesem Explainer immer in Anführungszeichen.
+„Rassenlehre“, „Führerprinzip“ und „Volksgemeinschaft“ sind Wörter der Täter. Deshalb stehen sie hier immer in Anführungszeichen.

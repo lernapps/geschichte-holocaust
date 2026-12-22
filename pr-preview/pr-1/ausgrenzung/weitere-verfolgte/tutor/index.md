@@ -39,40 +39,50 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Weitere verfolgte Gruppen“
 
-Drei Lebenswege von Menschen, die als Sinti, als Kind in der NS-Psychiatrie oder als Zeuge Jehovas verfolgt wurden, und ein Urteil zum Kapitel.
+Drei Lebenswege: ein Kind in der NS-Psychiatrie, eine Sintezza und ein Zeuge Jehovas. Am Ende urteilst du über das Kapitel.
 
-### Nicht nur Juden wurden verfolgt
+### Nicht nur Jüdinnen und Juden wurden verfolgt
 
 **Leitfrage: Wie wurde aus Ausgrenzung Verfolgung, und wen traf sie?**
 
-Die Nationalsozialisten verfolgten viele Gruppen. Sie ordneten Menschen in Gruppen und sagten, manche seien „minderwertig“. Das Wort ist ein Wort der Täter. Es ist falsch. Hier lernst du drei Menschen kennen, die in drei verschiedenen Gruppen verfolgt wurden. Alle drei sind echte Menschen. Wir erzählen nur, was Quellen belegen.
+Die Nationalsozialisten verfolgten nicht nur Jüdinnen und Juden. Sie wollten eine „Volksgemeinschaft“, in die nur passte, wer nach ihrer Meinung „gesund“, „arisch“ und gehorsam war. Alle anderen grenzten sie aus. Manche nannten sie „minderwertig“, also weniger wert. Das ist ein Wort der Täter, und es ist falsch.
+
+Hier lernst du drei Menschen aus drei verfolgten Gruppen kennen. Alle drei sind echte Menschen. Wir erzählen nur, was Quellen belegen.
 
 **Merke: Wörter auf dieser Seite**
 
 - **Sinti, Roma, Jenische**: Gruppen von Menschen, die seit Jahrhunderten in Europa leben.
 - **Zeugen Jehovas**: Eine christliche Glaubensgemeinschaft.
 - **Konzentrationslager**: Ein Lager, in dem der Staat Menschen ohne Urteil einsperrte.
-- **Heil- und Pflegeanstalt**: Eine Einrichtung für kranke Menschen und Menschen mit seelischen Leiden.
+- **Heil- und Pflegeanstalt**: Ein Heim für kranke Menschen und Menschen mit seelischen Leiden.
+- **Kriegsdienst**: Der Dienst als Soldat im Krieg.
+- **SS**: Eine besonders brutale Organisation der Nationalsozialisten. Sie führte die Konzentrationslager.
 
 ### Ernst Lossa, ein Junge in der NS-Psychiatrie
 
-**Ernst Lossa** wurde am 1. November 1929 in Augsburg geboren. Er gehörte zur Minderheit der Jenischen. Seine Mutter starb 1933, sein Vater kam 1939 im Konzentrationslager um. Ernst wuchs in Kinderheimen auf. 1942 kam er in die Heil- und Pflegeanstalt Kaufbeuren, im Mai 1943 nach Irsee. Dort wurde er am 9. August 1944 ermordet. Er war 14 Jahre alt.
+**Ein Junge aus Augsburg.** **Ernst Lossa** wurde am 1. November 1929 in Augsburg geboren. Er gehörte zur Minderheit der Jenischen. Seine Mutter starb 1933. Sein Vater wurde mehrmals eingesperrt, auch in Konzentrationslagern. Er starb 1942 im Konzentrationslager Flossenbürg. Ernst wuchs in Kinderheimen auf. 1942 kam er in die Heil- und Pflegeanstalt Kaufbeuren, im Mai 1943 nach Irsee. Dort wurde er am 9. August 1944 ermordet. Er war 14 Jahre alt.
 
-Die Täter stempelten Ernst als „unerziehbar“ ab. Er war nicht behindert. Die Nationalsozialisten nannten kranke und behinderte Menschen „lebensunwertes Leben“. Das ist ein Wort der Täter. Es ist falsch und menschenverachtend. Bis August 1941 ermordeten sie in sechs Tötungsanstalten über 70.000 Menschen. Dieser Mordplan hieß später „Aktion T4“, ein Name nach der Berliner Adresse der Planer. Ernst wurde danach in der zweiten Phase der Krankenmorde ermordet.
+**Warum wurde er ermordet?** Die Täter stempelten Ernst als „unerziehbar“ ab, als ein Kind, das man angeblich nicht erziehen kann. Er war nicht behindert.
 
-Seit 2009 erinnert ein Stolperstein an Ernst Lossa. In Augsburg ist seit 2007 eine Straße nach ihm benannt. Quelle: Wikipedia, Ernst Lossa, [de.wikipedia.org](https://de.wikipedia.org/wiki/Ernst_Lossa); Wikipedia, Aktion T4, [de.wikipedia.org](https://de.wikipedia.org/wiki/Aktion_T4).
+**Die Krankenmorde.** Die Nationalsozialisten nannten kranke und behinderte Menschen „lebensunwertes Leben“. Das ist ein Wort der Täter. Es ist falsch und menschenverachtend. Die Täter sahen in diesen Menschen eine Last, die Geld kostet, und wollten ein „gesundes Volk“. Bis August 1941 ermordeten sie in sechs Tötungsanstalten über 70.000 Menschen. Dieser Mordplan hieß später „Aktion T4“, nach der Berliner Adresse der Planer. Danach gingen die Morde in Anstalten weiter. In dieser zweiten Phase wurde auch Ernst ermordet.
+
+**Erinnerung.** Seit 2009 erinnert ein Stolperstein an Ernst Lossa, ein kleiner Gedenkstein im Gehweg. In Augsburg ist seit 2007 eine Straße nach ihm benannt. Quelle: Wikipedia, Ernst Lossa, [de.wikipedia.org](https://de.wikipedia.org/wiki/Ernst_Lossa); Wikipedia, Aktion T4, [de.wikipedia.org](https://de.wikipedia.org/wiki/Aktion_T4); Bezirk Schwaben, Ernst Lossa, [bezirk-schwaben.de](https://bezirk-schwaben.de/media/11999/flyer_ernst_lossa.pdf).
 
 ### Zilli Schmidt, eine Sintezza
 
-**Zilli Schmidt** wurde am 10. Juli 1924 geboren. Sie war eine Sintezza, eine Frau aus der Gruppe der Sinti. Im Juni 1942 wurde sie in Straßburg verhaftet. Im März 1943 kam sie nach Auschwitz-Birkenau. Ihre Eltern, ihre Schwester und ihre Tochter Gretel wurden im August 1944 ermordet. Im Februar 1945 gelang ihr die Flucht. Sie starb 2022 in Mannheim.
+**Ihr Leben.** **Zilli Schmidt** wurde am 10. Juli 1924 geboren. Sie war eine Sintezza, eine Frau aus der Gruppe der Sinti. Im Juni 1942 wurde sie in Straßburg verhaftet. Im März 1943 kam sie nach Auschwitz-Birkenau, in ein Konzentrations- und Vernichtungslager. Am 2. August 1944 brachte die SS sie in das Konzentrationslager Ravensbrück. In der folgenden Nacht ermordete die SS in Auschwitz ihre Eltern, ihre Schwester und ihre Tochter Gretel. Im Februar 1945 floh Zilli aus einem Außenlager in Wittenberg. Sie starb 2022 in Mannheim.
 
-Sinti und Roma wurden von den Nationalsozialisten als Gruppe verfolgt. Das United States Holocaust Memorial Museum schätzt, dass mindestens 250.000 und möglicherweise bis zu 500.000 Sinti und Roma ermordet wurden. Entschädigung für Zilli Schmidt wurde zunächst abgelehnt. 1988 sagte sie als Zeugin in einem Prozess aus. Quelle: Wikipedia, Zilli Schmidt, [de.wikipedia.org](https://de.wikipedia.org/wiki/Zilli_Schmidt); USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945).
+**Warum wurden Sinti und Roma verfolgt?** Die Nationalsozialisten knüpften an alte Vorurteile an. Sie behaupteten, Sinti und Roma seien eine fremde „Rasse“ und neigten zu Verbrechen. Das war falsch. Trotzdem verfolgten sie sie als ganze Gruppe. Das United States Holocaust Memorial Museum schätzt, dass mindestens 250.000 und möglicherweise bis zu 500.000 Sinti und Roma ermordet wurden.
+
+**Nach dem Krieg.** Zilli Schmidt bekam zunächst keine Entschädigung, also keinen Ausgleich für das erlittene Unrecht. Trotzdem sagte sie 1988 vor Gericht gegen einen früheren SS-Mann aus, der in Auschwitz gemordet hatte. Quelle: Wikipedia, Zilli Schmidt, [de.wikipedia.org](https://de.wikipedia.org/wiki/Zilli_Schmidt); USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945).
 
 ### August Dickmann, ein Zeuge Jehovas
 
-**August Dickmann** wurde am 7. Januar 1910 in Dinslaken geboren. Er war ein Zeuge Jehovas. Aus Glaubensgründen verweigerte er den Kriegsdienst. Er kam in das Konzentrationslager Sachsenhausen. Dort wurde er am 15. September 1939 ermordet. Er war 29 Jahre alt. Eine Gedenktafel in Sachsenhausen erinnert an ihn. Quelle: Wikipedia, August Dickmann, [de.wikipedia.org](https://de.wikipedia.org/wiki/August_Dickmann).
+**Sein Glaube.** **August Dickmann** wurde am 7. Januar 1910 in Dinslaken geboren. Er war ein Zeuge Jehovas. Sein Glaube verbot ihm, im Krieg zu kämpfen. Deshalb verweigerte er den Kriegsdienst.
 
-Auch Männer, die Männer liebten, wurden verfolgt. Der Paragraf 175 des Strafgesetzbuchs bestrafte das. Viele kamen ins Gefängnis oder in Lager. Zu diesem Thema steht hier keine einzelne Lebensgeschichte. Quelle: USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime).
+**Die Antwort des Staates.** Der NS-Staat hatte die Zeugen Jehovas verboten und verlangte unbedingten Gehorsam. 1937 sperrte er Dickmann in das Konzentrationslager Sachsenhausen. Als der Krieg begann, sollte er dort seinen Wehrpass unterschreiben, den Ausweis für Soldaten. Er weigerte sich. Deshalb ließ die SS ihn am 15. September 1939 vor den anderen Häftlingen erschießen. Das sollte andere abschrecken. Er war 29 Jahre alt. Eine Gedenktafel in Sachsenhausen erinnert an ihn. Quelle: Wikipedia, August Dickmann, [de.wikipedia.org](https://de.wikipedia.org/wiki/August_Dickmann).
+
+**Homosexuelle Männer.** Auch Männer, die Männer liebten, wurden verfolgt. Die Nationalsozialisten sagten, sie bekämen keine Kinder und schadeten dem „Volk“. Der Paragraf 175 des Strafgesetzbuchs, des Gesetzbuchs für Straftaten, stellte ihre Liebe unter Strafe. Viele kamen ins Gefängnis oder in Lager. Zu diesem Thema steht hier keine einzelne Lebensgeschichte. Quelle: USHMM, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime).
 
 ### Übung
 
@@ -84,18 +94,20 @@ Auch Männer, die Männer liebten, wurden verfolgt. Der Paragraf 175 des Strafge
 
 **Leitfrage des Kapitels: Wie nahm der Staat Menschen Schritt für Schritt ihre Rechte, und wen traf das?**
 
-Urteile selbst. Dazu brauchst du Belege aus dem Kapitel.
+Jetzt urteilst du selbst. Stütze dein Urteil auf Belege aus dem Kapitel.
 
 - Aufgabe `belege` (unten)
 
 - Aufgabe `urteilsart` (unten)
 
+- Aufgabe `zuschauer-und-helfer` (unten)
+
 ### Aufgabe lebenswege
 
-- Aufgabe: Ordne jede Person dem zu, was von ihr belegt ist.
+- Aufgabe: Was wissen wir aus den Quellen über jede Person? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ernst Lossa – Wurde 14 Jahre alt und starb in der Anstalt Irsee.; Zilli Schmidt – Wurde 1943 nach Auschwitz-Birkenau gebracht und überlebte.; August Dickmann – Verweigerte den Kriegsdienst und wurde in Sachsenhausen ermordet.
-- Erklärung: Die Nationalsozialisten verfolgten Menschen aus verschiedenen Gründen: wegen angeblicher Herkunft, wegen Krankheit oder Behinderung und wegen ihres Glaubens.
+- Erklärung: Die Nationalsozialisten verfolgten Menschen aus verschiedenen Gründen: wegen ihrer angeblichen Herkunft, wegen Krankheit oder Behinderung und wegen ihres Glaubens.
 - Link: [../?via=tutor#lebenswege](../?via=tutor#lebenswege)
 
 ### Aufgabe gemeinsam
@@ -103,12 +115,12 @@ Urteile selbst. Dazu brauchst du Belege aus dem Kapitel.
 - Aufgabe: Was verbindet die Verfolgung von Ernst Lossa, Zilli Schmidt und August Dickmann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Staat verfolgte sie wegen einer Gruppe, der sie zugeschrieben wurden. – Richtig. Bei Ernst zählte die Abstempelung als „unerziehbar“, bei Zilli die Zugehörigkeit zu den Sinti, bei August seine Glaubensgemeinschaft und seine Weigerung.
+  - ✓ Der Staat verfolgte sie wegen einer Gruppe, der sie zugeschrieben wurden. – Richtig. Bei Ernst zählte der Stempel „unerziehbar“, bei Zilli, dass sie Sintezza war, bei August sein Glaube und seine Weigerung.
   - ✗ Alle drei hatten Straftaten begangen, für die sie bestraft wurden. – Die Quellen nennen keine Verbrechen. Es war Verfolgung durch den Staat.
   - ✗ Alle drei wurden wegen ihres Glaubens verfolgt. – Nur bei August Dickmann spielte der Glaube die Hauptrolle. Bei den anderen waren es andere Zuschreibungen.
   - ✗ Alle drei wurden erst nach Beginn des Krieges 1939 verfolgt. – Die Verfolgung hatte schon vor 1939 begonnen. Das zeigt dieses Kapitel an den Gesetzen von 1933 bis 1938.
 - Lösung: Der Staat verfolgte sie wegen einer Gruppe, der sie zugeschrieben wurden.
-- Erklärung: Verfolgung nach Gruppenmerkmalen heißt: Es zählt nicht, was ein Mensch tut, sondern was ihm zugeschrieben wird.
+- Erklärung: Die Nationalsozialisten steckten Menschen in Gruppen und verfolgten sie dafür. Dabei zählte nicht, was ein Mensch tat, sondern was man ihm zuschrieb.
 - Link: [../?via=tutor#gemeinsam](../?via=tutor#gemeinsam)
 
 ### Aufgabe belege
@@ -116,12 +128,12 @@ Urteile selbst. Dazu brauchst du Belege aus dem Kapitel.
 - Aufgabe: Welche Angaben auf dieser Seite zeigen, dass der Staat und seine Behörden die Verfolgung betrieben? Wähle alle, die passen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zilli Schmidt wurde 1942 verhaftet und 1943 nach Auschwitz-Birkenau gebracht. – Richtig. Verhaftung und Deportation sind Handeln von Behörden.
-  - ✓ August Dickmann kam wegen seiner Weigerung in das Konzentrationslager Sachsenhausen. – Richtig. Das Lager war eine Einrichtung des Staates.
-  - ✗ Die Verfolgung geschah gegen den Willen der Behörden und ohne ihr Wissen. – Die genannten Maßnahmen sind Verhaftung, Lager und Mord durch staatliche Stellen.
+  - ✓ Zilli Schmidt wurde 1942 verhaftet und 1943 nach Auschwitz-Birkenau gebracht. – Richtig. Verhaften und deportieren konnten nur Behörden. Deportation: Der Staat bringt Menschen mit Gewalt an einen anderen Ort.
+  - ✓ August Dickmann wurde im Lager Sachsenhausen erschossen, weil er den Kriegsdienst verweigerte. – Richtig. Die SS erschoss ihn in einem Lager des Staates.
+  - ✗ Die Verfolgung geschah gegen den Willen der Behörden und ohne ihr Wissen. – Das Gegenteil stimmt: Staatliche Stellen verhafteten die Menschen, sperrten sie in Lager und ermordeten sie.
   - ✗ Die Verfolgung traf nur Menschen, die sich dagegen gewehrt hatten. – Ernst Lossa war ein Kind. Er hatte nichts getan.
-- Lösung: Zilli Schmidt wurde 1942 verhaftet und 1943 nach Auschwitz-Birkenau gebracht.; August Dickmann kam wegen seiner Weigerung in das Konzentrationslager Sachsenhausen.
-- Erklärung: Verhaftungen, Lager und Anstalten zeigen: Der Staat selbst verfolgte Menschen.
+- Lösung: Zilli Schmidt wurde 1942 verhaftet und 1943 nach Auschwitz-Birkenau gebracht.; August Dickmann wurde im Lager Sachsenhausen erschossen, weil er den Kriegsdienst verweigerte.
+- Erklärung: Verhaftungen, Lager und Morde in Anstalten zeigen: Der Staat selbst verfolgte Menschen.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)
 
 ### Aufgabe urteilsart
@@ -129,10 +141,23 @@ Urteile selbst. Dazu brauchst du Belege aus dem Kapitel.
 - Aufgabe: Welche Aussage ist ein begründetes Urteil und nicht nur eine Beschreibung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Entrechtung geschah in Schritten, weil jeder Schritt auf dem früheren aufbaute. – Richtig. Das Urteil sagt etwas und nennt einen Grund aus dem Kapitel.
+  - ✓ Die Entrechtung war gefährlich, weil jeder Schritt den nächsten leichter machte. – Richtig. Das Urteil sagt etwas und nennt einen Grund aus dem Kapitel.
   - ✗ Die Entrechtung war ein einziger Plan, weil alle Schritte am selben Tag beschlossen wurden. – Das ist ein Urteil, aber der Grund ist falsch: Die Schritte lagen Jahre auseinander.
-  - ✗ Am 15. September 1935 beschloss der Reichstag die Nürnberger Gesetze und das Reichsflaggengesetz. – Das ist ein Datum und eine Beschreibung, aber kein Urteil.
+  - ✗ Am 15. September 1935 beschloss der Reichstag die Nürnberger Gesetze. – Das ist ein Datum und eine Beschreibung, aber kein Urteil.
   - ✗ Die Entrechtung war harmlos, weil zuerst nur Gesetze und Verordnungen geändert wurden. – Auch Gesetze können schaden. Das zeigen der Judenstern und die Verhaftungen im Novemberpogrom.
-- Lösung: Die Entrechtung geschah in Schritten, weil jeder Schritt auf dem früheren aufbaute.
+- Lösung: Die Entrechtung war gefährlich, weil jeder Schritt den nächsten leichter machte.
 - Erklärung: Ein Urteil nennt eine Einschätzung, begründet sie und stützt sie mit Belegen.
 - Link: [../?via=tutor#urteilsart](../?via=tutor#urteilsart)
+
+### Aufgabe zuschauer-und-helfer
+
+- Aufgabe: Zum Schluss schaust du noch einmal auf die Seite „Der Novemberpogrom 1938“ zurück. Dort handelten viele: Täter, Zuschauer, Helfer. Beschreibe in eigenen Worten, wie die Lage beim Novemberpogrom 1938 war und was viele Menschen dazu brachte, nur zuzusehen. Was hätte sich von außen ändern müssen, damit die Zuschauer anders gehandelt hätten und mehr Menschen geholfen hätten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Lage: SA und Parteimitglieder übten Gewalt aus, und die Polizei schützte die Opfer meist nicht. Quelle: [/ausgrenzung/novemberpogrom/#quelle](../../../ausgrenzung/novemberpogrom/#quelle)
+  - P2 (Inhalt) Gründe fürs Zusehen: Zustimmung durch Propaganda, Angst vor Verhaftung oder Gleichgültigkeit. Quelle: [/ausgrenzung/novemberpogrom/#quelle](../../../ausgrenzung/novemberpogrom/#quelle)
+  - P3 (Inhalt) Trotzdem gab es Spielraum: Wilhelm Krützfeld griff bei der Neuen Synagoge ein. Quelle: [/ausgrenzung/novemberpogrom/#menschen](../../../ausgrenzung/novemberpogrom/#menschen)
+  - P4 (Form) Du nennst eine Änderung von außen und begründest sie (weil …).
+- Musterantwort: In der Nacht vom 9. auf den 10. November 1938 zerstörten vor allem SA-Männer und Parteimitglieder Synagogen und Geschäfte. Die Polizei schützte die Opfer meist nicht. Viele Menschen sahen nur zu. Manche glaubten der Propaganda und fanden die Gewalt richtig. Andere hatten Angst, weil es keinen Rechtsstaat mehr gab und jeder, der widersprach, verhaftet werden konnte. Vielen waren die Opfer gleichgültig. Anders hätten viele vielleicht gehandelt, wenn Polizei und Gerichte die Opfer geschützt und die Täter bestraft hätten. Dann hätte man beim Helfen weniger Angst haben müssen. Auch freie Zeitungen hätten geholfen, weil sie der Propaganda widersprochen hätten. Wilhelm Krützfeld zeigt aber: Auch damals konnte man handeln.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#zuschauer-und-helfer](../?via=tutor#zuschauer-und-helfer)

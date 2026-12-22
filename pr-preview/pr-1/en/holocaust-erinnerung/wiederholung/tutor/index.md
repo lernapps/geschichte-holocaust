@@ -43,10 +43,12 @@ A reminder of the war of annihilation in the East, which this chapter builds on.
 
 **Remember: Note**
 
-This chapter is about the mass murder of European Jews and of other persecuted people; it describes it factually and shows no pictures of the dead or of violence.
+This chapter is about the mass murder of the Jews of Europe and of other persecuted people. It describes it factually and shows no pictures of the dead or of violence.
 
 ### Can you do this already?
 
-- **War of annihilation in the East:** I can explain why the war against the Soviet Union was a war of annihilation and what it meant for the civilian population.
+- **War of annihilation in the East:** I can explain why the war against the Soviet Union was a war of annihilation and what it meant for the people there.
 
-In June 1941 the German Reich attacked the Soviet Union. Behind the front the mass murder of Jews began. This chapter is about that.
+A **war of annihilation** aims from the start also to murder the civilian population, that is, people who are not fighting.
+
+In June 1941 the German Reich attacked the Soviet Union. The Nazis wanted to conquer land there for Germans and to destroy communism, the idea behind the Soviet state. The Soviet Union defended itself. Behind the front the mass murder of Jews began. This chapter is about that.

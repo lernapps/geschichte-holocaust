@@ -39,29 +39,37 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Remembering today”
 
-Stolpersteine, a memorial, 27 January and the Basic Law - how and why we remember Nazi crimes.
+How and why do we remember the crimes of National Socialism? Stolpersteine, a memorial, 27 January and the Basic Law.
 
 ### A stone in the pavement
 
 **Key question: How and why do we remember the crimes of National Socialism today?**
 
-In Skalitzer Straße 32 in Berlin-Kreuzberg a small stone lies in the pavement in front of the house. One of them reads: "Here lived Margot Bendheim / born 1921 / deported 1944 / Theresienstadt / survived". Next to it, stones remember her mother and her brother. These are **Stolpersteine**. The artist Gunter Demnig began them. The first stone was laid on 16 December 1992 in front of Cologne town hall. Today, according to stolpersteine.eu (checked in December 2026), there are about 116,000 stones in 31 countries. Margot Bendheim (real) was born in Berlin in 1921 and survived. You know her story from the earlier pages: she went to school in Berlin, her mother and her brother were murdered.
+**The stone for Margot.** In Berlin-Kreuzberg a small stone lies in the pavement in front of the house at Skalitzer Straße 32. It reads: "Here lived Margot Bendheim / born 1921 / deported 1944 / Theresienstadt / survived". "Deported" comes from deportation: the state takes people to another place by force. Theresienstadt was a ghetto near Prague, a closed-off place for Jews. Next to it, stones remember Margot's mother and brother.
+
+**The Stolpersteine.** Stones like this are called **Stolpersteine** ("stumbling stones"). The artist Gunter Demnig began them. He wanted to bring the names of the persecuted back to the places where they had lived. The first stone was laid on 16 December 1992 in front of Cologne town hall. Today, according to stolpersteine.eu (checked in December 2026), there are about 116,000 stones in 31 countries.
+
+**Margot's story.** Margot Bendheim (real) was born in Berlin in 1921. You know her from the earlier pages: she went to school in Berlin. The Nazis murdered her mother and her brother. Margot survived.
 
 You can find a photo of the stone on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stolperstein_Skalitzer_Str_32_(Kreuzb)_Margot_Bendheim.jpg). Sources: Stolpersteine, Wikipedia, [de.wikipedia.org](https://de.wikipedia.org/wiki/Stolpersteine); numbers: [stolpersteine.eu](https://www.stolpersteine.eu/en/information/facts-and-figures); inscription: Wikidata Q44199714, [wikidata.org](https://www.wikidata.org/wiki/Q44199714).
 
 ### Examining a memorial
 
-The **Memorial to the Murdered Jews of Europe** in Berlin was designed by the architect Peter Eisenman. The Bundestag decided on it in 1999. It opened on 10 May 2005. The field has 2,711 concrete stelae (blocks of concrete). Photos are shown by the [Foundation Memorial to the Murdered Jews of Europe](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); we show none here. Source: Foundation Memorial to the Murdered Jews of Europe, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
+**Memorial and memorial site.** A memorial (German also: Mahnmal) reminds people of something. A memorial site is the place where it happened, with an exhibition.
 
-Ask about any memorial: **What does it remember? For whom was it built? Who remembers, and what stays unseen?** A Stolperstein names a person and a fate at the place where the person lived. The memorial remembers all murdered Jews of Europe at a central place.
+**The memorial in Berlin.** The Federal Republic also wanted to honour the murdered people and keep their memory alive. So the Bundestag (the parliament of the Federal Republic) decided in 1999 on the **Memorial to the Murdered Jews of Europe**. The architect Peter Eisenman designed it. It opened on 10 May 2005. It is a field of 2,711 stelae, which are upright blocks of concrete. Photos are shown by the [Foundation Memorial to the Murdered Jews of Europe](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); we show none here. Source: Foundation Memorial to the Murdered Jews of Europe, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
 
-Picture: A tall, narrow stone obelisk with rows of red triangles on a meadow, a bare tree in front, a group of figures at its foot. Caption: The memorial at Sachsenhausen Memorial in Oranienburg, photographed in 1967. It was built in 1961 in the GDR. August Dickmann was also murdered in the Sachsenhausen concentration camp. Compare it with the Berlin memorial: What shape does it have? What does it remember? Who built it?
+**Questions for a memorial.** What does it remember? For whom was it built? Who remembers, and what stays unseen?
+
+**Two ways of remembering.** A Stolperstein gives a name and a fate at the place where a person lived. The memorial, by contrast, remembers all the murdered Jews of Europe at one central place.
+
+Picture: A tall, narrow stone obelisk (a pillar that tapers to a point) with rows of red triangles, on a meadow. A bare tree stands in front, a group of figures at its foot. Caption: How did the GDR, the state in the east of Germany, remember? The picture shows the memorial at the Sachsenhausen memorial site in Oranienburg, photographed in 1967. The GDR built it in 1961. August Dickmann was also murdered in the Sachsenhausen concentration camp (a camp where the Nazis locked people up without a trial). Compare it with the Berlin memorial: What shape does it have? What does it remember? Who built it?
 
 ### Day of remembrance and the Basic Law
 
-**27 January** is the day on which Auschwitz was liberated in 1945. Federal President Roman Herzog declared it in 1996 a day of remembrance for the victims of National Socialism. The United Nations decided on an international day of remembrance on 1 November 2005.
+**The day of remembrance.** Auschwitz was liberated on 27 January 1945. In 1996 Federal President Roman Herzog declared this day a day of remembrance for the victims of National Socialism. He wanted the memory not to end and younger people to learn from it too. The United Nations (the organisation of almost all states) decided on an international day of remembrance on 1 November 2005. Such a crime is not to be repeated anywhere.
 
-The Basic Law is the constitution of the Federal Republic. It draws lessons from that time. The Nuremberg Laws of 1935 had taken rights from Jews because of their origin. The Basic Law says:
+**The Basic Law.** The Basic Law is the constitution of the Federal Republic, its highest law. The Nazis had taken away people's rights. The Nuremberg Laws of 1935 hit Jews because of their origin. Those who wrote the Basic Law in 1948 and 1949 wanted to prevent this in future. The state was to protect the dignity of every person. These sentences show which rights secure that:
 
 > Art. 1 (1): Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority.
 > 
@@ -71,11 +79,13 @@ The Basic Law is the constitution of the Federal Republic. It draws lessons from
 >
 > – Parliamentary Council, Basic Law for the Federal Republic of Germany, Art. 1 and 3 (English - own translation), 1949
 
-The word "race" is still in the Basic Law. It does not mean that human races exist. It is meant to forbid disadvantage because of such ideas.
+The sentence on disability was only added in 1994, by the Bundestag and the Bundesrat (which represents the federal states).
+
+The word "race" is still in the Basic Law. That does not mean that human races exist. The sentence is meant to forbid disadvantaging people because of such ideas.
 
 ### A witness speaks
 
-Margot Friedländer returned to Berlin in 2010 and spoke in schools as a witness (a person who lived through the time). She died on 9 May 2025 at the age of 103. Her words from an interview in 2022 stand here unchanged.
+**Margot returns.** Margot Friedländer returned to Berlin in 2010. She spoke in schools as a witness, a person who had lived through that time herself. She wanted to speak for those who can no longer speak, and to warn young people against shutting others out. She died on 9 May 2025 at the age of 103. What did she want to give people? A sentence from an interview in 2022 answers this. It stands here unchanged.
 
 > Es gibt kein christliches Blut, kein jüdisches Blut, kein muslimisches Blut – es gibt nur menschliches Blut, und wir müssen die Menschen respektieren.
 >
@@ -83,12 +93,16 @@ Margot Friedländer returned to Berlin in 2010 and spoke in schools as a witness
 
 In English (our own translation, not part of the quotation): "There is no Christian blood, no Jewish blood, no Muslim blood – there is only human blood, and we must respect people."
 
+When and for whom did Margot say this sentence? The source card answers these questions.
+
+'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
+
 Source card for the interview:
 - **What?** | An interview, printed and published online.
 - **Who?** | Margot Friedländer, interviewed by Barbara Witting and Sharon Adler.
 - **When?** | 1 April 2022, Margot was 100 years old.
 - **For whom?** | For the readers of the Deutschland Archiv of the Federal Agency for Civic Education.
-- **Why?** | Witnesses speak so that remembrance is passed on.
+- **Why?** | Witnesses speak so that the memory is passed on.
 - **Remnant or tradition?** | Tradition: a memory told decades later.
 
 ### Exercises
@@ -101,16 +115,20 @@ Source card for the interview:
 
 **Key question: How and why do we remember the crimes of National Socialism today?**
 
-Perhaps there is a Stolperstein in your town. You can find the names and dates of the stones at your town or on the Stolpersteine websites. Your judgement goes beyond the question of what happened.
+You now know how we remember. Now the question is why. Which reason convinces, and what evidence supports it?
+
+Perhaps there is a Stolperstein in your town too. You can find names and dates at your town hall or on the Stolpersteine websites.
 
 - Exercise `urteil-erinnern` (below)
 
+- Exercise `zuschauen-helfen` (below)
+
 ### Exercise gedenkformen
 
-- Task: Match each form of remembrance to what it can do.
+- Task: What can each form of remembrance do? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Stolperstein – A name and a fate in the middle of the everyday life of a street.; Memorial in Berlin – A large place of silence in the capital for victims of a mass murder.; Day of remembrance on 27 January – An occasion every year on which schools and politics pause.
-- Explanation: Each form remembers differently: one person, all, on one occasion. None replaces the others.
+- Solution: Stolperstein – A name and a fate in the middle of the everyday life of a street.; Memorial in Berlin – A large, quiet place in the capital for the victims of a mass murder.; Day of remembrance on 27 January – A fixed day each year on which schools and politicians pause.
+- Explanation: Each form remembers differently: one person, many together, or on a particular day. None replaces the others.
 - Link: [../?via=tutor#gedenkformen](../?via=tutor#gedenkformen)
 
 ### Exercise grundgesetz
@@ -118,12 +136,12 @@ Perhaps there is a Stolperstein in your town. You can find the names and dates o
 - Task: Which statements about Articles 1 and 3 of the Basic Law are correct?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They forbid disadvantage because of origin, as the Nuremberg Laws contained. – Correct. The text names "parentage" expressly as a forbidden ground.
+  - ✓ They forbid disadvantage because of origin, as the Nuremberg Laws contained. – Correct. The text names "parentage" expressly. Nobody may be disfavoured because of it.
   - ✓ They apply to all people, not only to Germans. – Correct. Art. 3 (1) says: "All persons shall be equal before the law."
-  - ✗ They allow exceptions if the majority of voters want it. – The opposite: nobody may be disfavoured, not even by a majority.
-  - ✗ They protect only people who were born in the German Reich. – The text speaks of "no person" and "all persons". Place of birth is not a measure.
+  - ✗ They forbid disadvantage because of religion, but not because of origin. – The text names both: faith, and also parentage and origin.
+  - ✗ They only protect against disadvantage by private people, not by the state. – Basic rights bind the state in particular. Under Art. 1 all state authority must respect and protect human dignity.
 - Solution: They forbid disadvantage because of origin, as the Nuremberg Laws contained.; They apply to all people, not only to Germans.
-- Explanation: The Basic Law sets the dignity and equality of every person against the loss of rights under National Socialism.
+- Explanation: The Nazis took away people's rights. That is why the Basic Law protects the dignity and equality of every person.
 - Link: [../?via=tutor#grundgesetz](../?via=tutor#grundgesetz)
 
 ### Exercise urteil-erinnern
@@ -131,10 +149,23 @@ Perhaps there is a Stolperstein in your town. You can find the names and dates o
 - Task: Which reason for remembering relies best on this page?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Remembering protects our rights today: Articles 1 and 3 are the lesson of the loss of rights. – Correct. The page shows the Basic Law as the answer to the loss of rights. That is a reason with evidence.
-  - ✗ Remembering is necessary because other countries would otherwise punish Germany. – Remembering is not a punishment. The Federal President and the Bundestag themselves decided on days of remembrance and memorials.
-  - ✗ Remembering is the task of survivors alone, who tell about it themselves. – Stolpersteine, memorials and days of remembrance show: towns, schools and the state also remember. Not all the persecuted could tell.
-  - ✗ Remembering is unnecessary because all sources from then are long secured. – Even secured sources have to be read and passed on. That is why Margot Friedländer spoke in schools until the end.
+  - ✓ Remembering protects our rights today: Articles 1 and 3 are the lesson of the loss of rights. – Correct. The Basic Law answers the loss of rights. So this reason has evidence.
+  - ✗ Remembering matters mainly so that we know the exact numbers and dates. – Numbers and dates are part of it. But the page shows more: stones and memorial honour people, and the Basic Law protects rights.
+  - ✗ Remembering is the task of survivors alone, who tell about it themselves. – Towns, schools and the state remember too. Many of the persecuted could never tell their story because they were murdered.
+  - ✗ Remembering honours only the dead of that time, but it has nothing to do with our rights today. – Remembering does honour the dead. But the page also shows the link to today: Articles 1 and 3 answer the loss of rights.
 - Solution: Remembering protects our rights today: Articles 1 and 3 are the lesson of the loss of rights.
 - Explanation: A judgement names a reason and supports it with evidence. Remembering links knowledge of the past with our rights today.
 - Link: [../?via=tutor#urteil-erinnern](../?via=tutor#urteil-erinnern)
+
+### Exercise zuschauen-helfen
+
+- Task: Back to the page "The Holocaust": there you read about Margot's family. Berlin, early 1943: the perpetrators are deporting Jews. Think of the people who were not persecuted. 1. Describe in your own words what the situation was and what led these people to look on or to help. 2. What would have had to change from outside so that more people helped instead of looking on?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) You describe the situation of the persecuted and the danger for those who helped. Source: [/holocaust-erinnerung/holocaust/#zeugnisse](../../../holocaust-erinnerung/holocaust/#zeugnisse)
+  - P2 (content) You give reasons for looking on and reasons for helping. Source: [/holocaust-erinnerung/holocaust/#zeugnisse](../../../holocaust-erinnerung/holocaust/#zeugnisse)
+  - P3 (content) You name a change from outside and explain which reason for looking on it weakens. Source: [/holocaust-erinnerung/holocaust/#zeugnisse](../../../holocaust-erinnerung/holocaust/#zeugnisse)
+  - P4 (form) You write in full sentences and give reasons with "because" or "so".
+- Model answer: **The situation.** The Nazis ruled without any control. They deported Jews, and anyone who hid persecuted people risked harsh punishment. **Looking on.** Many looked away because they were afraid or because they did not care about the persecuted. Some shared the hatred of Jews that propaganda spread. Some gained from it, for example a flat that had become empty. These reasons explain looking on; they do not excuse it. **Helping.** A few helped in spite of the danger, out of compassion, friendship or conviction. **From outside.** More people might have helped if helping had been less dangerous. Without the constant hate campaign, fewer people would probably have shared the hatred of Jews. And if laws and courts had protected everyone's rights, nobody could have robbed and carried off the persecuted without punishment.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#zuschauen-helfen](../?via=tutor#zuschauen-helfen)

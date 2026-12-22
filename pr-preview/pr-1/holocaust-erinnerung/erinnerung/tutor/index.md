@@ -39,29 +39,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Erinnern heute“
 
-Stolpersteine, ein Denkmal, der 27. Januar und das Grundgesetz: wie und warum wir an die NS-Verbrechen erinnern.
+Wie und warum erinnern wir an die Verbrechen des Nationalsozialismus? Stolpersteine, ein Denkmal, der 27. Januar und das Grundgesetz.
 
 ### Ein Stein im Gehweg
 
 **Leitfrage: Wie und warum erinnern wir heute an die Verbrechen des Nationalsozialismus?**
 
-In der Skalitzer Straße 32 in Berlin-Kreuzberg liegt vor dem Haus ein kleiner Stein im Gehweg. Auf einem Stein steht: „Hier wohnte Margot Bendheim / Jg. 1921 / deportiert 1944 / Theresienstadt / überlebt“. Daneben erinnern Steine an ihre Mutter und ihren Bruder. Das sind **Stolpersteine**. Der Künstler Gunter Demnig begann damit. Der erste Stein wurde am 16. Dezember 1992 vor dem Kölner Rathaus verlegt. Heute gibt es nach stolpersteine.eu (Abfrage im Dezember 2026) etwa 116.000 Steine in 31 Ländern. Margot Bendheim (echt) wurde 1921 in Berlin geboren und überlebte. Ihre Geschichte kennst du von den Seiten davor: Sie ging in Berlin zur Schule, ihre Mutter und ihr Bruder wurden ermordet.
+**Der Stein für Margot.** In Berlin-Kreuzberg liegt vor dem Haus Skalitzer Straße 32 ein kleiner Stein im Gehweg. Darauf steht: „Hier wohnte Margot Bendheim / Jg. 1921 / deportiert 1944 / Theresienstadt / überlebt“. „Jg.“ bedeutet Jahrgang, also das Geburtsjahr. „Deportiert“ kommt von Deportation: Der Staat bringt Menschen mit Gewalt an einen anderen Ort. Theresienstadt war ein Ghetto bei Prag, ein abgesperrter Ort für Jüdinnen und Juden. Daneben erinnern Steine an Margots Mutter und Bruder.
+
+**Die Stolpersteine.** Solche Steine heißen **Stolpersteine**. Der Künstler Gunter Demnig begann damit. Er wollte die Namen der Verfolgten an die Orte zurückbringen, an denen sie gelebt hatten. Der erste Stein wurde am 16. Dezember 1992 vor dem Kölner Rathaus verlegt. Heute gibt es nach stolpersteine.eu (Abfrage im Dezember 2026) etwa 116.000 Steine in 31 Ländern.
+
+**Margots Geschichte.** Margot Bendheim (echt) wurde 1921 in Berlin geboren. Du kennst sie von den Seiten davor: Sie ging in Berlin zur Schule. Die Nationalsozialisten ermordeten ihre Mutter und ihren Bruder. Margot überlebte.
 
 Ein Foto des Steins findest du auf [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stolperstein_Skalitzer_Str_32_(Kreuzb)_Margot_Bendheim.jpg). Quellen: Stolpersteine, Wikipedia, [de.wikipedia.org](https://de.wikipedia.org/wiki/Stolpersteine); Zahlen: [stolpersteine.eu](https://www.stolpersteine.eu/en/information/facts-and-figures); Inschrift: Wikidata Q44199714, [wikidata.org](https://www.wikidata.org/wiki/Q44199714).
 
 ### Ein Denkmal untersuchen
 
-Das **Denkmal für die ermordeten Juden Europas** in Berlin hat der Architekt Peter Eisenman entworfen. Der Bundestag (das Parlament der Bundesrepublik) beschloss es 1999. Es wurde am 10. Mai 2005 eröffnet. Das Stelenfeld hat 2.711 Betonstelen (Betonblöcke). Fotos zeigt die [Stiftung Denkmal für die ermordeten Juden Europas](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); wir zeigen hier keins. Quelle: Stiftung Denkmal für die ermordeten Juden Europas, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
+**Denkmal und Gedenkstätte.** Ein Denkmal (auch: Mahnmal) erinnert an etwas. Eine Gedenkstätte ist der Ort, an dem es geschah, mit Ausstellung.
 
-Frage dich bei einem Denkmal: **Woran erinnert es? Für wen wurde es gebaut? Wer erinnert, und was bleibt dabei unsichtbar?** Ein Stolperstein nennt einen Namen und ein Schicksal an dem Ort, wo ein Mensch lebte. Das Denkmal erinnert an alle ermordeten Juden Europas an einem zentralen Ort.
+**Das Denkmal in Berlin.** Auch die Bundesrepublik wollte die ermordeten Menschen ehren und die Erinnerung an sie wachhalten. Deshalb beschloss der Bundestag (das Parlament der Bundesrepublik) 1999 das **Denkmal für die ermordeten Juden Europas**. Der Architekt Peter Eisenman hat es entworfen. Am 10. Mai 2005 wurde es eröffnet. Es ist ein Feld aus 2.711 Stelen, das sind aufrechte Blöcke aus Beton. Fotos zeigt die [Stiftung Denkmal für die ermordeten Juden Europas](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/); wir zeigen hier keins. Quelle: Stiftung Denkmal für die ermordeten Juden Europas, [stiftung-denkmal.de](https://www.stiftung-denkmal.de/denkmaeler/denkmal-fuer-die-ermordeten-juden-europas/).
 
-Bild: Hoher, schmaler Steinobelisk mit Reihen roter Dreiecke auf einer Wiese, davor ein kahler Baum, am Fuß eine Figurengruppe. Bildunterschrift: Das Mahnmal der Gedenkstätte Sachsenhausen in Oranienburg, Aufnahme von 1967. Es wurde 1961 in der DDR errichtet. Im Konzentrationslager Sachsenhausen wurde auch August Dickmann ermordet. Vergleiche es mit dem Berliner Denkmal: Was hat es für eine Form? Woran erinnert es? Wer hat es gebaut?
+**Fragen an ein Denkmal.** Woran erinnert es? Für wen wurde es gebaut? Wer erinnert, und was bleibt dabei unsichtbar?
+
+**Zwei Arten zu erinnern.** Ein Stolperstein nennt einen Namen und ein Schicksal an dem Ort, wo ein Mensch lebte. Das Denkmal erinnert dagegen an einem zentralen Ort an alle ermordeten Jüdinnen und Juden Europas.
+
+Bild: Hoher, schmaler Obelisk aus Stein (eine spitz zulaufende Säule) mit Reihen roter Dreiecke auf einer Wiese. Davor steht ein kahler Baum, am Fuß eine Figurengruppe. Bildunterschrift: Wie erinnerte die DDR, der Staat im Osten Deutschlands? Das Bild zeigt das Mahnmal der Gedenkstätte Sachsenhausen in Oranienburg, Aufnahme von 1967. Die DDR errichtete es 1961. Im Konzentrationslager (Lager, in dem die Nationalsozialisten Menschen ohne Urteil einsperrten) Sachsenhausen wurde auch August Dickmann ermordet. Vergleiche das Mahnmal mit dem Berliner Denkmal: Welche Form hat es? Woran erinnert es? Wer hat es gebaut?
 
 ### Gedenktag und Grundgesetz
 
-Der **27. Januar** ist der Tag, an dem 1945 Auschwitz befreit wurde. Der Bundespräsident Roman Herzog erklärte ihn 1996 zum Gedenktag für die Opfer des Nationalsozialismus. Die Vereinten Nationen beschlossen am 1. November 2005 einen internationalen Gedenktag.
+**Der Gedenktag.** Am 27. Januar 1945 wurde Auschwitz befreit. Der Bundespräsident Roman Herzog erklärte diesen Tag 1996 zum Gedenktag für die Opfer des Nationalsozialismus. Er wollte, dass die Erinnerung nicht endet und auch Jüngere aus ihr lernen. Die Vereinten Nationen (der Zusammenschluss fast aller Staaten) beschlossen am 1. November 2005 einen internationalen Gedenktag. Ein solches Verbrechen soll sich nirgends wiederholen.
 
-Das Grundgesetz ist die Verfassung der Bundesrepublik. Es zieht Lehren aus dieser Zeit. Die Nürnberger Gesetze von 1935 hatten Jüdinnen und Juden wegen ihrer Herkunft Rechte genommen. Im Grundgesetz steht:
+**Das Grundgesetz.** Das Grundgesetz ist die Verfassung der Bundesrepublik, also ihr oberstes Gesetz. Die Nationalsozialisten hatten Menschen ihre Rechte genommen. Die Nürnberger Gesetze von 1935 trafen Jüdinnen und Juden wegen ihrer Herkunft. Wer 1948 und 1949 das Grundgesetz schrieb, wollte das für die Zukunft verhindern. Der Staat sollte die Würde jedes Menschen schützen. Welche Rechte das sichern, zeigen diese Sätze:
 
 > Art. 1 Abs. 1: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
 > 
@@ -71,11 +79,13 @@ Das Grundgesetz ist die Verfassung der Bundesrepublik. Es zieht Lehren aus diese
 >
 > – Parlamentarischer Rat, Grundgesetz für die Bundesrepublik Deutschland, Art. 1 und 3 (englisch eigene Übersetzung), 1949
 
-Das Wort „Rasse“ steht noch im Grundgesetz. Es meint nicht, dass es Menschenrassen gibt. Es soll Benachteiligung wegen solcher Vorstellungen verbieten.
+Den Satz zur Behinderung fügten Bundestag und Bundesrat (die Vertretung der Bundesländer) erst 1994 hinzu.
+
+Das Wort „Rasse“ steht noch im Grundgesetz. Das heißt nicht, dass es Menschenrassen gibt. Der Satz soll verbieten, Menschen wegen solcher Vorstellungen zu benachteiligen.
 
 ### Eine Zeitzeugin spricht
 
-Margot Friedländer kam 2010 nach Berlin zurück und sprach als Zeitzeugin (als Mensch, der die Zeit selbst erlebt hat) in Schulen. Sie starb am 9. Mai 2025 im Alter von 103 Jahren. Ihr Wortlaut aus einem Interview von 2022 steht hier unverändert.
+**Margot kommt zurück.** Margot Friedländer kam 2010 nach Berlin zurück. In Schulen sprach sie als Zeitzeugin, also als Mensch, der die Zeit selbst erlebt hat. Sie wollte für die sprechen, die nicht mehr sprechen können, und junge Menschen davor warnen, andere auszugrenzen. Sie starb am 9. Mai 2025 im Alter von 103 Jahren. Was wollte sie den Menschen mitgeben? Darauf antwortet ein Satz aus einem Interview von 2022. Er steht hier unverändert.
 
 > Es gibt kein christliches Blut, kein jüdisches Blut, kein muslimisches Blut – es gibt nur menschliches Blut, und wir müssen die Menschen respektieren.
 >
@@ -83,12 +93,16 @@ Margot Friedländer kam 2010 nach Berlin zurück und sprach als Zeitzeugin (als 
 
 In English (eigene Übersetzung, nicht Teil des Zitats): „There is no Christian blood, no Jewish blood, no Muslim blood – there is only human blood, and we must respect people.“
 
+Wann und für wen sprach Margot diesen Satz? Darauf antwortet das Quellenkärtchen.
+
+‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
+
 Quellenkärtchen zum Interview:
 - **Was?** | Ein Interview, gedruckt und online veröffentlicht.
 - **Wer?** | Margot Friedländer, befragt von Barbara Witting und Sharon Adler.
 - **Wann?** | 1. April 2022, Margot war 100 Jahre alt.
 - **Für wen?** | Für die Leserinnen und Leser des Deutschland Archivs der Bundeszentrale für politische Bildung.
-- **Warum?** | Zeitzeuginnen sprechen, damit Erinnerung weitergegeben wird.
+- **Warum?** | Zeitzeuginnen sprechen, damit die Erinnerung weitergegeben wird.
 - **Überrest oder Tradition?** | Tradition: eine Erinnerung, die Jahrzehnte später erzählt wird.
 
 ### Übung
@@ -101,16 +115,20 @@ Quellenkärtchen zum Interview:
 
 **Leitfrage: Wie und warum erinnern wir heute an die Verbrechen des Nationalsozialismus?**
 
-Vielleicht liegt in deiner Stadt ein Stolperstein. Die Namen und Daten der Steine findest du bei der Stadt oder auf den Seiten der Stolpersteine. Dein Urteil geht über die Frage hinaus, was geschah.
+Du weißt jetzt, wie wir erinnern. Nun geht es um das Warum. Welche Begründung überzeugt, und welcher Beleg stützt sie?
+
+Vielleicht liegt auch in deiner Stadt ein Stolperstein. Namen und Daten findest du bei der Stadt oder auf den Seiten der Stolpersteine.
 
 - Aufgabe `urteil-erinnern` (unten)
 
+- Aufgabe `zuschauen-helfen` (unten)
+
 ### Aufgabe gedenkformen
 
-- Aufgabe: Ordne jede Form der Erinnerung dem zu, was sie leisten kann.
+- Aufgabe: Was kann jede Form der Erinnerung leisten? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Stolperstein – Ein Name und ein Schicksal mitten im Alltag eines Straßenzugs.; Denkmal in Berlin – Ein großer Ort der Stille in der Hauptstadt für Opfer eines Massenmords.; Gedenktag am 27. Januar – Ein Anlass jedes Jahr, an dem Schulen und Politik innehalten.
-- Erklärung: Jede Form erinnert anders: an einen Menschen, an alle, zu einem Anlass. Keine ersetzt die anderen.
+- Lösung: Stolperstein – Ein Name und ein Schicksal mitten im Alltag eines Straßenzugs.; Denkmal in Berlin – Ein großer, stiller Ort in der Hauptstadt für die Opfer eines Massenmords.; Gedenktag am 27. Januar – Ein fester Tag im Jahr, an dem Schulen und Politik innehalten.
+- Erklärung: Jede Form erinnert anders: an einen Menschen, an viele zusammen oder an einem bestimmten Tag. Keine ersetzt die anderen.
 - Link: [../?via=tutor#gedenkformen](../?via=tutor#gedenkformen)
 
 ### Aufgabe grundgesetz
@@ -118,12 +136,12 @@ Vielleicht liegt in deiner Stadt ein Stolperstein. Die Namen und Daten der Stein
 - Aufgabe: Welche Aussagen über die Artikel 1 und 3 des Grundgesetzes sind richtig?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie verbieten Benachteiligung wegen der Herkunft, wie sie die Nürnberger Gesetze enthielten. – Richtig. Der Text nennt „Abstammung“ ausdrücklich als verbotenen Grund.
+  - ✓ Sie verbieten Benachteiligung wegen der Herkunft, wie sie die Nürnberger Gesetze enthielten. – Richtig. Der Text nennt die „Abstammung“ ausdrücklich. Niemand darf deswegen benachteiligt werden.
   - ✓ Sie gelten für alle Menschen, nicht nur für Deutsche. – Richtig. Art. 3 Abs. 1 sagt: „Alle Menschen sind vor dem Gesetz gleich.“
-  - ✗ Sie erlauben Ausnahmen, wenn die Mehrheit der Wählenden das so will. – Das Gegenteil: Niemand darf benachteiligt werden, auch nicht mit Mehrheit.
-  - ✗ Sie schützen nur Menschen, die im Deutschen Reich geboren wurden. – Der Text spricht von „niemand“ und „allen Menschen“. Der Geburtsort ist kein Maßstab.
+  - ✗ Sie verbieten Benachteiligung wegen der Religion, aber nicht wegen der Herkunft. – Der Text nennt beides: den Glauben und auch die Abstammung und die Herkunft.
+  - ✗ Sie schützen nur vor Benachteiligung durch Privatleute, nicht durch den Staat. – Die Grundrechte binden gerade den Staat. Nach Art. 1 muss alle staatliche Gewalt die Würde achten und schützen.
 - Lösung: Sie verbieten Benachteiligung wegen der Herkunft, wie sie die Nürnberger Gesetze enthielten.; Sie gelten für alle Menschen, nicht nur für Deutsche.
-- Erklärung: Das Grundgesetz stellt gegen die Entrechtung des Nationalsozialismus die Würde und Gleichheit jedes Menschen.
+- Erklärung: Die Nationalsozialisten nahmen Menschen ihre Rechte. Das Grundgesetz schützt deshalb die Würde und Gleichheit jedes Menschen.
 - Link: [../?via=tutor#grundgesetz](../?via=tutor#grundgesetz)
 
 ### Aufgabe urteil-erinnern
@@ -131,10 +149,23 @@ Vielleicht liegt in deiner Stadt ein Stolperstein. Die Namen und Daten der Stein
 - Aufgabe: Welche Begründung für das Erinnern stützt sich am besten auf diese Seite?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Erinnern schützt unsere Rechte heute: Artikel 1 und 3 sind die Lehre aus der Entrechtung. – Richtig. Die Seite zeigt das Grundgesetz als Antwort auf die Entrechtung. Das ist ein Grund mit Beleg.
-  - ✗ Erinnern ist nötig, weil andere Länder Deutschland sonst bestrafen würden. – Erinnern ist keine Strafe. Gedenktage und Denkmäler beschlossen Bundespräsident und Bundestag selbst.
-  - ✗ Erinnern ist allein Aufgabe der Überlebenden, die selbst davon erzählen. – Stolpersteine, Denkmäler und Gedenktage zeigen: Auch Städte, Schulen und Staat erinnern. Nicht alle Verfolgten konnten erzählen.
-  - ✗ Erinnern ist unnötig, weil alle Quellen von damals längst gesichert sind. – Auch gesicherte Quellen müssen gelesen und weitergegeben werden. Margot Friedländer sprach darum bis zuletzt in Schulen.
+  - ✓ Erinnern schützt unsere Rechte heute: Artikel 1 und 3 sind die Lehre aus der Entrechtung. – Richtig. Das Grundgesetz antwortet auf die Entrechtung. Damit hat die Begründung einen Beleg.
+  - ✗ Erinnern ist vor allem wichtig, damit wir die genauen Zahlen und Daten kennen. – Zahlen und Daten gehören dazu. Die Seite zeigt aber mehr: Steine und Denkmal ehren Menschen, und das Grundgesetz schützt Rechte.
+  - ✗ Erinnern ist allein Aufgabe der Überlebenden, die selbst davon erzählen. – Auch Städte, Schulen und der Staat erinnern. Viele Verfolgte konnten nie erzählen, weil sie ermordet wurden.
+  - ✗ Erinnern ehrt allein die Toten von damals; mit unseren Rechten von heute hat es aber nichts zu tun. – Erinnern ehrt die Toten. Die Seite zeigt aber auch die Verbindung zu heute: Artikel 1 und 3 antworten auf die Entrechtung.
 - Lösung: Erinnern schützt unsere Rechte heute: Artikel 1 und 3 sind die Lehre aus der Entrechtung.
 - Erklärung: Ein Urteil nennt einen Grund und stützt ihn mit Belegen. Erinnern verbindet das Wissen über die Vergangenheit mit unseren Rechten heute.
 - Link: [../?via=tutor#urteil-erinnern](../?via=tutor#urteil-erinnern)
+
+### Aufgabe zuschauen-helfen
+
+- Aufgabe: Zurück zur Seite „Der Holocaust“: Dort hast du von Margots Familie gelesen. Berlin, Anfang 1943: Die Täter deportieren Jüdinnen und Juden. Denke an die Menschen, die nicht verfolgt wurden. 1. Beschreibe in eigenen Worten, wie die Lage war und was diese Menschen dazu brachte, zuzuschauen oder zu helfen. 2. Was hätte sich von außen ändern müssen, damit mehr Menschen geholfen statt zugeschaut hätten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Du beschreibst die Lage der Verfolgten und die Gefahr für die Helfenden. Quelle: [/holocaust-erinnerung/holocaust/#zeugnisse](../../../holocaust-erinnerung/holocaust/#zeugnisse)
+  - P2 (Inhalt) Du nennst Gründe für das Zuschauen und Gründe für das Helfen. Quelle: [/holocaust-erinnerung/holocaust/#zeugnisse](../../../holocaust-erinnerung/holocaust/#zeugnisse)
+  - P3 (Inhalt) Du nennst eine Änderung von außen und erklärst, welchen Grund für das Zuschauen sie schwächt. Quelle: [/holocaust-erinnerung/holocaust/#zeugnisse](../../../holocaust-erinnerung/holocaust/#zeugnisse)
+  - P4 (Form) Du schreibst in ganzen Sätzen und begründest mit „weil“ oder „deshalb“.
+- Musterantwort: **Die Lage.** Die Nationalsozialisten herrschten ohne Kontrolle. Sie deportierten Jüdinnen und Juden, und wer Verfolgte versteckte, riskierte harte Strafen. **Zuschauen.** Viele schauten weg, weil sie Angst hatten oder weil ihnen die Verfolgten gleichgültig waren. Manche teilten die Judenfeindschaft, die die Propaganda verbreitete. Manche hatten einen Vorteil, zum Beispiel eine frei gewordene Wohnung. Diese Gründe erklären das Zuschauen, sie entschuldigen es nicht. **Helfen.** Wenige halfen trotz der Gefahr, aus Mitgefühl, aus Freundschaft oder aus Überzeugung. **Von außen.** Mehr Menschen hätten vielleicht geholfen, wenn das Helfen weniger gefährlich gewesen wäre. Auch ohne die ständige Hetze hätten wohl weniger Menschen die Judenfeindschaft geteilt. Und wenn Gesetze und Gerichte die Rechte aller geschützt hätten, hätte niemand die Verfolgten straflos berauben und verschleppen können.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#zuschauen-helfen](../?via=tutor#zuschauen-helfen)

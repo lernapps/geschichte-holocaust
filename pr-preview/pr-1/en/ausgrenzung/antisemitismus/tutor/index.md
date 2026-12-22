@@ -39,49 +39,62 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “What is antisemitism?”
 
-What antisemitism is and how it became state policy in 1933, shown through one law.
+What antisemitism is and how the state made it its policy in 1933. One law shows this.
 
 ### The period we look at
 
 **Key question: What is antisemitism, and why did it become state policy in 1933?**
 
-Margot Bendheim was eleven years old in 1933. She went to the Jewish Middle School in Berlin, and she is a real person. Her life changed from 1933 because politics against Jews became action by the state. The timeline shows where the years we tell about lie.
+Margot Bendheim was eleven years old in 1933. She went to the Jewish Middle School in Berlin. Margot was a real person.
+
+From 1933 her life changed. This was because the new government now used the power of the state against Jews.
+
+When did the events we tell about happen? The timeline shows this.
 
 Interactive: Timeline of the Nazi era with 13 boxes, one for each year from 1933 to 1945. Marked: 1933 Hitler becomes Chancellor, 1938 November pogrom, 1945 end of the war.
 
 **Remember: Words on this page**
 
 - **Chancellor**: The head of the government of the German Reich.
-- **seizure of power**: What it is called that the Nazis came to government in 1933 and soon held all power.
-- **propaganda**: Deliberate influencing of people with one-sided or false statements.
+- **seizure of power**: In 1933 the Nazis came to government and soon held all power.
 
 ### Antisemitism: what does it mean?
 
-**Antisemitism** is hatred of Jews and prejudice against them, simply because they are Jews. This hatred has nothing to do with what a single person does. Hostility to Jews existed long before the Nazis. In the 19th century a new antisemitism arose that claimed to sort people by "race". The Nazis made it their policy.
+**Antisemitism** is hatred of Jews. It includes prejudice against them, simply because they are Jews. What a single person does plays no part in it.
 
-In Nazi ideology hatred of Jews was at the centre. The Nazis claimed that Jews were to blame for hardship and war. That was invented. We put the word "race" in quotation marks because there are no human "races".
+Hostility to Jews existed long before the Nazis. In the 19th century a new antisemitism arose as well. It claimed to sort people by "race". The Nazis took up this idea. We put the word "race" in quotation marks because there are no human "races".
+
+**Why did the Nazis make hatred into policy?** After the lost First World War and in the economic crisis, many people were badly off. Many looked for someone to blame. The Nazis claimed that Jews were to blame for hardship and war. That was invented. But the claim helped them to win supporters. Many of the Nazis also believed in "racial doctrine" themselves: the false idea that there are more and less valuable human "races". Once they were in government in 1933, they wanted to force Jews out of life in Germany.
+
+**What was it like for the persecuted?** Many Jews felt they were Germans. Many Jewish men had fought for Germany in the First World War. They thought: Germany will not do anything terrible to people who fought for it. That is why many hoped at first that the persecution would soon pass.
 
 - **Antisemitism**: Hatred of Jews and prejudice against them, simply because they are Jews.
 
 ### Source: The Civil Service Law
 
-On 7 April 1933 the new government issued a law with a long name: the "Law for the Restoration of the Professional Civil Service". It looked harmless. But it was aimed at Jews and at political opponents. A civil servant worked for the state, for example as a teacher, a judge or an official in an office.
+Soon after the seizure of power, the hatred hit people who worked for the state. On 7 April 1933 the new government issued the "Law for the Restoration of the Professional Civil Service".
+
+Civil servants work for the state, for example as teachers, as judges or in an office. The name of the law sounded harmless. But the law was aimed at Jews and at political opponents. The government wanted only people in state service whom it considered reliable.
 
 > Civil servants who are not of Aryan descent are to be retired (§§ 8 ff.); …
 >
 > – The Reich government, Law for the Restoration of the Professional Civil Service, § 3 (1), Reich Law Gazette 1933, part I, p. 175 (English - own translation), 1933
 
+Who wrote this law, when, for whom and why? The source card answers this. 'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
+
 Source card for the Civil Service Law:
-- **What?** | A law with a rule for civil servants.
+- **What?** | A law with new rules for civil servants.
 - **Who?** | The Reich government under Chancellor Hitler.
 - **When?** | 7 April 1933, a few weeks after the Nazis took power.
-- **For whom?** | For civil servants across the Reich. As a law it was public for everyone.
-- **Why?** | The government wanted to remove Jews and political opponents from state service. The name "Restoration" disguises this.
+- **For whom?** | For civil servants across the German Reich. As a law, anyone could read it.
+- **Why?** | The government wanted to force Jews and political opponents out of state service. The word "Restoration" hides this.
 - **Remnant or tradition?** | Remnant: the text of the law itself.
 
-"Not of Aryan descent" is a phrase of the perpetrators. It meant Jews. Whether someone was "Aryan" did not depend on the person but on their ancestors. There were exceptions, for example for front-line soldiers (men who had fought at the front in the First World War). That also shows: it was about origin, not about performance at work.
+**What does "not of Aryan descent" mean?** This phrase comes from the perpetrators. It meant Jews. Whether someone counted as "Aryan" did not depend on their conduct but on their ancestors.
 
-- **"Aryan"**: A word of Nazi ideology. It was supposed to describe "racially pure" Germans. Scientifically it makes no sense.
+There were exceptions, for example for front-line soldiers. These were men who had fought at the front in the First World War. For everyone else only origin counted, not how well they did their job.
+
+- **"Aryan"**: A word of the perpetrators. It was supposed to describe "racially pure" Germans. Science shows that this is nonsense.
 
 ### Exercises
 
@@ -91,15 +104,15 @@ Source card for the Civil Service Law:
 
 ### Exercise gesetz-grund
 
-- Task: What does the text of the law show about the reasons for dismissing the officials?
+- Task: What does the text of the law show about why officials had to leave?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The descent of the officials decided, not their performance at work. – Correct. The text names only descent. Those dismissed had done nothing wrong.
-  - ✗ The government wanted to make room for better-trained officials. – Nothing about training is in the text. The reason is supposed descent.
+  - ✓ The descent of the officials decided, not their performance at work. – Correct. The text names only descent. Those who had to leave for this reason had done nothing wrong.
+  - ✗ The government wanted to make room for better-trained officials. – Nothing about training is in the text. The reason it names is supposed descent.
   - ✗ Officials who had made mistakes at work were to lose their jobs. – Nothing about mistakes is in the text. It is about origin, not about work.
   - ✗ Officials who spoke out against the government were to retire. – Political opponents were hit by a different section of the law. This paragraph concerns descent.
 - Solution: The descent of the officials decided, not their performance at work.
-- Explanation: Antisemitism turns people into a group and punishes them for what they supposedly are, not for what they do.
+- Explanation: Antisemites treat all Jews as one group. They punish people for what they supposedly are, not for what they do.
 - Link: [../?via=tutor#gesetz-grund](../?via=tutor#gesetz-grund)
 
 ### Exercise taeterwoerter
@@ -107,5 +120,5 @@ Source card for the Civil Service Law:
 - Task: Match the words of the perpetrators to their explanation.
 - Answer format: match each item on the left with one on the right
 - Solution: "not of Aryan descent" – A word of the perpetrators for Jews.; "Restoration of the Professional Civil Service" – A name that makes the dismissals sound harmless.; "race" as an order of people – An invented division of people.
-- Explanation: The perpetrators chose words that made persecution sound harmless or scientific. That is why we examine words and put them in quotation marks.
+- Explanation: The perpetrators chose words that made persecution sound harmless or scientific. That is why we examine such words and put them in quotation marks.
 - Link: [../?via=tutor#taeterwoerter](../?via=tutor#taeterwoerter)

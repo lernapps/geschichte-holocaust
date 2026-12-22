@@ -39,47 +39,58 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Losing rights step by step”
 
-How laws and decrees took away the rights of Jews from 1933, and what this meant for one Berlin family.
+How the state used laws and decrees from 1933 to take away the rights of Jews, and what this meant for one Berlin family.
 
 ### A family in Berlin
 
 **Key question: How did the state take away the rights of Jews, step by step?**
 
-Margot Bendheim was born in Berlin in 1921. From 1931 to 1936 she went to the Jewish Middle School in Große Hamburger Straße. After that she trained as a seamstress. Her parents divorced in 1937. Margot, her mother Auguste and her brother Ralph lived together in Berlin. Her father Arthur lived apart from them.
+Margot Bendheim was born in Berlin in 1921. From 1931 to 1936 she went to the Jewish Middle School in Große Hamburger Straße. After that she trained as a seamstress.
+
+Her parents divorced in 1937. Margot lived in Berlin with her mother Auguste and her brother Ralph. Her father Arthur lived apart from them.
 
 Margot was a real person. Later she called herself Margot Friedländer. On this page you see which laws and decrees changed her life.
 
 **Remember: How we tell about people**
 
-All the people on this page are **real**. What we tell about them rests on sources listed at the end of the page. Where sources disagree or do not record something, we say so.
+All the people on this page are **real**. What we tell about them comes from sources. You find them at the end of the page. If sources disagree or do not record something, we say so.
 
 **Remember: Words on this page**
 
-- **boycott**: Not buying from someone and urging others to do the same.
+- **NSDAP**: The party of the Nazis.
+- **boycott**: Not buying from someone and urging others not to either.
 - **SA**: Sturmabteilung, a thug force of the NSDAP.
-- **decree**: A rule issued by an authority. It applies like a law.
-- **deportation**: People are taken away against their will.
+- **decree**: A rule issued by a government or an authority. It applies like a law.
+- **Reich Law Gazette**: The official journal in which the state printed new laws and decrees.
+- **deportation**: the state takes people to another place by force.
+- **remnant or tradition**: 'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
 
 ### The steps of losing rights
 
-**Loss of rights** (Entrechtung) means: the state takes away rights from some people that others keep. This did not happen on one day but in many steps. The timeline shows some of them. It grows on the next pages.
+**Loss of rights** (Entrechtung) means: the state takes away rights from some people that others keep. This did not happen on one day but in many steps.
+
+**What did the perpetrators want?** The Nazis wanted to force Jews out of life in Germany. So many of them were to leave the country. With each step the state made their lives harder.
+
+What were the steps, and when? The timeline shows this.
 
 - **Loss of rights (Entrechtung)**: The state takes rights away from certain people that others keep.
 
-- 1933-04-01: Boycott of Jewish shops – SA men stand outside shops, surgeries and law offices.
-- 1933-04-07: Civil Service Law – Civil servants of "non-Aryan descent" are retired (with exceptions).
-- 1935-09-15: Nuremberg Laws – The "Reich Citizenship Law" and the "Law for the Protection of German Blood" (words of the perpetrators).
-- 1938-10-05: Passports of Jews are marked – Passports become invalid or get a mark that identifies the holder as a Jew.
-- 1938-11-09: November pogrom – Synagogues burn, shops are destroyed, thousands are arrested.
-- 1938-11-12: Jews excluded from economic life – In addition a "atonement payment" of one billion Reichsmark is imposed.
-- 1941-09-01: Duty to wear the "Jewish star" – Everyone aged six or older must wear the star visibly.
-- 1941-10-15: Systematic deportations from the Reich begin – The first trains go to Łódź. There had been some earlier deportations.
+- 1933-04-01: Boycott of Jewish shops – SA men (the party's thugs) stand outside Jewish shops, surgeries and law offices. No one is to go in.
+- 1933-04-07: Civil Service Law – The state forces civil servants of "non-Aryan descent" to retire. There are exceptions.
+- 1935-09-15: Nuremberg Laws – The "Reich Citizenship Law" and the "Law for the Protection of German Blood" make Jews people with fewer rights. Both names are words of the perpetrators.
+- 1938-10-05: Passports of Jews are marked – Their passports become invalid unless they get a mark that shows the holder is Jewish.
+- 1938-11-09: November pogrom – Synagogues (Jewish houses of worship) burn. Shops are destroyed and thousands of men are arrested.
+- 1938-11-12: Jews excluded from economic life – They are no longer allowed to run shops or businesses. After the pogrom they also have to pay one billion Reichsmark (the money of the time) together. The perpetrators called this an "atonement payment", a penalty for guilt, as if the victims were to blame.
+- 1941-09-01: Duty to wear the "Jewish star" – All Jews aged six or older must wear the star where everyone can see it.
+- 1941-10-15: Systematic deportations from the Reich begin – Deportation: the state takes people to another place by force. The first trains go to Łódź. There had been some earlier deportations.
 
 ### Source 1: The Reich Citizenship Law
 
-On 15 September 1935 the Reichstag met in Nuremberg and passed several laws. Two of them are together called the **Nuremberg Laws**: the "Reich Citizenship Law" and the "Law for the Protection of German Blood". The **Reichstag** was the parliament, in which by then only supporters of the NSDAP and their allies sat. The Nazis used words such as "related blood". They claimed there were "races" and that "blood" determined a person. That is false: there are no human "races". We put these words in quotation marks because they are words of the perpetrators.
+**The Nuremberg Laws.** On 15 September 1935 the Reichstag passed several laws in Nuremberg. The **Reichstag** was the parliament. By then only supporters of the NSDAP and their allies sat in it. Two of the laws are together called the **Nuremberg Laws**: the "Reich Citizenship Law" and the "Law for the Protection of German Blood". With them the Nazis wanted to separate Jews from everyone else by law.
 
-- **Nuremberg Laws**: Two laws of 1935 that made Jews people with fewer rights. Who counted as a "Jew" was fixed by a decree, at its core by the grandparents.
+**The words of the perpetrators.** The laws use words such as "related blood". The Nazis claimed there were "races" and that "blood" determined a person. That is false: there are no human "races". That is why we put these words in quotation marks.
+
+- **Nuremberg Laws**: Two laws of 1935. They made Jews people with fewer rights. A decree fixed who counted as a "Jew". What mattered above all were the grandparents.
 
 > (1) A Reich citizen is only a national of German or related blood who proves by his conduct that he is willing and fit to serve the German people and Reich faithfully.
 > 
@@ -89,21 +100,25 @@ On 15 September 1935 the Reichstag met in Nuremberg and passed several laws. Two
 >
 > – Reichstag, Reich Citizenship Law, § 2, Reich Law Gazette 1935, part I, p. 1146 (English: own translation), 1935
 
+Who made this law, when, for whom and why? The source card answers this.
+
 Source card for the Reich Citizenship Law:
 - **What?** | A law, printed in the Reich Law Gazette.
 - **Who?** | The Reichstag, where only Nazi deputies and their allies still sat.
 - **When?** | 15 September 1935.
-- **For whom?** | For everyone in the German Reich. It was published and applied openly.
-- **Why?** | The state wanted to exclude Jews from full political rights. Who counted as a "Jew" was fixed only by a decree of 14 November 1935, by the origin of grandparents.
+- **For whom?** | For everyone in the German Reich. The state published it, and anyone could read it.
+- **Why?** | The state wanted to take full political rights away from Jews. The law did not yet say who counted as a "Jew". Only a decree of 14 November 1935 fixed this, by the origin of the grandparents.
 - **Remnant or tradition?** | Remnant: it is the text of the law itself, as it applied then.
 
-**Remember: What is in that sentence**
+**Remember: What the first sentence means**
 
-Who belonged to "German blood" was not decided by a person's conduct. It was decided by where their grandparents came from. Someone could want to change, be religious or not, it did not help.
+Only someone of "German or related blood" could be a Reich citizen. A person's conduct did not decide this. Where their grandparents came from did. So nothing helped: neither good conduct nor what someone believed.
 
 ### Source 2: The Jewish star
 
-On 1 September 1941 the state issued a police decree. It made the "Jewish star" compulsory. The star made people at once recognisable as Jews in public. That made it easier to insult them, check them and later take them away.
+**Six years later.** On 1 September 1941 the state issued a police decree. It forced Jews to wear a star, the "Jewish star". So people recognised them in the street at once.
+
+With it the state wanted to separate them even more from everyone else. It also became easier to insult them, check them and later take them away.
 
 > (1) Jews (…) who have completed their sixth year of life are forbidden to appear in public without a Jewish star.
 > 
@@ -111,17 +126,19 @@ On 1 September 1941 the state issued a police decree. It made the "Jewish star" 
 >
 > – Reich Minister of the Interior, signed by Reinhard Heydrich, Police Decree on the Marking of Jews, § 1, Reich Law Gazette 1941, part I, p. 547 (English - own translation), 1941
 
+Who issued this decree, when, for whom and why? The source card answers this.
+
 Source card for the police decree:
 - **What?** | A police decree, printed in the Reich Law Gazette.
 - **Who?** | The Reich Minister of the Interior, signed by Reinhard Heydrich.
 - **When?** | 1 September 1941 (date of the decree).
 - **For whom?** | For all Jews in the Reich aged six and older.
-- **Why?** | The state wanted to mark and exclude the persecuted in public.
+- **Why?** | The state wanted everyone to recognise the persecuted at once, and to exclude them.
 - **Remnant or tradition?** | Remnant: the text of the decree itself.
 
-Picture: A yellow six-pointed cloth star with a black outline and the inscription "Jood". Caption: A cloth star of the kind prescribed for the persecuted. This one is the Dutch version with the inscription "Jood" (May 1942). In the German Reich it said "Jude". The star is shown here as an object, not as decoration: it shows what the marking looked like.
+Picture: A yellow six-pointed cloth star with a black outline and the inscription "Jood". Caption: What did the star look like that the persecuted had to wear? This cloth star comes from the Netherlands (May 1942). It says "Jood"; in the German Reich it said "Jude". We show it as an object from that time, not as decoration.
 
-The decree applied to children from the age of six. The word "Jew" was printed on the star as if it were a stain. It was a sign by the state meant to exclude.
+The decree already hit children from the age of six. The word "Jew" was printed on the star, as if being Jewish were a stain. In this way the state excluded people for all to see.
 
 ### Exercises
 
@@ -133,13 +150,17 @@ The decree applied to children from the age of six. The word "Jew" was printed o
 
 ### What became of the family?
 
-Margot, Auguste and Ralph tried to emigrate. It failed. After the November pogrom of 1938 Margot lost her apprenticeship. From 1941 she had to do forced labour. The family was assigned to a "Jew house" (a flat into which Jews were forced to move together) at Skalitzer Straße 32 in Berlin-Kreuzberg. Her father Arthur had left Germany in 1939. On 10 August 1942 he was taken from the Drancy assembly camp in France to Auschwitz and murdered there.
+**Escape failed.** Margot, Auguste and Ralph tried to emigrate, that is, to leave Germany for good. It failed. Emigrating was hard: many countries took only a few refugees. And those who left lost much of their property to the German state. This sounds contradictory: the perpetrators wanted to get rid of the people, but also wanted their money. Without money hardly any country would take them in.
 
-Margot's mother Auguste and her brother Ralph were deported to Auschwitz at the end of January 1943 and murdered. Margot survived in hiding and in Theresienstadt. A later page tells that story.
+**Life became narrower.** After the November pogrom of 1938, a night of state-directed violence against Jews, Margot lost her apprenticeship. From 1941 she had to do forced labour. The family had to move into a "Jew house" at Skalitzer Straße 32 in Berlin-Kreuzberg. That was the name for flats in which the state crowded Jews together.
 
-Stolpersteine (stumbling stones) in front of the house at Skalitzer Straße 32 remember Margot, her mother and her brother today.
+**The father.** Arthur had left Germany in 1939. But in 1940 the German army occupied France. So the perpetrators could reach him there too: on 10 August 1942 he was taken from the Drancy assembly camp in France to Auschwitz and murdered there. An assembly camp was where people were held before they were deported.
 
-- **Stolperstein (stumbling stone)**: A small memorial stone set in the pavement in front of the house where a persecuted person last lived, with name and fate.
+**The mother, the brother and Margot.** Auguste and Ralph were deported to Auschwitz at the end of January 1943 and murdered. Margot went into hiding. In spring 1944 she was arrested and taken to the Theresienstadt ghetto, a sealed-off place into which the state forced Jews. She survived there. A later page tells that story.
+
+Today there are Stolpersteine (stumbling stones) in front of the house at Skalitzer Straße 32. They remember Margot, her mother and her brother.
+
+- **Stolperstein (stumbling stone)**: A small memorial stone set in the pavement. It lies in front of the house where a persecuted person last lived, and gives their name and fate.
 
 ### Sources of this page
 
@@ -149,23 +170,23 @@ Stolpersteine (stumbling stones) in front of the house at Skalitzer Straße 32 r
 
 ### Exercise stufen-ordnen
 
-- Task: Put these steps of losing rights in order, from earliest to latest.
+- Task: Put the steps of losing rights in order. Start with the earliest.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Boycott of Jewish shops by the SA, 2. Dismissal of Jewish civil servants under the Civil Service Law, 3. Reich Citizenship Law, under which only people of "German or related blood" are Reich citizens, 4. Duty to wear the "Jewish star" in public, 5. Start of the systematic deportations from the Reich
-- Explanation: The order: boycott on 1 April 1933, Civil Service Law on 7 April 1933, Citizenship Law on 15 September 1935, decree on the "Jewish star" of 1 September 1941, first systematic deportations from 15 October 1941. Each step built on the earlier one: first people were excluded, then deprived of rights, then marked, then taken away.
+- Explanation: The order: boycott on 1 April 1933, Civil Service Law on 7 April 1933, Citizenship Law on 15 September 1935, decree on the "Jewish star" of 1 September 1941, first systematic deportations from 15 October 1941. Each step built on the earlier one: first the state excluded people, then it took away their rights, then it marked them, then it had them taken away.
 - Link: [../?via=tutor#stufen-ordnen](../?via=tutor#stufen-ordnen)
 
 ### Exercise gesetz-abstammung
 
-- Task: How does § 2 of the Reich Citizenship Law decide who can be a Reich citizen?
+- Task: Who can be a Reich citizen under § 2 of the Reich Citizenship Law?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Whoever is of "German or related blood": by supposed origin, not by conduct. – Correct. "Blood" is the first condition. Jews could not meet it, because a decree fixed who counted as a "Jew", at its core by grandparents.
+  - ✓ Whoever is of "German or related blood": by supposed origin, not by conduct. – Correct. "Blood" is the first condition. Jews could not meet it. This is because a decree fixed who counted as a "Jew", above all by grandparents.
   - ✗ Whoever serves the state loyally: conduct alone decides, origin does not. – Loyalty is in the law, but only as an additional condition besides "blood".
-  - ✗ Whoever was born in the German Reich: place of birth alone decides. – Margot was born and lived in Berlin. Place of birth is not in the text of the law.
+  - ✗ Whoever was born in the German Reich: place of birth alone decides. – Place of birth is not in the text. Margot, for example, was born in Berlin and lived there.
   - ✗ Whoever professes the Christian faith: religion alone decides. – Religion is not in the text. A person's own faith was not the measure of the law.
 - Solution: Whoever is of "German or related blood": by supposed origin, not by conduct.
-- Explanation: The law turned part of the population into people with fewer rights because of origin. That is the core of loss of rights.
+- Explanation: The law gave part of the population fewer rights, and did so because of their origin. That is the core of loss of rights.
 - Link: [../?via=tutor#gesetz-abstammung](../?via=tutor#gesetz-abstammung)
 
 ### Exercise stern-folgen
@@ -178,5 +199,5 @@ Stolpersteine (stumbling stones) in front of the house at Skalitzer Straße 32 r
   - ✗ Whoever wore the star was no longer allowed to leave the city. – This decree does not say that. It regulates only the marking.
   - ✗ The star applied only to adult men, not to women. – The quotation names no restriction to men. It applies to everyone from the age of six.
 - Solution: The persecuted were recognisable to everyone in the street.; Children from the age of six also had to wear the star.
-- Explanation: The decree names no aim. But it shows an intention: the persecuted were to be visible everywhere.
+- Explanation: The decree does not say what the star is for. But its rules show the intention: the persecuted were to be visible everywhere.
 - Link: [../?via=tutor#stern-folgen](../?via=tutor#stern-folgen)

@@ -39,47 +39,58 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Schritt für Schritt entrechtet“
 
-Wie Gesetze und Verordnungen ab 1933 Jüdinnen und Juden die Rechte nahmen, und was das für eine Berliner Familie bedeutete.
+Wie der Staat Jüdinnen und Juden ab 1933 mit Gesetzen und Verordnungen die Rechte nahm, und was das für eine Berliner Familie bedeutete.
 
 ### Eine Familie in Berlin
 
 **Leitfrage: Wie nahm der Staat Jüdinnen und Juden Schritt für Schritt ihre Rechte?**
 
-Margot Bendheim wurde 1921 in Berlin geboren. Sie ging von 1931 bis 1936 auf die Jüdische Mittelschule in der Großen Hamburger Straße. Danach lernte sie Schneiderin. Ihre Eltern ließen sich 1937 scheiden. Margot, ihre Mutter Auguste und ihr Bruder Ralph wohnten zusammen in Berlin. Ihr Vater Arthur lebte getrennt von ihnen.
+Margot Bendheim wurde 1921 in Berlin geboren. Von 1931 bis 1936 ging sie auf die Jüdische Mittelschule in der Großen Hamburger Straße. Danach lernte sie Schneiderin.
+
+Ihre Eltern ließen sich 1937 scheiden. Margot wohnte in Berlin mit ihrer Mutter Auguste und ihrem Bruder Ralph. Ihr Vater Arthur lebte getrennt von ihnen.
 
 Margot ist eine echte Person. Später nannte sie sich Margot Friedländer. Auf dieser Seite siehst du, welche Gesetze und Verordnungen ihr Leben veränderten.
 
 **Merke: Wie wir von Menschen erzählen**
 
-Alle Menschen auf dieser Seite sind **echt**. Was wir von ihnen erzählen, stützt sich auf Quellen, die am Ende der Seite stehen. Wo die Quellen sich widersprechen oder etwas nicht belegen, sagen wir es.
+Alle Menschen auf dieser Seite sind **echt**. Was wir von ihnen erzählen, wissen wir aus Quellen. Du findest sie am Ende der Seite. Wenn sich Quellen widersprechen oder etwas nicht belegen, sagen wir das.
 
 **Merke: Wörter auf dieser Seite**
 
-- **Boykott**: Man kauft nicht bei jemandem ein und ruft andere dazu auf.
+- **NSDAP**: Die Partei der Nationalsozialisten.
+- **Boykott**: Man kauft nicht bei jemandem ein und fordert andere auf, das auch nicht zu tun.
 - **SA**: Sturmabteilung, eine Schlägertruppe der NSDAP.
-- **Verordnung**: Eine Regel, die eine Behörde erlässt. Sie gilt wie ein Gesetz.
-- **Deportation**: Menschen werden gegen ihren Willen weggebracht.
+- **Verordnung**: Eine Regel, die eine Regierung oder Behörde erlässt. Sie gilt wie ein Gesetz.
+- **Reichsgesetzblatt**: Das amtliche Heft, in dem der Staat neue Gesetze und Verordnungen druckte.
+- **Deportation**: Der Staat bringt Menschen mit Gewalt an einen anderen Ort.
+- **Überrest oder Tradition**: ‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
 
-### Die Stufen der Entrechtung
+### Die Schritte der Entrechtung
 
-**Entrechtung** heißt: Der Staat nimmt Menschen Rechte, die für andere gelten. Das geschah nicht an einem Tag, sondern in vielen Schritten. Die Zeitleiste zeigt einige. Sie wächst auf den nächsten Seiten weiter.
+**Entrechtung** heißt: Der Staat nimmt manchen Menschen Rechte, die andere weiter haben. Das geschah nicht an einem Tag, sondern in vielen Schritten.
+
+**Was wollten die Täter?** Die Nationalsozialisten wollten Jüdinnen und Juden aus dem Leben in Deutschland verdrängen. Viele sollten deshalb das Land verlassen. Mit jedem Schritt machte der Staat ihr Leben schwerer.
+
+Welche Schritte waren das und wann? Das zeigt der Zeitstrahl.
 
 - **Entrechtung**: Der Staat nimmt bestimmten Menschen Rechte, die andere weiter haben.
 
-- 1933-04-01: Boykott jüdischer Geschäfte – SA-Männer stehen vor Geschäften, Arztpraxen und Kanzleien.
-- 1933-04-07: Berufsbeamtengesetz – Beamte „nicht arischer Abstammung“ werden in den Ruhestand versetzt (mit Ausnahmen).
-- 1935-09-15: Nürnberger Gesetze – Das „Reichsbürgergesetz“ und das „Blutschutzgesetz“ (Wörter der Täter).
-- 1938-10-05: Reisepässe von Juden werden gekennzeichnet – Pässe werden ungültig oder bekommen ein Merkmal, das den Inhaber als Juden kennzeichnet.
-- 1938-11-09: Novemberpogrom – Synagogen brennen, Geschäfte werden zerstört, Tausende werden verhaftet.
-- 1938-11-12: Juden aus dem Wirtschaftsleben ausgeschlossen – Dazu kommt eine „Sühneleistung“ von einer Milliarde Reichsmark.
-- 1941-09-01: Pflicht zum „Judenstern“ – Wer sechs Jahre oder älter ist, muss den Stern sichtbar tragen.
-- 1941-10-15: Systematische Deportationen aus dem Reich beginnen – Die ersten Züge fahren nach Łódź. Es gab schon früher einzelne Deportationen.
+- 1933-04-01: Boykott jüdischer Geschäfte – SA-Männer (Schlägertrupps der Partei) stellen sich vor jüdische Geschäfte, Arztpraxen und Anwaltsbüros. Niemand soll dort hingehen.
+- 1933-04-07: Berufsbeamtengesetz – Der Staat schickt Beamte „nicht arischer Abstammung“ in den Ruhestand. Es gibt Ausnahmen.
+- 1935-09-15: Nürnberger Gesetze – Das „Reichsbürgergesetz“ und das „Blutschutzgesetz“ machen Jüdinnen und Juden zu Menschen mit weniger Rechten. Beide Namen sind Wörter der Täter.
+- 1938-10-05: Reisepässe von Jüdinnen und Juden werden gekennzeichnet – Ihre Pässe werden ungültig, wenn sie kein Zeichen bekommen, das die Person als jüdisch ausweist.
+- 1938-11-09: Novemberpogrom – Synagogen (jüdische Gotteshäuser) brennen. Geschäfte werden zerstört und Tausende Männer verhaftet.
+- 1938-11-12: Jüdinnen und Juden werden aus der Wirtschaft ausgeschlossen – Sie dürfen keine Läden und Betriebe mehr führen. Nach dem Pogrom sollen sie außerdem zusammen eine Milliarde Reichsmark (das damalige Geld) zahlen. Die Täter nannten das „Sühneleistung“, also Strafe für eine Schuld, als wären die Opfer schuld.
+- 1941-09-01: Pflicht zum „Judenstern“ – Alle Jüdinnen und Juden ab sechs Jahren müssen den Stern sichtbar tragen.
+- 1941-10-15: Systematische Deportationen aus dem Reich beginnen – Deportation: Der Staat bringt Menschen mit Gewalt an einen anderen Ort. Die ersten Züge fahren nach Łódź. Einzelne Deportationen gab es schon früher.
 
 ### Quelle 1: Das Reichsbürgergesetz
 
-Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Zwei davon heißen zusammen **Nürnberger Gesetze**: das „Reichsbürgergesetz“ und das „Blutschutzgesetz“. Der **Reichstag** war das Parlament, in dem damals nur noch Anhänger der NSDAP und ihre Verbündeten saßen. Die Nationalsozialisten benutzten Wörter wie „artverwandtes Blut“. Sie behaupteten, es gebe „Rassen“ und „Blut“ bestimme einen Menschen. Das ist falsch: Es gibt keine „Menschenrassen“. Wir setzen diese Wörter in Anführungszeichen, weil es Wörter der Täter sind.
+**Die Nürnberger Gesetze.** Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Der **Reichstag** war das Parlament. Damals saßen dort nur noch Anhänger der NSDAP und ihre Verbündeten. Zwei der Gesetze heißen zusammen **Nürnberger Gesetze**: das „Reichsbürgergesetz“ und das „Blutschutzgesetz“. Damit wollten die Nationalsozialisten Jüdinnen und Juden rechtlich von allen anderen trennen.
 
-- **Nürnberger Gesetze**: Zwei Gesetze von 1935, die Jüdinnen und Juden zu Menschen mit weniger Rechten machten. Wer als „Jude“ galt, bestimmte eine Verordnung im Kern nach den Großeltern.
+**Die Wörter der Täter.** In den Gesetzen stehen Wörter wie „artverwandtes Blut“. Die Nationalsozialisten behaupteten, es gebe „Rassen“, und das „Blut“ bestimme einen Menschen. Das ist falsch: Es gibt keine „Menschenrassen“. Deshalb setzen wir diese Wörter in Anführungszeichen.
+
+- **Nürnberger Gesetze**: Zwei Gesetze von 1935. Sie machten Jüdinnen und Juden zu Menschen mit weniger Rechten. Wer als „Jude“ galt, legte eine Verordnung fest. Entscheidend waren vor allem die Großeltern.
 
 > (1) Reichsbürger ist nur der Staatsangehörige deutschen oder artverwandten Blutes, der durch sein Verhalten beweist, daß er gewillt und geeignet ist, in Treue dem Deutschen Volk und Reich zu dienen.
 > 
@@ -89,21 +100,25 @@ Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Zwei
 >
 > – Reichstag, Reichsbürgergesetz, § 2, Reichsgesetzblatt 1935, Teil I, S. 1146, 1935
 
+Wer hat dieses Gesetz wann, für wen und warum gemacht? Das beantwortet das Quellenkärtchen.
+
 Quellenkärtchen zum Reichsbürgergesetz:
 - **Was?** | Ein Gesetz, gedruckt im Reichsgesetzblatt.
 - **Wer?** | Der Reichstag, in dem nur noch die NSDAP-Abgeordneten und ihre Verbündeten saßen.
 - **Wann?** | 15. September 1935.
-- **Für wen?** | Für alle Menschen im Deutschen Reich. Es wurde veröffentlicht und galt öffentlich.
-- **Warum?** | Der Staat wollte Jüdinnen und Juden von den vollen politischen Rechten ausschließen. Wer als „Jude“ galt, bestimmte erst eine Verordnung vom 14. November 1935, nach der Herkunft der Großeltern.
+- **Für wen?** | Für alle Menschen im Deutschen Reich. Der Staat veröffentlichte es, jeder konnte es lesen.
+- **Warum?** | Der Staat wollte Jüdinnen und Juden die vollen politischen Rechte nehmen. Wer als „Jude“ galt, stand noch nicht im Gesetz. Das legte erst eine Verordnung vom 14. November 1935 fest, nach der Herkunft der Großeltern.
 - **Überrest oder Tradition?** | Überrest: Es ist der Gesetzestext selbst, so wie er damals galt.
 
-**Merke: Das steckt in dem Satz**
+**Merke: Was der erste Satz bedeutet**
 
-Wer zum „deutschen Blut“ gehörte, entschied nicht das Verhalten eines Menschen. Es entschied die Herkunft seiner Großeltern. Jemand konnte sich ändern wollen oder gläubig oder ungläubig sein, es half nichts.
+Reichsbürger konnte nur sein, wer „deutschen oder artverwandten Blutes“ war. Darüber entschied nicht das Verhalten eines Menschen, sondern die Herkunft seiner Großeltern. Deshalb half nichts: nicht gutes Verhalten und auch nicht, was jemand glaubte.
 
 ### Quelle 2: Der „Judenstern“
 
-Am 1. September 1941 erließ der Staat eine Polizeiverordnung. Sie machte den „Judenstern“ zur Pflicht. Der Stern machte Menschen in der Öffentlichkeit sofort als Jüdinnen und Juden erkennbar. So konnten sie leichter beschimpft, kontrolliert und später abgeholt werden.
+**Sechs Jahre später.** Am 1. September 1941 erließ der Staat eine Polizeiverordnung. Sie zwang Jüdinnen und Juden, einen Stern zu tragen, den „Judenstern“. So erkannte man sie auf der Straße sofort.
+
+Der Staat wollte sie damit noch stärker von allen anderen trennen. Außerdem konnte man sie nun leichter beschimpfen, kontrollieren und später abholen.
 
 > (1) Juden (…), die das sechste Lebensjahr vollendet haben, ist es verboten, sich in der Öffentlichkeit ohne einen Judenstern zu zeigen.
 > 
@@ -111,17 +126,19 @@ Am 1. September 1941 erließ der Staat eine Polizeiverordnung. Sie machte den �
 >
 > – Reichsminister des Innern, unterzeichnet von Reinhard Heydrich, Polizeiverordnung über die Kennzeichnung der Juden, § 1, Reichsgesetzblatt 1941, Teil I, S. 547, 1941
 
+Wer hat diese Verordnung wann, für wen und warum erlassen? Das beantwortet das Quellenkärtchen.
+
 Quellenkärtchen zur Polizeiverordnung:
 - **Was?** | Eine Polizeiverordnung, gedruckt im Reichsgesetzblatt.
 - **Wer?** | Der Reichsminister des Innern, unterzeichnet von Reinhard Heydrich.
 - **Wann?** | 1. September 1941 (Datum der Verordnung).
 - **Für wen?** | Für alle Jüdinnen und Juden im Reich ab sechs Jahren.
-- **Warum?** | Der Staat wollte Verfolgte in der Öffentlichkeit kennzeichnen und ausgrenzen.
+- **Warum?** | Der Staat wollte, dass alle die Verfolgten sofort erkennen und sie ausgegrenzt werden.
 - **Überrest oder Tradition?** | Überrest: der Text der Verordnung selbst.
 
-Bild: Gelber, sechszackiger Stoffstern mit schwarzer Umrandung und der Aufschrift „Jood“. Bildunterschrift: Ein Stern aus Stoff, wie er Verfolgten vorgeschrieben wurde. Dieser ist die niederländische Ausführung mit der Aufschrift „Jood“ (Mai 1942). Im Deutschen Reich stand „Jude“ darauf. Der Stern ist hier ein Gegenstand, kein Schmuck: Er zeigt, wie die Kennzeichnung aussah.
+Bild: Gelber, sechszackiger Stoffstern mit schwarzer Umrandung und der Aufschrift „Jood“. Bildunterschrift: Wie sah der Stern aus, den Verfolgte tragen mussten? Dieser Stern aus Stoff stammt aus den Niederlanden (Mai 1942). Darauf steht „Jood“, im Deutschen Reich stand „Jude“ darauf. Wir zeigen ihn als Gegenstand aus der Zeit, nicht als Schmuck.
 
-Die Verordnung galt für Kinder ab sechs Jahren. Das Wort „Jude“ stand auf dem Stern, als wäre es ein Makel. Es war ein Zeichen des Staates, das ausgrenzen sollte.
+Die Verordnung traf schon Kinder ab sechs Jahren. Auf dem Stern stand das Wort „Jude“, als wäre Jüdischsein ein Makel. So grenzte der Staat Menschen für alle sichtbar aus.
 
 ### Übung
 
@@ -133,13 +150,17 @@ Die Verordnung galt für Kinder ab sechs Jahren. Das Wort „Jude“ stand auf d
 
 ### Was wurde aus der Familie?
 
-Margot, Auguste und Ralph versuchten auszuwandern. Das scheiterte. Nach dem Novemberpogrom 1938 verlor Margot ihre Lehre. Von 1941 an musste sie Zwangsarbeit leisten. Die Familie wurde in eine „Judenwohnung“ (eine Wohnung, in die Jüdinnen und Juden zwangsweise zusammengelegt wurden) in der Skalitzer Straße 32 in Berlin-Kreuzberg gewiesen. Ihr Vater Arthur hatte Deutschland 1939 verlassen. Er wurde am 10. August 1942 aus dem Sammellager Drancy in Frankreich nach Auschwitz gebracht und dort ermordet.
+**Flucht gelang nicht.** Margot, Auguste und Ralph versuchten auszuwandern, also Deutschland für immer zu verlassen. Das scheiterte. Auswandern war schwer: Viele Länder nahmen nur wenige Flüchtlinge auf. Und wer ging, verlor an den deutschen Staat einen großen Teil seines Besitzes. Das klingt widersprüchlich: Die Täter wollten die Menschen loswerden, aber auch an ihr Geld. Ohne Geld nahm sie kaum ein Land auf.
 
-Margots Mutter Auguste und ihr Bruder Ralph wurden Ende Januar 1943 nach Auschwitz deportiert und ermordet. Margot überlebte im Versteck und in Theresienstadt. Davon erzählt eine spätere Seite.
+**Das Leben wurde enger.** Nach dem Novemberpogrom 1938, einer Nacht staatlich gelenkter Gewalt gegen Jüdinnen und Juden, verlor Margot ihre Lehre. Von 1941 an musste sie Zwangsarbeit leisten, also gezwungen arbeiten. Die Familie musste in eine „Judenwohnung“ in der Skalitzer Straße 32 in Berlin-Kreuzberg ziehen. So hießen Wohnungen, in denen der Staat Jüdinnen und Juden auf engem Raum zusammenlegte.
 
-Vor dem Haus Skalitzer Straße 32 erinnern heute Stolpersteine an Margot, ihre Mutter und ihren Bruder.
+**Der Vater.** Arthur hatte Deutschland 1939 verlassen. Doch 1940 besetzte die deutsche Armee Frankreich. Deshalb konnten die Täter ihn auch dort erreichen: Am 10. August 1942 wurde er aus dem Sammellager Drancy in Frankreich nach Auschwitz gebracht und dort ermordet. In einem Sammellager hielt man Menschen fest, bevor man sie deportierte.
 
-- **Stolperstein**: Ein kleiner Gedenkstein im Gehweg vor dem Haus, in dem ein Verfolgter zuletzt lebte, mit Name und Schicksal.
+**Die Mutter, der Bruder und Margot.** Auguste und Ralph wurden Ende Januar 1943 nach Auschwitz deportiert und ermordet. Margot versteckte sich. Im Frühjahr 1944 wurde sie festgenommen und in das Ghetto Theresienstadt gebracht, einen abgesperrten Ort, in den der Staat Jüdinnen und Juden zwang. Dort überlebte sie. Davon erzählt eine spätere Seite.
+
+Heute liegen vor dem Haus Skalitzer Straße 32 Stolpersteine. Sie erinnern an Margot, ihre Mutter und ihren Bruder.
+
+- **Stolperstein**: Ein kleiner Gedenkstein im Gehweg. Er liegt vor dem Haus, in dem eine verfolgte Person zuletzt lebte, und nennt ihren Namen und ihr Schicksal.
 
 ### Quellen dieser Seite
 
@@ -149,23 +170,23 @@ Vor dem Haus Skalitzer Straße 32 erinnern heute Stolpersteine an Margot, ihre M
 
 ### Aufgabe stufen-ordnen
 
-- Aufgabe: Ordne diese Schritte der Entrechtung, vom frühesten zum spätesten.
+- Aufgabe: Ordne die Schritte der Entrechtung. Beginne mit dem frühesten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Boykott jüdischer Geschäfte durch die SA, 2. Entlassung jüdischer Beamter nach dem Berufsbeamtengesetz, 3. Reichsbürgergesetz, nach dem nur Menschen „deutschen oder artverwandten Blutes“ Reichsbürger sind, 4. Pflicht, in der Öffentlichkeit den „Judenstern“ zu tragen, 5. Beginn der systematischen Deportationen aus dem Reich
-- Erklärung: Die Reihenfolge: Boykott am 1. April 1933, Berufsbeamtengesetz am 7. April 1933, Reichsbürgergesetz am 15. September 1935, Verordnung zum „Judenstern“ vom 1. September 1941, erste systematische Deportationen ab 15. Oktober 1941. Jeder Schritt baute auf dem früheren auf: Erst wurde ausgegrenzt, dann entrechtet, dann gekennzeichnet, dann abgeholt.
+- Erklärung: Die Reihenfolge: Boykott am 1. April 1933, Berufsbeamtengesetz am 7. April 1933, Reichsbürgergesetz am 15. September 1935, Verordnung zum „Judenstern“ vom 1. September 1941, erste systematische Deportationen ab 15. Oktober 1941. Jeder Schritt baute auf dem früheren auf: Erst grenzte der Staat die Menschen aus, dann nahm er ihnen Rechte, dann kennzeichnete er sie, dann ließ er sie abholen.
 - Link: [../?via=tutor#stufen-ordnen](../?via=tutor#stufen-ordnen)
 
 ### Aufgabe gesetz-abstammung
 
-- Aufgabe: Wie bestimmt § 2 des Reichsbürgergesetzes, wer Reichsbürger sein kann?
+- Aufgabe: Wer kann nach § 2 des Reichsbürgergesetzes Reichsbürger sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer „deutschen oder artverwandten Blutes“ ist: also nach angeblicher Herkunft, nicht nach Verhalten. – Richtig. Das „Blut“ ist die erste Bedingung. Für Jüdinnen und Juden war sie nicht erfüllbar, denn wer als „Jude“ galt, bestimmte eine Verordnung im Kern nach den Großeltern.
+  - ✓ Wer „deutschen oder artverwandten Blutes“ ist: also nach angeblicher Herkunft, nicht nach Verhalten. – Richtig. Das „Blut“ ist die erste Bedingung. Jüdinnen und Juden konnten sie nicht erfüllen. Denn eine Verordnung legte vor allem nach den Großeltern fest, wer als „Jude“ galt.
   - ✗ Wer dem Staat treu dient: Das Verhalten allein entscheidet, die Herkunft nicht. – Treue steht im Gesetz, aber nur als zusätzliche Bedingung neben dem „Blut“.
-  - ✗ Wer im Deutschen Reich geboren wurde: Der Geburtsort allein entscheidet. – Margot wurde in Berlin geboren und lebte dort. Der Geburtsort steht nicht im Gesetzestext.
+  - ✗ Wer im Deutschen Reich geboren wurde: Der Geburtsort allein entscheidet. – Vom Geburtsort steht nichts im Text. Margot zum Beispiel war in Berlin geboren und lebte dort.
   - ✗ Wer sich zum christlichen Glauben bekennt: Die Religion allein entscheidet. – Von Religion steht nichts im Text. Der eigene Glaube war nicht der Maßstab des Gesetzes.
 - Lösung: Wer „deutschen oder artverwandten Blutes“ ist: also nach angeblicher Herkunft, nicht nach Verhalten.
-- Erklärung: Das Gesetz erklärte einen Teil der Bevölkerung nach der Herkunft zu Menschen mit weniger Rechten. Das ist der Kern der Entrechtung.
+- Erklärung: Das Gesetz gab einem Teil der Bevölkerung weniger Rechte, und zwar wegen der Herkunft. Das ist der Kern der Entrechtung.
 - Link: [../?via=tutor#gesetz-abstammung](../?via=tutor#gesetz-abstammung)
 
 ### Aufgabe stern-folgen
@@ -178,5 +199,5 @@ Vor dem Haus Skalitzer Straße 32 erinnern heute Stolpersteine an Margot, ihre M
   - ✗ Wer den Stern trug, durfte die Stadt nicht mehr verlassen. – Das steht nicht in dieser Verordnung. Sie regelt nur die Kennzeichnung.
   - ✗ Der Stern galt nur für erwachsene Männer, nicht für Frauen. – Das Zitat nennt keine Einschränkung auf Männer. Es gilt für alle ab sechs Jahren.
 - Lösung: Verfolgte waren auf der Straße für alle erkennbar.; Auch Kinder ab sechs Jahren mussten den Stern tragen.
-- Erklärung: Die Verordnung nennt kein Ziel. Aber sie zeigt eine Absicht: Verfolgte sollten überall sichtbar sein.
+- Erklärung: Die Verordnung sagt nicht, wozu der Stern dienen soll. Ihre Regeln zeigen aber die Absicht: Verfolgte sollten überall sichtbar sein.
 - Link: [../?via=tutor#stern-folgen](../?via=tutor#stern-folgen)

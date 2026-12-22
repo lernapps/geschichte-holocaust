@@ -39,13 +39,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Der Holocaust“
 
-Wie die Nationalsozialisten die europäischen Juden ermordeten, nach Quellen und Zeugnissen, ohne Bilder von Gewalt.
+Wie die Nationalsozialisten die Jüdinnen und Juden Europas ermordeten: mit Quellen und Zeugnissen, ohne Bilder von Gewalt.
 
 ### Von der Entrechtung zum Massenmord
 
-**Leitfrage: Wie wurde aus Entrechtung der Massenmord, und was sagen uns Überlebende?**
+**Leitfrage: Wie wurde aus der Entrechtung ein Massenmord, und was berichten Überlebende?**
 
-Der Zeitstrahl zeigt die Jahre dieses Kapitels. Der Massenmord an den europäischen Juden heißt **Holocaust** oder **Shoah**. Die Täter nannten ihn „Endlösung der Judenfrage“. Das ist ein Tarnwort. Es soll den Mord verbergen. Wir setzen es immer in Anführungszeichen.
+Die Nationalsozialisten hatten Jüdinnen und Juden zuerst ihre Rechte genommen. Das nennt man **Entrechtung**. Später ermordeten sie Millionen von ihnen. Dieser Massenmord heißt **Holocaust** oder **Shoah**.
+
+Die Täter nannten ihren Plan „Endlösung der Judenfrage“. Das ist ein Tarnwort: Es soll den Mord verbergen. Deshalb setzen wir es immer in Anführungszeichen.
+
+Wann geschah was? Darauf antwortet der Zeitstrahl.
 
 - **Holocaust (Shoah)**: Der Massenmord der Nationalsozialisten an etwa sechs Millionen europäischen Jüdinnen und Juden. „Shoah“ ist das hebräische Wort dafür.
 
@@ -53,43 +57,59 @@ Interaktiv: Zeitstrahl mit sieben Kästchen, eines für jedes Jahr von 1939 bis 
 
 **Merke: Wörter auf dieser Seite**
 
-- **Ghetto**: Ein abgesperrter Stadtteil, in den die Deutschen Jüdinnen und Juden einsperrten.
-- **Vernichtungslager**: Ein Lager, das gebaut wurde, um Menschen zu ermorden.
-- **Todesmarsch**: Häftlinge wurden zu Fuß weggetrieben. Viele starben unterwegs.
+- **Ghetto**: Ein abgesperrter Stadtteil. Die Deutschen zwangen Jüdinnen und Juden, dort zu leben.
+- **Deportation**: Der Staat bringt Menschen mit Gewalt an einen anderen Ort.
+- **SS**: Eine Organisation der Nationalsozialisten. Sie bewachte die Lager und führte den Massenmord aus.
+- **Vernichtungslager**: Ein Lager, das dazu diente, Menschen zu ermorden.
+- **Todesmarsch**: Die Täter trieben Häftlinge zu Fuß fort. Viele starben unterwegs.
 - **USHMM**: Das Holocaust-Museum der USA in Washington. Es sammelt Quellen und Zahlen.
 
 ### Wie es geschah
 
-Der Weg zum Massenmord hatte mehrere Stufen:
+**Was die Täter wollten.** Die Nationalsozialisten waren **Antisemiten**, also Judenfeinde. Sie behaupteten, Jüdinnen und Juden seien eine fremde „Rasse“ und Feinde der Deutschen. Nichts davon ist wahr. Trotzdem war es ihr Ziel, ein Reich ohne Jüdinnen und Juden zu schaffen.
+
+**Vom Vertreiben zum Morden.** Zuerst drängten die Nationalsozialisten Jüdinnen und Juden zur Auswanderung. 1939 begann der Krieg. Die Deutschen eroberten Länder, in denen Millionen Jüdinnen und Juden lebten, und eine Auswanderung wurde kaum noch möglich. Niemand zwang die Täter zum Mord. Sie wollten die Jüdinnen und Juden um jeden Preis loswerden. Als das Vertreiben kaum noch ging, entschieden sie sich, sie zu töten.
+
+**Die Lage der Verfolgten.** Jüdinnen und Juden wollten überleben und ihre Familien schützen. Sie hatten aber kaum einen Ausweg, weil die Täter sie bewachten, ihnen den Besitz nahmen und sie einsperrten.
+
+Welche Stufen führten zum Massenmord, und wie endete er? Das zeigt diese Liste:
 
 - **Ghettos:** Ab Oktober 1939 sperrten die Deutschen Jüdinnen und Juden in Polen in Ghettos ein, zuerst in Piotrków Trybunalski. Das USHMM zählt mehr als 1.300 Ghettos.
-- **Massenerschießungen:** Nach dem Überfall auf die Sowjetunion im Juni 1941 töteten **Einsatzgruppen** (Mordkommandos der SS und der Polizei) hinter der Front Menschen. Das USHMM schreibt von weit über einer Million getöteter Zivilistinnen und Zivilisten.
-- **Deportationen:** Ab dem 15. Oktober 1941 fuhren Züge mit Jüdinnen und Juden aus dem Deutschen Reich in den Osten, zuerst nach Łódź.
-- **Wannsee-Konferenz:** Am 20. Januar 1942 besprachen hohe Beamte in Berlin die Organisation der „Endlösung“.
-- **Vernichtungslager:** In fünf Lagern ermordeten die Täter Menschen mit System.
-- **Befreiung:** Am 27. Januar 1945 befreite die Rote Armee (die Armee der Sowjetunion) Auschwitz. Davor trieben die Täter viele Häftlinge auf Todesmärsche.
+- **Massenerschießungen:** Im Juni 1941 überfiel Deutschland die Sowjetunion. Hinter der Front ermordeten **Einsatzgruppen** (Mordkommandos der SS und der Polizei) Menschen. Das USHMM schreibt von weit über einer Million getöteter Zivilistinnen und Zivilisten.
+- **Deportationen:** Ab dem 15. Oktober 1941 fuhren Züge Jüdinnen und Juden aus dem Deutschen Reich in den Osten, zuerst nach Łódź.
+- **Wannsee-Konferenz:** Am 20. Januar 1942 planten hohe Beamte in Berlin, wie sie die „Endlösung“ organisieren.
+- **Vernichtungslager:** In fünf Lagern ermordeten die Täter Menschen planmäßig.
+- **Befreiung:** Am 27. Januar 1945 befreite die Rote Armee (die Armee der Sowjetunion) Auschwitz. Vorher trieben die Täter viele Häftlinge auf Todesmärsche.
 
 Quellen: USHMM, Ghettos, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/ghettos); USHMM, Einsatzgruppen, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen); USHMM, Deportations, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/deportations-to-killing-centers).
 
 ### Quelle: Das Protokoll der Wannsee-Konferenz
 
+Wie planten die Täter den Mord? Das zeigt ein Protokoll, also die Mitschrift einer Besprechung. Im Januar 1942 trafen sich hohe Beamte am Berliner Wannsee. Der Mord hatte da schon begonnen. Nun sollten Ämter und SS zusammenarbeiten.
+
 > Anstelle der Auswanderung ist nunmehr als weitere Lösungsmöglichkeit nach entsprechender vorheriger Genehmigung durch den Führer die Evakuierung der Juden nach dem Osten getreten.
 >
 > – Teilnehmer der Wannsee-Konferenz, Protokoll, Protokoll der Wannsee-Konferenz, 20. Januar 1942 (Politisches Archiv des Auswärtigen Amtes), 1942
 
-Quellenkärtchen zum Wannsee-Protokoll:
-- **Was?** | Ein Protokoll einer Besprechung, von Adolf Eichmann redigiert.
-- **Wer?** | Hohe Beamte aus Staat und SS, unter Leitung von Reinhard Heydrich.
-- **Wann?** | 20. Januar 1942 in einer Villa am Berliner Wannsee.
-- **Für wen?** | Nur für die Teilnehmer. Es war geheim.
-- **Warum?** | Die Ministerien sollten den Massenmord an den europäischen Juden gemeinsam organisieren. Das Protokoll benutzt Tarnwörter wie „Evakuierung“.
-- **Überrest oder Tradition?** | Überrest: Nur ein Exemplar ist erhalten. Es ist ein Täterdokument.
+Wer schrieb diese Quelle, wann und warum? Darauf antwortet das Quellenkärtchen.
 
-„Evakuierung“ klingt wie Rettung. Gemeint war die Deportation in den Tod. Solche Tarnwörter („Umsiedlung“, „Arbeitseinsatz“) sollten die Opfer täuschen und die Täter von Schuld entlasten. Wir prüfen sie darum immer genau.
+‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
+
+Quellenkärtchen zum Wannsee-Protokoll:
+- **Was?** | Ein Protokoll einer Besprechung. Adolf Eichmann, ein SS-Offizier, hat es überarbeitet.
+- **Wer?** | Hohe Beamte aus Staat und SS. Reinhard Heydrich, ein Chef in der SS, leitete die Besprechung.
+- **Wann?** | 20. Januar 1942, in einer Villa am Berliner Wannsee.
+- **Für wen?** | Nur für die Teilnehmer und ihre Ämter. Es war geheim.
+- **Warum?** | Die Ministerien sollten den Massenmord an den europäischen Jüdinnen und Juden gemeinsam organisieren. Das Protokoll verbirgt das hinter Tarnwörtern wie „Evakuierung“.
+- **Überrest oder Tradition?** | Überrest: Es entstand bei der Tat selbst. Nur ein Exemplar ist erhalten. Es ist ein Dokument der Täter.
+
+**Das Tarnwort „Evakuierung“.** Es klingt nach Rettung, weil man Menschen sonst aus einer Gefahr evakuiert. Gemeint war aber die Deportation in den Tod. Solche Tarnwörter („Umsiedlung“, „Arbeitseinsatz“) sollten die Opfer täuschen. Außerdem sollten sie die Täter von Schuld entlasten. Deshalb prüfen wir sie genau.
 
 ### Die fünf Vernichtungslager
 
-Das USHMM nennt fünf Vernichtungslager. Sie dienten dem Mord; Auschwitz war außerdem ein Lager für Zwangsarbeit. Die Zahlen sind Schätzungen des USHMM.
+In fünf Lagern ermordeten die Täter besonders viele Menschen. Das USHMM nennt sie Vernichtungslager, weil sie dem Mord dienten. Auschwitz war außerdem ein Lager für Zwangsarbeit.
+
+Welche Lager waren das, wann wurde dort gemordet, und wie viele Jüdinnen und Juden starben? Die Tabelle nennt Namen, Zeit und Zahl. Die Zahlen sind Schätzungen des USHMM.
 
 Vernichtungslager und ermordete Juden (Schätzung des USHMM):
 - Lager | Zeit | Ermordete Juden
@@ -99,39 +119,55 @@ Vernichtungslager und ermordete Juden (Schätzung des USHMM):
 - Treblinka | Juli 1942 bis Sept. 1943 | etwa 925.000
 - Auschwitz-Birkenau | März 1942 bis Okt./Nov. 1944 | etwa 1 Million
 
-Zusammen sind es etwa 2,7 Millionen Jüdinnen und Juden, fast die Hälfte aller Ermordeten. Insgesamt wurden nach dem USHMM etwa **sechs Millionen** jüdische Männer, Frauen und Kinder ermordet. Nach Auschwitz wurden mindestens 1,3 Millionen Menschen gebracht. Die Gedenkstätte Auschwitz nennt etwa 1,1 Millionen Tote, davon rund eine Million Juden, außerdem rund 70.000 Polen, rund 21.000 Sinti und Roma und rund 15.000 sowjetische Kriegsgefangene.
+**Die Zahlen im Zusammenhang.** In den fünf Lagern starben zusammen etwa 2,7 Millionen Jüdinnen und Juden. Das ist fast die Hälfte aller Ermordeten. Die anderen starben zum Beispiel durch Erschießungen oder in den Ghettos. Insgesamt wurden nach dem USHMM etwa **sechs Millionen** jüdische Männer, Frauen und Kinder ermordet.
+
+**Auschwitz.** Nach Auschwitz wurden mindestens 1,3 Millionen Menschen gebracht. Die Gedenkstätte Auschwitz nennt etwa 1,1 Millionen Tote. Rund eine Million von ihnen waren Jüdinnen und Juden. Außerdem starben dort rund 70.000 Polinnen und Polen, rund 21.000 Sinti und Roma und rund 15.000 sowjetische Kriegsgefangene.
 
 Quellen: USHMM, Killing Centers, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/killing-centers-an-overview); USHMM, Auschwitz, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/auschwitz); Gedenkstätte Auschwitz, [auschwitz.org](https://www.auschwitz.org/en/history/auschwitz-and-shoah/the-number-of-victims/); USHMM, Documenting Numbers of Victims, [encyclopedia.ushmm.org](https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution).
 
 ### Zeugnisse von Überlebenden
 
-Das Ghetto Wilna (heute Vilnius) hatten die Deutschen 1941 eingerichtet. Der Dichter **Abraham Sutzkever** (echt) lebte dort. Am 27. Februar 1946 sagte er vor dem Internationalen Militärgerichtshof in Nürnberg als Zeuge aus. Das Gericht verhandelte die Verbrechen der Hauptkriegsverbrecher. Davor schilderte er den Tod seines Kindes im Ghetto. Das Zitat ist auf Englisch im Protokoll überliefert. Die deutsche Fassung ist eine eigene Übersetzung.
+**Abraham Sutzkever im Ghetto Wilna.** Die Täterquelle zeigt nicht, was die Verfolgten erlebten. Deshalb brauchen wir die Zeugnisse der Überlebenden. 1941 richteten die Deutschen in Wilna (heute Vilnius) ein Ghetto ein. Dort lebte der Dichter **Abraham Sutzkever** (echt).
+
+**Sutzkever vor Gericht.** Nach dem Krieg klagten die Siegermächte die wichtigsten Verantwortlichen an, die **Hauptkriegsverbrecher**. Sie wollten die Täter bestrafen und ihre Verbrechen beweisen. Das Gericht hieß Internationaler Militärgerichtshof und tagte in Nürnberg. Am 27. Februar 1946 sagte Sutzkever dort als Zeuge aus, damit die Welt erfuhr, was geschehen war. Er berichtete zuerst vom Tod seines Kindes im Ghetto. Dann erzählte er von seiner Mutter. Seine Worte stehen auf Englisch im Protokoll. Die deutsche Fassung ist eine eigene Übersetzung.
 
 > Am nächsten Tag ging ich zu meiner Mutter ins Ghetto und fand ihr Zimmer leer. Ein Gebetbuch lag noch aufgeschlagen auf dem Tisch und ein Glas Tee, noch nicht angerührt.
 >
 > – Abraham Sutzkever, Zeuge, Aussage vor dem Internationalen Militärgerichtshof, Nürnberg, 27. Februar 1946 (englisches Protokoll, deutsche Übersetzung eigen), 1946
 
+**Was mit der Mutter geschah.** Sutzkever sagte weiter aus: In der Nacht hatten die Deutschen alle Bewohner des Hauses abgeholt und nach Ponary gebracht. Ponary liegt bei Wilna. Dort erschossen die Täter Jüdinnen und Juden. Später kam eine Wagenladung mit Schuhen der Erschossenen ins Ghetto. Darunter erkannte Sutzkever die Schuhe seiner Mutter.
+
+Wer sagte hier aus, wann und wozu? Darauf antwortet das Quellenkärtchen.
+
 Quellenkärtchen zur Aussage von Sutzkever:
-- **Was?** | Eine Zeugenaussage vor Gericht, im Protokoll auf Englisch überliefert.
+- **Was?** | Eine Zeugenaussage vor Gericht. Das Protokoll gibt sie auf Englisch wieder.
 - **Wer?** | Abraham Sutzkever, Dichter und Überlebender des Ghettos Wilna.
 - **Wann?** | 27. Februar 1946, nach dem Krieg.
-- **Für wen?** | Für das Gericht und die Öffentlichkeit; das Protokoll wurde veröffentlicht.
-- **Warum?** | Das Gericht sollte die Verbrechen mit Zeugen belegen.
-- **Überrest oder Tradition?** | Überrest: Gerichtsprotokoll aus dem Jahr 1946. Die Übersetzung ins Englische stammt aus dem Protokoll.
+- **Für wen?** | Für das Gericht und die Öffentlichkeit. Das Protokoll wurde veröffentlicht.
+- **Warum?** | Das Gericht wollte die Verbrechen mit Zeugen beweisen.
+- **Überrest oder Tradition?** | Beides: Das Protokoll ist ein Überrest des Prozesses. Sutzkevers Bericht darin ist eine Tradition, denn er erzählt, damit andere davon erfahren.
 
-Und Margots Familie? Ihre Mutter Auguste ging Anfang 1943 zur Polizei, um bei ihrem Sohn Ralph zu bleiben. Nachbarn überbrachten Margot diese Botschaft. Auguste und Ralph wurden am 29. Januar 1943 nach Auschwitz deportiert und ermordet. Margot lebte im Untergrund. Im Frühjahr 1944 wurde sie festgenommen und am 16. Juni 1944 nach Theresienstadt gebracht. Dort erlebte sie das Ende des Krieges. 1946 wanderte sie nach New York aus.
+**Margots Familie.** Und was geschah mit Margot Bendheim und ihrer Familie in Berlin? Sie hieß später Margot Friedländer. Anfang 1943 wurde ihr Bruder Ralph festgenommen. Die Mutter Auguste wollte ihn nicht allein lassen. Deshalb ging sie zur Polizei. Nachbarn überbrachten Margot ihre Botschaft:
 
 > Ich gehe mit Ralph, wohin auch immer das sein mag. Versuche, dein Leben zu machen.
 >
-> – Auguste Bendheim, mündlich überbracht an Margot Friedländer, Margot Friedländer mit Malin Schwerdtfeger: Versuche, dein Leben zu machen, Prolog, S. 13 der Leseprobe (bpb); Erstausgabe Rowohlt 2008 (Verlag und Ausgabe vor Veröffentlichung prüfen); englisch eigene Übersetzung, 2008
+> – Auguste Bendheim, mündlich überbracht an Margot Friedländer, Margot Friedländer mit Malin Schwerdtfeger: Versuche, dein Leben zu machen, Prolog, S. 13 der Leseprobe (bpb); Erstausgabe Rowohlt Berlin 2008; englisch eigene Übersetzung, 2008
+
+Wer hat diese Worte überliefert, und wann wurden sie aufgeschrieben? Darauf antwortet das Quellenkärtchen.
 
 Quellenkärtchen zur Botschaft der Mutter:
 - **Was?** | Eine mündlich überbrachte Botschaft, später in einem Buch aufgeschrieben.
-- **Wer?** | Margot Friedländer, mit der Autorin Malin Schwerdtfeger. Sie gibt die Worte ihrer Mutter wieder.
+- **Wer?** | Margot Friedländer, mit der Autorin Malin Schwerdtfeger. Margot gibt die Worte ihrer Mutter wieder.
 - **Wann?** | Gesprochen im Januar 1943, veröffentlicht 2008.
 - **Für wen?** | Für Margot, später für Leserinnen und Leser.
-- **Warum?** | Margot erzählte später in Schulen von ihrer Familie, damit die Erinnerung bleibt.
-- **Überrest oder Tradition?** | Tradition: Es ist eine Erinnerung, die Jahrzehnte später aufgeschrieben wurde.
+- **Warum?** | Die Mutter wollte, dass ihre Tochter weiterlebt. Margot erzählte später in Schulen von ihrer Familie, damit die Erinnerung bleibt.
+- **Überrest oder Tradition?** | Tradition: eine Erinnerung, die Jahrzehnte später aufgeschrieben wurde.
+
+**Was aus der Familie wurde.** Auguste und Ralph wurden am 29. Januar 1943 nach Auschwitz deportiert und ermordet. Margot wollte überleben. Sie lebte deshalb im Untergrund, also versteckt. Im Frühjahr 1944 wurde sie trotzdem festgenommen. Am 16. Juni 1944 brachten die Täter sie nach Theresienstadt, in ein Ghetto bei Prag. Dort erlebte sie das Ende des Krieges. 1946 wanderte sie nach New York aus.
+
+**Zuschauen.** Die Deportationen geschahen nicht unbemerkt. Viele Deutsche schauten trotzdem weg. Manche hatten Angst, selbst bestraft zu werden. Manchen war das Schicksal der Verfolgten gleichgültig. Andere teilten die Judenfeindschaft, die der Staat seit Jahren in seiner **Propaganda** (Werbung für seine Ansichten) verbreitete. Manche hatten auch einen Vorteil davon, zum Beispiel eine frei gewordene Wohnung.
+
+**Helfen.** Nur wenige halfen und versteckten Verfolgte. Sie riskierten harte Strafen. Sie halfen trotzdem, aus Mitgefühl, aus Freundschaft oder aus Überzeugung.
 
 ### Übung
 
@@ -146,17 +182,17 @@ Quellenkärtchen zur Botschaft der Mutter:
 - Aufgabe: Das Protokoll spricht von der „Evakuierung der Juden nach dem Osten“. Was verbirgt dieses Wort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Deportation in Lager im Osten, in denen Menschen ermordet wurden. – Richtig. Die Evakuierung trat laut Protokoll an die Stelle der Auswanderung, als Schritt zur „Endlösung“.
-  - ✗ Eine Umsiedlung in Dörfer im Osten, wo Jüdinnen und Juden neu anfangen sollten. – Das war das Versprechen der Täter. Gemeint war der Tod, nicht ein Neuanfang.
-  - ✗ Eine freiwillige Auswanderung in Länder, die Jüdinnen und Juden aufnahmen. – Das Protokoll sagt gerade, dass die Evakuierung an die Stelle der Auswanderung tritt.
+  - ✓ Die Deportation in Lager im Osten, in denen Menschen ermordet wurden. – Richtig. Laut Protokoll trat die „Evakuierung“ an die Stelle der Auswanderung. Sie war ein Schritt zur „Endlösung“.
+  - ✗ Eine Umsiedlung in Dörfer im Osten, wo Jüdinnen und Juden neu anfangen sollten. – So stellten es die Täter dar, um zu täuschen. Gemeint war der Tod, kein Neuanfang.
+  - ✗ Eine freiwillige Auswanderung in Länder, die Jüdinnen und Juden aufnahmen. – Das Protokoll sagt das Gegenteil: Die „Evakuierung“ tritt an die Stelle der Auswanderung.
   - ✗ Eine Rettung aus Städten, die von den Bomben der Alliierten getroffen wurden. – Das Protokoll nennt kein solches Ziel. Es geht um den Plan der „Endlösung“.
 - Lösung: Die Deportation in Lager im Osten, in denen Menschen ermordet wurden.
-- Erklärung: Tarnwörter der Täter verschleiern den Mord. Man erkennt sie, wenn man die Quelle mit dem vergleicht, was später geschah.
+- Erklärung: Mit Tarnwörtern verbargen die Täter den Mord. Man durchschaut sie, wenn man die Quelle mit dem vergleicht, was wirklich geschah.
 - Link: [../?via=tutor#evakuierung](../?via=tutor#evakuierung)
 
 ### Aufgabe ablauf-ordnen
 
-- Aufgabe: Ordne diese Stufen auf dem Weg zum Massenmord, vom frühesten zum spätesten.
+- Aufgabe: Ordne die Schritte vom frühesten zum spätesten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Das erste Ghetto in Polen wird eingerichtet., 2. Einsatzgruppen beginnen Massenerschießungen hinter der Front im Osten., 3. Die systematischen Deportationen aus dem Reich in den Osten beginnen., 4. Hohe Beamte besprechen in Berlin die Organisation der „Endlösung“., 5. Die Rote Armee (die Armee der Sowjetunion) befreit Auschwitz.
 - Erklärung: Die Reihenfolge: erstes Ghetto im Oktober 1939, Einsatzgruppen ab Juni 1941, systematische Deportationen ab 15. Oktober 1941, Wannsee-Konferenz am 20. Januar 1942, Befreiung von Auschwitz am 27. Januar 1945.
@@ -164,13 +200,13 @@ Quellenkärtchen zur Botschaft der Mutter:
 
 ### Aufgabe zeugnis-lesen
 
-- Aufgabe: Zwei Zeugnisse stehen auf dieser Seite: die Aussage von Abraham Sutzkever und die Botschaft von Auguste Bendheim. Was gilt für beide?
+- Aufgabe: Du hast zwei Zeugnisse gelesen: die Aussage von Abraham Sutzkever und die Botschaft von Auguste Bendheim. Was gilt für beide?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie zeigen die Sicht von Menschen, die verfolgt wurden. – Richtig. Diese Sicht fehlt im Protokoll der Täter.
-  - ✓ Sie wurden erst später gesagt oder aufgeschrieben als die Ereignisse selbst. – Richtig. Sutzkever sagte 1946 aus, Margots Buch erschien 2008. Bei Zeugnissen fragt man darum: Wann entstand es?
+  - ✓ Sie wurden erst später gesagt oder aufgeschrieben als die Ereignisse selbst. – Richtig. Sutzkever sagte 1946 aus, Margots Buch erschien 2008. Deshalb fragt man bei Zeugnissen: Wann sind sie entstanden?
   - ✗ Sie wurden von den Tätern verfasst, um die Opfer zu beruhigen. – Sutzkever und Margot waren Verfolgte. Beruhigen wollte sie niemand.
   - ✗ Sie wurden heimlich während der Morde aufgeschrieben. – Die Aussage entstand 1946 vor Gericht, die Botschaft wurde später im Buch festgehalten.
 - Lösung: Sie zeigen die Sicht von Menschen, die verfolgt wurden.; Sie wurden erst später gesagt oder aufgeschrieben als die Ereignisse selbst.
-- Erklärung: Eine Quelle gewinnt, wenn man fragt, wer sie schrieb, wann und warum. Das gilt für Täterquellen und für Zeugnisse der Opfer.
+- Erklärung: Eine Quelle versteht man besser, wenn man fragt, wer sie schrieb, wann und warum. Das gilt für Quellen der Täter und für Zeugnisse der Opfer.
 - Link: [../?via=tutor#zeugnis-lesen](../?via=tutor#zeugnis-lesen)
