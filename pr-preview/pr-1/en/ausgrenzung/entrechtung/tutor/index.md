@@ -73,9 +73,7 @@ All the people on this page are **real**. What we tell about them comes from sou
 
 **What did the perpetrators want?** The Nazis wanted to force Jews out of life in Germany. So many of them were to leave the country. With each step the state made their lives harder.
 
-What were the steps, and when? The timeline shows this.
-
-- **Loss of rights (Entrechtung)**: The state takes rights away from certain people that others keep.
+What were the steps, and when? The **list of dates** shows this. You read it from top to bottom. The earliest step is at the top. For each step you see first the date, then the name and then what happened. There is nothing to click.
 
 - 1933-04-01: Boycott of Jewish shops – SA men (the party's thugs) stand outside Jewish shops, surgeries and law offices. No one is to go in.
 - 1933-04-07: Civil Service Law – The state forces civil servants of "non-Aryan descent" to retire. There are exceptions.
@@ -86,9 +84,11 @@ What were the steps, and when? The timeline shows this.
 - 1941-09-01: Duty to wear the "Jewish star" – All Jews aged six or older must wear the star where everyone can see it.
 - 1941-10-15: Systematic deportations from the Reich begin – Deportation: the state takes people to another place by force. The first trains go to Łódź. There had been some earlier deportations.
 
+- **Loss of rights (Entrechtung)**: The state takes rights away from certain people that others keep.
+
 ### Source 1: The Reich Citizenship Law
 
-**The Nuremberg Laws.** On 15 September 1935 the Reichstag passed several laws in Nuremberg. The **Reichstag** was the parliament. By then only supporters of the NSDAP and their allies sat in it. Two of the laws are together called the **Nuremberg Laws**: the "Reich Citizenship Law" and the "Law for the Protection of German Blood". With them the Nazis wanted to separate Jews from everyone else by law.
+**The Nuremberg Laws.** On 15 September 1935 the Reichstag passed several laws in Nuremberg. The **Reichstag** was the parliament. By then only supporters of the NSDAP and their allies sat in it. Two of the laws are together called the **Nuremberg Laws**: the "Reich Citizenship Law" and the "Law for the Protection of German Blood". The latter banned marriages between Jews and non-Jews. With both laws the Nazis wanted to separate Jews from everyone else by law.
 
 **The words of the perpetrators.** The laws use words such as "related blood". The Nazis claimed there were "races" and that "blood" determined a person. That is false: there are no human "races". That is why we put these words in quotation marks.
 
@@ -197,7 +197,7 @@ Today there are Stolpersteine (stumbling stones) in front of the house at Skalit
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The persecuted were recognisable to everyone in the street. – Correct. The star had to be worn visibly on the chest.
-  - ✗ Whoever wore the star was no longer allowed to leave the city. – This decree does not say that. It regulates only the marking.
+  - ✗ Anyone who wished could hide the star under a coat. – No. The star had to be visible. Source 2 says that it must be worn "visibly" on the chest.
   - ✓ Children from the age of six also had to wear the star. – Correct. The text says: whoever "has completed the sixth year of life".
   - ✗ The star applied only to adult men, not to women. – The quotation names no restriction to men. It applies to everyone from the age of six.
 - Solution: The persecuted were recognisable to everyone in the street.; Children from the age of six also had to wear the star.

@@ -53,9 +53,9 @@ The perpetrators called their plan the "final solution to the Jewish question". 
 
 What happened when? The timeline answers this question.
 
-- **Holocaust (Shoah)**: The mass murder by the Nazis of about six million European Jews. "Shoah" is the Hebrew word for it.
+Interactive: Timeline with seven boxes, one for each year from 1939 to 1945. Marked: 1941 start of systematic deportations, 1942 Wannsee Conference, 1945 liberation of Auschwitz.
 
-Interactive: Timeline with seven boxes, one for each year from 1939 to 1945. Marked: 1941 start of deportations, 1942 Wannsee Conference, 1945 liberation of Auschwitz.
+- **Holocaust (Shoah)**: The mass murder by the Nazis of about six million European Jews. "Shoah" is the Hebrew word for it.
 
 **Remember: Words on this page**
 
@@ -187,7 +187,7 @@ Source card for the mother's message:
   - ✗ A resettlement to villages in the East where Jews were to make a new start. – That is how the perpetrators presented it, in order to deceive. What was meant was death, not a new start.
   - ✓ Deportation to camps in the East in which people were murdered. – Correct. According to the minutes "evacuation" took the place of emigration. It was a step in the "final solution".
   - ✗ A voluntary emigration to countries that took in Jews. – The minutes say the opposite: "evacuation" takes the place of emigration.
-  - ✗ A rescue from cities hit by the bombs of the Allies. – The minutes name no such aim. They are about the plan of the "final solution".
+  - ✗ A rescue from cities hit by bombs in the war. – The minutes name no such aim. They are about the plan of the "final solution".
 - Solution: Deportation to camps in the East in which people were murdered.
 - Explanation: The perpetrators used cover words to hide the murder. You see through them when you compare the source with what really happened.
 - Link: [../?via=tutor#evakuierung](../?via=tutor#evakuierung)

@@ -51,7 +51,7 @@ Margot Bendheim was eleven years old in 1933. She went to the Jewish Middle Scho
 
 From 1933 her life changed. This was because the new government now used the power of the state against Jews.
 
-When did the events we tell about happen? The timeline shows this.
+When did the events we tell about happen? The **timeline** shows this. Each box is one year. You read the boxes like a text: from left to right, then on the next line. A blue box with a thick border and a diamond (◆) means: something important happened in this year. What it was is written below the boxes. There is nothing to click.
 
 Interactive: Timeline of the Nazi era with 13 boxes, one for each year from 1933 to 1945. Marked: 1933 Hitler becomes Chancellor, 1938 November pogrom, 1945 end of the war.
 
@@ -78,11 +78,13 @@ Soon after the seizure of power, the hatred hit people who worked for the state.
 
 Civil servants work for the state, for example as teachers, as judges or in an office. The name of the law sounded harmless. But the law was aimed at Jews and at political opponents. The government wanted only people in state service whom it considered reliable.
 
+The law has several parts, called sections (§). The quotation below is from section 3. It concerns only descent, that is, a person's ancestors. For political opponents there was a separate part, section 4. "To retire" someone here means: the officials had to stop working.
+
 > Civil servants who are not of Aryan descent are to be retired (§§ 8 ff.); …
 >
 > – The Reich government, Law for the Restoration of the Professional Civil Service, § 3 (1), Reich Law Gazette 1933, part I, p. 175 (English - own translation), 1933
 
-Who wrote this law, when, for whom and why? The source card answers this. 'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
+Who wrote this law, when, for whom and why? The **source card** answers this. It is a small table: the question is on the left, the answer on the right. You read it line by line. 'Remnant' means the source was made at the time and was not meant to tell later generations anything. A 'tradition' wants to report for later.
 
 Source card for the Civil Service Law:
 - **What?** | A law with new rules for civil servants.

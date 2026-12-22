@@ -53,9 +53,9 @@ Die Täter nannten ihren Plan „Endlösung der Judenfrage“. Das ist ein Tarnw
 
 Wann geschah was? Darauf antwortet der Zeitstrahl.
 
-- **Holocaust (Shoah)**: Der Massenmord der Nationalsozialisten an etwa sechs Millionen europäischen Jüdinnen und Juden. „Shoah“ ist das hebräische Wort dafür.
+Interaktiv: Zeitstrahl mit sieben Kästchen, eines für jedes Jahr von 1939 bis 1945. Eingetragen sind: 1941 Beginn der systematischen Deportationen, 1942 Wannsee-Konferenz, 1945 Befreiung von Auschwitz.
 
-Interaktiv: Zeitstrahl mit sieben Kästchen, eines für jedes Jahr von 1939 bis 1945. Eingetragen sind: 1941 Beginn der Deportationen, 1942 Wannsee-Konferenz, 1945 Befreiung von Auschwitz.
+- **Holocaust (Shoah)**: Der Massenmord der Nationalsozialisten an etwa sechs Millionen europäischen Jüdinnen und Juden. „Shoah“ ist das hebräische Wort dafür.
 
 **Merke: Wörter auf dieser Seite**
 
@@ -187,7 +187,7 @@ Quellenkärtchen zur Botschaft der Mutter:
   - ✗ Eine Umsiedlung in Dörfer im Osten, wo Jüdinnen und Juden neu anfangen sollten. – So stellten es die Täter dar, um zu täuschen. Gemeint war der Tod, kein Neuanfang.
   - ✓ Die Deportation in Lager im Osten, in denen Menschen ermordet wurden. – Richtig. Laut Protokoll trat die „Evakuierung“ an die Stelle der Auswanderung. Sie war ein Schritt zur „Endlösung“.
   - ✗ Eine freiwillige Auswanderung in Länder, die Jüdinnen und Juden aufnahmen. – Das Protokoll sagt das Gegenteil: Die „Evakuierung“ tritt an die Stelle der Auswanderung.
-  - ✗ Eine Rettung aus Städten, die von den Bomben der Alliierten getroffen wurden. – Das Protokoll nennt kein solches Ziel. Es geht um den Plan der „Endlösung“.
+  - ✗ Eine Rettung aus Städten, die im Krieg von Bomben getroffen wurden. – Das Protokoll nennt kein solches Ziel. Es geht um den Plan der „Endlösung“.
 - Lösung: Die Deportation in Lager im Osten, in denen Menschen ermordet wurden.
 - Erklärung: Mit Tarnwörtern verbargen die Täter den Mord. Man durchschaut sie, wenn man die Quelle mit dem vergleicht, was wirklich geschah.
 - Link: [../?via=tutor#evakuierung](../?via=tutor#evakuierung)

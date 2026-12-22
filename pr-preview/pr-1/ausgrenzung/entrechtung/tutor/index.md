@@ -73,9 +73,7 @@ Alle Menschen auf dieser Seite sind **echt**. Was wir von ihnen erzählen, wisse
 
 **Was wollten die Täter?** Die Nationalsozialisten wollten Jüdinnen und Juden aus dem Leben in Deutschland verdrängen. Viele sollten deshalb das Land verlassen. Mit jedem Schritt machte der Staat ihr Leben schwerer.
 
-Welche Schritte waren das und wann? Das zeigt der Zeitstrahl.
-
-- **Entrechtung**: Der Staat nimmt bestimmten Menschen Rechte, die andere weiter haben.
+Welche Schritte waren das und wann? Das zeigt die **Zeitleiste**. Sie ist eine Liste, die du von oben nach unten liest. Ganz oben steht der früheste Schritt. Zu jedem Schritt siehst du zuerst das Datum, dann den Namen und dann, was geschah. Anklicken musst du nichts.
 
 - 1933-04-01: Boykott jüdischer Geschäfte – SA-Männer (Schlägertrupps der Partei) stellen sich vor jüdische Geschäfte, Arztpraxen und Anwaltsbüros. Niemand soll dort hingehen.
 - 1933-04-07: Berufsbeamtengesetz – Der Staat schickt Beamte „nicht arischer Abstammung“ in den Ruhestand. Es gibt Ausnahmen.
@@ -86,9 +84,11 @@ Welche Schritte waren das und wann? Das zeigt der Zeitstrahl.
 - 1941-09-01: Pflicht zum „Judenstern“ – Alle Jüdinnen und Juden ab sechs Jahren müssen den Stern sichtbar tragen.
 - 1941-10-15: Systematische Deportationen aus dem Reich beginnen – Deportation: Der Staat bringt Menschen mit Gewalt an einen anderen Ort. Die ersten Züge fahren nach Łódź. Einzelne Deportationen gab es schon früher.
 
+- **Entrechtung**: Der Staat nimmt bestimmten Menschen Rechte, die andere weiter haben.
+
 ### Quelle 1: Das Reichsbürgergesetz
 
-**Die Nürnberger Gesetze.** Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Der **Reichstag** war das Parlament. Damals saßen dort nur noch Anhänger der NSDAP und ihre Verbündeten. Zwei der Gesetze heißen zusammen **Nürnberger Gesetze**: das „Reichsbürgergesetz“ und das „Blutschutzgesetz“. Damit wollten die Nationalsozialisten Jüdinnen und Juden rechtlich von allen anderen trennen.
+**Die Nürnberger Gesetze.** Am 15. September 1935 beschloss der Reichstag in Nürnberg mehrere Gesetze. Der **Reichstag** war das Parlament. Damals saßen dort nur noch Anhänger der NSDAP und ihre Verbündeten. Zwei der Gesetze heißen zusammen **Nürnberger Gesetze**: das „Reichsbürgergesetz“ und das „Blutschutzgesetz“. Das „Blutschutzgesetz“ verbot Ehen zwischen Juden und Nichtjuden. Mit beiden Gesetzen wollten die Nationalsozialisten Jüdinnen und Juden rechtlich von allen anderen trennen.
 
 **Die Wörter der Täter.** In den Gesetzen stehen Wörter wie „artverwandtes Blut“. Die Nationalsozialisten behaupteten, es gebe „Rassen“, und das „Blut“ bestimme einen Menschen. Das ist falsch: Es gibt keine „Menschenrassen“. Deshalb setzen wir diese Wörter in Anführungszeichen.
 
@@ -197,7 +197,7 @@ Heute liegen vor dem Haus Skalitzer Straße 32 Stolpersteine. Sie erinnern an Ma
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Verfolgte waren auf der Straße für alle erkennbar. – Richtig. Der Stern war sichtbar auf der Brust zu tragen.
-  - ✗ Wer den Stern trug, durfte die Stadt nicht mehr verlassen. – Das steht nicht in dieser Verordnung. Sie regelt nur die Kennzeichnung.
+  - ✗ Wer wollte, durfte den Stern unter dem Mantel verstecken. – Nein. Der Stern musste sichtbar sein. In Quelle 2 steht: Er ist „sichtbar“ auf der Brust zu tragen.
   - ✓ Auch Kinder ab sechs Jahren mussten den Stern tragen. – Richtig. Im Text steht: wer „das sechste Lebensjahr vollendet“ hat.
   - ✗ Der Stern galt nur für erwachsene Männer, nicht für Frauen. – Das Zitat nennt keine Einschränkung auf Männer. Es gilt für alle ab sechs Jahren.
 - Lösung: Verfolgte waren auf der Straße für alle erkennbar.; Auch Kinder ab sechs Jahren mussten den Stern tragen.

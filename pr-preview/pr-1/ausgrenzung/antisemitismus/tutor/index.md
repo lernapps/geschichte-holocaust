@@ -51,7 +51,7 @@ Margot Bendheim war 1933 elf Jahre alt. Sie ging in Berlin auf die Jüdische Mit
 
 Ab 1933 änderte sich ihr Leben. Denn die neue Regierung bekämpfte Jüdinnen und Juden jetzt mit der Macht des Staates.
 
-Wann geschah das, wovon wir erzählen? Das zeigt der Zeitstrahl.
+Wann geschah das, wovon wir erzählen? Das zeigt der **Zeitstrahl**. Jedes Kästchen ist ein Jahr. Du liest die Kästchen wie einen Text: von links nach rechts, dann in der nächsten Zeile. Ein blaues Kästchen mit dickem Rand und einer Raute (◆) heißt: In diesem Jahr geschah etwas Wichtiges. Was es war, steht unter den Kästchen. Anklicken musst du nichts.
 
 Interaktiv: Zeitstrahl der NS-Zeit mit 13 Kästchen, eines für jedes Jahr von 1933 bis 1945. Eingetragen sind: 1933 Hitler wird Reichskanzler, 1938 Novemberpogrom, 1945 Kriegsende.
 
@@ -78,11 +78,13 @@ Kurz nach der Machtübernahme traf der Hass Menschen mit Berufen beim Staat. Am 
 
 Beamte arbeiten für den Staat, zum Beispiel als Lehrer, als Richter oder in einem Amt. Der Name des Gesetzes klang harmlos. Aber das Gesetz richtete sich gegen Jüdinnen und Juden und gegen politische Gegner. Die Regierung wollte im Staatsdienst nur Menschen haben, die sie für verlässlich hielt.
 
+Das Gesetz hat mehrere Abschnitte, die Paragrafen (§) heißen. Das Zitat unten stammt aus Paragraf 3. Er betrifft nur die Abstammung, also die Vorfahren eines Menschen. Für politische Gegner gab es einen eigenen Abschnitt, Paragraf 4. „In den Ruhestand versetzen“ heißt: Die Beamten mussten aufhören zu arbeiten.
+
 > Beamte, die nicht arischer Abstammung sind, sind in den Ruhestand (§§ 8 ff.) zu versetzen; …
 >
 > – Die Reichsregierung, Gesetz zur Wiederherstellung des Berufsbeamtentums, § 3 Absatz 1, Reichsgesetzblatt 1933, Teil I, S. 175, 1933
 
-Wer hat dieses Gesetz wann, für wen und warum geschrieben? Das beantwortet das Quellenkärtchen. ‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
+Wer hat dieses Gesetz wann, für wen und warum geschrieben? Das beantwortet das **Quellenkärtchen**. Es ist eine kleine Tabelle: Links steht die Frage, rechts die Antwort. Du liest sie Zeile für Zeile. ‚Überrest‘ heißt: Die Quelle ist damals entstanden und wollte der Nachwelt nichts erzählen. Eine ‚Tradition‘ will für später berichten.
 
 Quellenkärtchen zum Berufsbeamtengesetz:
 - **Was?** | Ein Gesetz mit neuen Regeln für Beamte.

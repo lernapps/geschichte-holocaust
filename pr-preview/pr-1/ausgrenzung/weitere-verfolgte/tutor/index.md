@@ -56,6 +56,7 @@ Hier lernst du drei Menschen aus drei verfolgten Gruppen kennen. Alle drei sind 
 - **Sinti, Roma, Jenische**: Gruppen von Menschen, die seit Jahrhunderten in Europa leben.
 - **Zeugen Jehovas**: Eine christliche Glaubensgemeinschaft.
 - **Konzentrationslager**: Ein Lager, in dem der Staat Menschen ohne Urteil einsperrte.
+- **Vernichtungslager**: Ein Lager, das dazu diente, Menschen zu ermorden.
 - **Heil- und Pflegeanstalt**: Ein Heim für kranke Menschen und Menschen mit seelischen Leiden.
 - **Kriegsdienst**: Der Dienst als Soldat im Krieg.
 - **SS**: Eine besonders brutale Organisation der Nationalsozialisten. Sie führte die Konzentrationslager.
@@ -96,7 +97,7 @@ Hier lernst du drei Menschen aus drei verfolgten Gruppen kennen. Alle drei sind 
 
 **Leitfrage des Kapitels: Wie nahm der Staat Menschen Schritt für Schritt ihre Rechte, und wen traf das?**
 
-Jetzt urteilst du selbst. Stütze dein Urteil auf Belege aus dem Kapitel.
+Jetzt urteilst du selbst. Eine **Beschreibung** sagt nur, was geschah. Ein **Urteil** sagt, wie du etwas einschätzt, und nennt einen Grund („weil …“). Stütze deinen Grund auf Belege aus dem Kapitel. Ein Beleg ist etwas, das eine Quelle zeigt.
 
 - Aufgabe `belege` (unten)
 

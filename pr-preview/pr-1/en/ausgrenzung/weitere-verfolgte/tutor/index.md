@@ -56,6 +56,7 @@ Here you meet three people from three persecuted groups. All three are real peop
 - **Sinti, Roma, Jenisch**: Groups of people who have lived in Europe for centuries.
 - **Jehovah's Witnesses**: A Christian faith community.
 - **concentration camp**: A camp in which the state locked up people without a verdict.
+- **killing centre**: A camp used to murder people.
 - **psychiatric institution**: A home for sick people and people with mental illness.
 - **military service**: Serving as a soldier.
 - **SS**: A particularly brutal organisation of the Nazis. It ran the concentration camps.
@@ -96,7 +97,7 @@ Here you meet three people from three persecuted groups. All three are real peop
 
 **Key question of the chapter: How did the state take away people's rights step by step, and whom did it hit?**
 
-Now you form your own judgement. Support it with evidence from the chapter.
+Now you form your own judgement. A **description** only says what happened. A **judgement** says how you assess something and gives a reason ("because …"). Support your reason with evidence from the chapter. Evidence is something a source shows.
 
 - Exercise `belege` (below)
 
